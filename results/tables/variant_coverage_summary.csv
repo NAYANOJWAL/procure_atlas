@@ -1,0 +1,6 @@
+scope,eligible_cases,unique_variants,singleton_variants,top_1_share,top_5_share,top_10_share,variants_for_80pct
+Overall,251270,11938,9001,0.2001,0.4551,0.5955,45
+"3-way, invoice before GR",220886,7814,5421,0.2171,0.4833,0.6171,36
+"3-way, invoice after GR",15160,4218,3644,0.1535,0.3343,0.4258,1186
+Consignment,14495,281,164,0.6054,0.8208,0.8957,5
+2-way match,729,140,82,0.2730,0.5693,0.6557,30

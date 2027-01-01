@@ -1,0 +1,11 @@
+metric_type,scope,eligible_n,mean_days,median_days,p90_days
+case_span_days,Overall,251270,69.66,64.06,126.09
+case_span_days,"3-way, invoice before GR",220886,72.61,66.35,127.01
+case_span_days,"3-way, invoice after GR",15160,70.18,63.38,133.12
+case_span_days,Consignment,14495,24.11,19.93,48.68
+case_span_days,2-way match,729,71.75,28.43,210.86
+clearance_days,Overall (Invoice-based),183545,81.71,77.64,127.95
+clearance_days,"3-way, invoice before GR",173636,81.39,77.29,127.95
+clearance_days,"3-way, invoice after GR",9656,89.09,79.54,128.68
+clearance_days,2-way match,253,22.90,7.30,47.31
+receipt_days,Consignment,13464,24.43,20.22,47.99

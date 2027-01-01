@@ -1,0 +1,1311 @@
+scope,from_activity,to_activity,pair,total_occurrences,order_certain_occurrences,tie_excluded_occurrences,total_cases,order_certain_cases,mean_days,median_days,p90_days
+Overall,Record Invoice Receipt,Clear Invoice,Record Invoice Receipt -> Clear Invoice,134756,134348,408,132613,132403,43.84,36.10,91.01
+Overall,Record Goods Receipt,Record Invoice Receipt,Record Goods Receipt -> Record Invoice Receipt,112106,111150,956,111531,110771,21.39,12.78,47.91
+Overall,Vendor creates invoice,Record Goods Receipt,Vendor creates invoice -> Record Goods Receipt,110130,107067,3063,107776,105998,2.37,1.42,5.25
+Overall,Create Purchase Order Item,Vendor creates invoice,Create Purchase Order Item -> Vendor creates invoice,103138,101445,1693,103138,101445,11.99,6.52,28.34
+Overall,Vendor creates invoice,Record Invoice Receipt,Vendor creates invoice -> Record Invoice Receipt,95165,94469,696,94093,93406,12.52,4.67,35.46
+Overall,Record Goods Receipt,Vendor creates invoice,Record Goods Receipt -> Vendor creates invoice,80609,79279,1330,79704,78489,3.25,0.61,8.55
+Overall,Create Purchase Order Item,Record Goods Receipt,Create Purchase Order Item -> Record Goods Receipt,77125,73592,3533,77125,73592,15.99,13.08,33.01
+Overall,Remove Payment Block,Clear Invoice,Remove Payment Block -> Clear Invoice,49419,48470,949,49107,48181,36.45,26.39,92.35
+Overall,Create Purchase Requisition Item,Create Purchase Order Item,Create Purchase Requisition Item -> Create Purchase Order Item,46124,46058,66,46124,46058,0.94,0.45,1.45
+Overall,Record Invoice Receipt,Remove Payment Block,Record Invoice Receipt -> Remove Payment Block,37616,37531,85,37145,37082,21.37,8.06,61.29
+Overall,Create Purchase Order Item,Receive Order Confirmation,Create Purchase Order Item -> Receive Order Confirmation,30837,27455,3382,30837,27455,0.74,0.10,1.14
+Overall,Receive Order Confirmation,Record Goods Receipt,Receive Order Confirmation -> Record Goods Receipt,20398,17294,3104,20398,17294,8.64,5.12,20.21
+Overall,Record Goods Receipt,Remove Payment Block,Record Goods Receipt -> Remove Payment Block,15369,15315,54,15348,15294,3.16,0.39,4.10
+Overall,Record Invoice Receipt,Record Goods Receipt,Record Invoice Receipt -> Record Goods Receipt,15549,14877,672,15057,14831,2.87,1.15,6.02
+Overall,Create Purchase Order Item,Change Quantity,Create Purchase Order Item -> Change Quantity,11750,11453,297,11750,11453,16.27,6.87,48.10
+Overall,Record Goods Receipt,Record Goods Receipt,Record Goods Receipt -> Record Goods Receipt,54268,10703,43565,7656,4340,1.38,0.00,3.81
+Overall,Receive Order Confirmation,Vendor creates invoice,Receive Order Confirmation -> Vendor creates invoice,9190,8989,201,9190,8989,8.96,6.51,19.25
+Overall,Change Quantity,Record Goods Receipt,Change Quantity -> Record Goods Receipt,9200,8663,537,8991,8475,6.37,1.06,20.11
+Overall,Create Purchase Order Item,Delete Purchase Order Item,Create Purchase Order Item -> Delete Purchase Order Item,6884,6454,430,6884,6454,9.91,1.11,25.12
+Overall,Record Invoice Receipt,Record Invoice Receipt,Record Invoice Receipt -> Record Invoice Receipt,6415,6297,118,3511,3496,4.18,0.08,9.84
+Overall,Create Purchase Order Item,Change Price,Create Purchase Order Item -> Change Price,6420,5960,460,6420,5960,6.85,1.12,17.96
+Overall,Change Quantity,Vendor creates invoice,Change Quantity -> Vendor creates invoice,5993,5668,325,5917,5597,12.23,5.60,32.44
+Overall,Record Invoice Receipt,Vendor creates invoice,Record Invoice Receipt -> Vendor creates invoice,3986,3739,247,3238,3020,3.41,0.35,8.61
+Overall,Clear Invoice,Record Invoice Receipt,Clear Invoice -> Record Invoice Receipt,3934,3421,513,3254,2865,35.07,4.94,139.55
+Overall,Change Price,Vendor creates invoice,Change Price -> Vendor creates invoice,3394,3270,124,3390,3270,11.66,4.33,29.44
+Overall,Vendor creates invoice,Create Purchase Order Item,Vendor creates invoice -> Create Purchase Order Item,3201,2996,205,3201,2996,24.37,12.56,48.95
+Overall,Change Price,Record Goods Receipt,Change Price -> Record Goods Receipt,3087,2873,214,3027,2872,12.31,7.01,32.10
+Overall,Create Purchase Order Item,Change Approval for Purchase Order,Create Purchase Order Item -> Change Approval for Purchase Order,2767,2590,177,2767,2590,1.34,0.15,4.91
+Overall,Clear Invoice,Clear Invoice,Clear Invoice -> Clear Invoice,3179,2496,683,2761,2344,20.45,13.96,36.32
+Overall,Cancel Invoice Receipt,Clear Invoice,Cancel Invoice Receipt -> Clear Invoice,2992,2424,568,2830,2344,8.40,0.00,30.15
+Overall,Vendor creates invoice,Change Quantity,Vendor creates invoice -> Change Quantity,2544,2265,279,2482,2221,3.93,1.60,7.64
+Overall,Record Invoice Receipt,Cancel Invoice Receipt,Record Invoice Receipt -> Cancel Invoice Receipt,2680,2220,460,2521,2128,30.12,12.82,99.91
+Overall,Clear Invoice,Cancel Invoice Receipt,Clear Invoice -> Cancel Invoice Receipt,2074,1963,111,1960,1874,89.26,90.79,169.81
+Overall,Change Quantity,Change Quantity,Change Quantity -> Change Quantity,2288,1894,394,1626,1432,5.82,0.64,19.20
+Overall,Cancel Invoice Receipt,Record Invoice Receipt,Cancel Invoice Receipt -> Record Invoice Receipt,1892,1711,181,1743,1599,1.69,0.00,1.08
+Overall,Create Purchase Order Item,Record Invoice Receipt,Create Purchase Order Item -> Record Invoice Receipt,1663,1654,9,1663,1654,5.28,2.07,13.21
+Overall,Vendor creates invoice,Vendor creates invoice,Vendor creates invoice -> Vendor creates invoice,1685,1496,189,1080,923,8.81,4.00,28.00
+Overall,Vendor creates invoice,Clear Invoice,Vendor creates invoice -> Clear Invoice,1430,1333,97,948,912,31.07,10.52,100.72
+Overall,Change Approval for Purchase Order,Change Approval for Purchase Order,Change Approval for Purchase Order -> Change Approval for Purchase Order,1390,1303,87,376,335,14.53,0.31,46.88
+Overall,Release Purchase Order,Change Approval for Purchase Order,Release Purchase Order -> Change Approval for Purchase Order,1489,1239,250,948,781,2.30,0.01,16.15
+Overall,Receive Order Confirmation,Delete Purchase Order Item,Receive Order Confirmation -> Delete Purchase Order Item,1229,1154,75,1229,1154,10.95,6.97,24.98
+Overall,Record Invoice Receipt,Change Price,Record Invoice Receipt -> Change Price,1873,1129,744,1869,1126,17.23,6.92,47.17
+Overall,Clear Invoice,Vendor creates invoice,Clear Invoice -> Vendor creates invoice,1266,1099,167,461,404,11.83,6.37,25.35
+Overall,Create Purchase Order Item,Cancel Goods Receipt,Create Purchase Order Item -> Cancel Goods Receipt,924,922,2,924,922,6.15,2.44,14.28
+Overall,Change Price,Remove Payment Block,Change Price -> Remove Payment Block,1721,913,808,1717,911,2.54,0.17,6.01
+Overall,Change Price,Record Invoice Receipt,Change Price -> Record Invoice Receipt,908,889,19,907,889,28.70,19.89,56.37
+Overall,Vendor creates debit memo,Cancel Invoice Receipt,Vendor creates debit memo -> Cancel Invoice Receipt,995,883,112,992,880,33.99,15.45,105.51
+Overall,Record Goods Receipt,Change Quantity,Record Goods Receipt -> Change Quantity,1472,834,638,1404,804,5.11,1.82,13.00
+Overall,Change Approval for Purchase Order,Vendor creates invoice,Change Approval for Purchase Order -> Vendor creates invoice,853,830,23,852,829,43.89,25.54,132.23
+Overall,Vendor creates invoice,Change Price,Vendor creates invoice -> Change Price,854,803,51,847,796,6.38,2.51,13.59
+Overall,Record Goods Receipt,Change Delivery Indicator,Record Goods Receipt -> Change Delivery Indicator,733,725,8,727,719,5.55,1.70,11.96
+Overall,Record Goods Receipt,Cancel Goods Receipt,Record Goods Receipt -> Cancel Goods Receipt,1063,721,342,929,682,5.91,0.09,13.25
+Overall,Change Approval for Purchase Order,Receive Order Confirmation,Change Approval for Purchase Order -> Receive Order Confirmation,715,715,0,715,715,0.21,0.03,0.09
+Overall,Clear Invoice,Remove Payment Block,Clear Invoice -> Remove Payment Block,762,704,58,750,694,22.03,11.93,47.92
+Overall,Record Goods Receipt,Change Price,Record Goods Receipt -> Change Price,761,674,87,757,673,14.67,7.06,35.79
+Overall,Change Price,Change Price,Change Price -> Change Price,671,622,49,532,504,9.81,1.17,21.80
+Overall,Cancel Goods Receipt,Record Goods Receipt,Cancel Goods Receipt -> Record Goods Receipt,896,621,275,684,513,2.79,0.00,7.14
+Overall,Change Quantity,Record Invoice Receipt,Change Quantity -> Record Invoice Receipt,659,620,39,657,618,17.09,7.83,42.96
+Overall,Change Price,Change Quantity,Change Price -> Change Quantity,1104,609,495,1047,606,23.63,15.10,59.90
+Overall,Cancel Invoice Receipt,Remove Payment Block,Cancel Invoice Receipt -> Remove Payment Block,610,600,10,608,598,4.69,0.43,5.33
+Overall,Change Approval for Purchase Order,Release Purchase Order,Change Approval for Purchase Order -> Release Purchase Order,637,592,45,221,221,22.29,3.87,119.76
+Overall,Change Approval for Purchase Order,Record Invoice Receipt,Change Approval for Purchase Order -> Record Invoice Receipt,592,586,6,589,583,4.14,1.26,6.85
+Overall,Create Purchase Order Item,Release Purchase Order,Create Purchase Order Item -> Release Purchase Order,746,543,203,746,543,3.78,4.72,4.72
+Overall,Record Goods Receipt,Clear Invoice,Record Goods Receipt -> Clear Invoice,556,535,21,535,519,45.50,34.95,105.97
+Overall,Change Delivery Indicator,Record Invoice Receipt,Change Delivery Indicator -> Record Invoice Receipt,705,516,189,702,513,20.90,11.91,47.52
+Overall,Cancel Goods Receipt,Vendor creates debit memo,Cancel Goods Receipt -> Vendor creates debit memo,513,505,8,513,505,35.82,20.67,75.26
+Overall,Record Invoice Receipt,Change Quantity,Record Invoice Receipt -> Change Quantity,661,491,170,646,478,8.76,3.97,25.05
+Overall,Record Invoice Receipt,Vendor creates debit memo,Record Invoice Receipt -> Vendor creates debit memo,544,474,70,536,469,22.59,13.27,59.49
+Overall,Create Purchase Order Item,Change Delivery Indicator,Create Purchase Order Item -> Change Delivery Indicator,446,444,2,446,444,19.50,9.88,55.75
+Overall,Remove Payment Block,Record Invoice Receipt,Remove Payment Block -> Record Invoice Receipt,440,435,5,398,394,10.85,5.37,28.12
+Overall,Change Quantity,Change Price,Change Quantity -> Change Price,509,424,85,487,422,6.01,1.96,13.92
+Overall,Change Approval for Purchase Order,Change Price,Change Approval for Purchase Order -> Change Price,433,403,30,426,403,27.12,10.76,64.13
+Overall,Receive Order Confirmation,Change Quantity,Receive Order Confirmation -> Change Quantity,472,401,71,472,401,5.99,2.91,14.20
+Overall,Remove Payment Block,Record Goods Receipt,Remove Payment Block -> Record Goods Receipt,432,388,44,419,387,4.25,1.33,10.71
+Overall,Create Purchase Requisition Item,Release Purchase Requisition,Create Purchase Requisition Item -> Release Purchase Requisition,466,387,79,466,387,1.15,0.49,2.92
+Overall,Release Purchase Requisition,Create Purchase Order Item,Release Purchase Requisition -> Create Purchase Order Item,466,387,79,466,387,0.01,0.00,0.02
+Overall,Change Approval for Purchase Order,Change Quantity,Change Approval for Purchase Order -> Change Quantity,319,311,8,303,300,52.41,51.93,92.10
+Overall,Cancel Goods Receipt,Cancel Invoice Receipt,Cancel Goods Receipt -> Cancel Invoice Receipt,300,299,1,300,299,129.98,182.23,207.74
+Overall,Vendor creates debit memo,Record Invoice Receipt,Vendor creates debit memo -> Record Invoice Receipt,1315,299,1016,1295,298,17.81,10.66,40.53
+Overall,Record Goods Receipt,Cancel Invoice Receipt,Record Goods Receipt -> Cancel Invoice Receipt,356,298,58,356,298,42.64,25.86,99.97
+Overall,Remove Payment Block,Cancel Invoice Receipt,Remove Payment Block -> Cancel Invoice Receipt,337,297,40,335,296,17.26,9.23,39.99
+Overall,Record Invoice Receipt,Change Delivery Indicator,Record Invoice Receipt -> Change Delivery Indicator,270,266,4,270,266,13.07,5.86,35.49
+Overall,Change Price,Clear Invoice,Change Price -> Clear Invoice,282,257,25,281,256,38.64,30.13,84.85
+Overall,Create Purchase Order Item,Block Purchase Order Item,Create Purchase Order Item -> Block Purchase Order Item,252,252,0,252,252,28.76,22.20,57.12
+Overall,Reactivate Purchase Order Item,Record Goods Receipt,Reactivate Purchase Order Item -> Record Goods Receipt,260,251,9,260,251,4.40,0.08,13.97
+Overall,Remove Payment Block,Vendor creates invoice,Remove Payment Block -> Vendor creates invoice,311,247,64,295,233,7.18,3.52,16.27
+Overall,Change Approval for Purchase Order,Record Goods Receipt,Change Approval for Purchase Order -> Record Goods Receipt,251,246,5,247,242,25.29,16.04,49.99
+Overall,Create Purchase Order Item,Change Storage Location,Create Purchase Order Item -> Change Storage Location,250,231,19,250,231,6.91,3.90,15.90
+Overall,Delete Purchase Order Item,Reactivate Purchase Order Item,Delete Purchase Order Item -> Reactivate Purchase Order Item,272,230,42,270,228,3.76,0.10,8.70
+Overall,Vendor creates invoice,Change Delivery Indicator,Vendor creates invoice -> Change Delivery Indicator,232,226,6,232,226,3.52,2.41,7.60
+Overall,Vendor creates debit memo,Cancel Subsequent Invoice,Vendor creates debit memo -> Cancel Subsequent Invoice,228,219,9,227,218,17.44,12.60,36.50
+Overall,Cancel Subsequent Invoice,Clear Invoice,Cancel Subsequent Invoice -> Clear Invoice,226,217,9,225,216,23.35,16.82,57.18
+Overall,Vendor creates invoice,Remove Payment Block,Vendor creates invoice -> Remove Payment Block,216,215,1,211,210,13.32,3.40,70.70
+Overall,Receive Order Confirmation,Change Price,Receive Order Confirmation -> Change Price,221,207,14,221,207,6.77,4.90,15.04
+Overall,Change Delivery Indicator,Clear Invoice,Change Delivery Indicator -> Clear Invoice,265,206,59,265,206,44.08,41.06,76.96
+Overall,Cancel Subsequent Invoice,Remove Payment Block,Cancel Subsequent Invoice -> Remove Payment Block,206,198,8,205,197,0.56,0.32,0.66
+Overall,Change Quantity,Delete Purchase Order Item,Change Quantity -> Delete Purchase Order Item,229,197,32,229,197,10.38,3.83,27.95
+Overall,Change Quantity,Receive Order Confirmation,Change Quantity -> Receive Order Confirmation,236,194,42,236,194,1.63,0.08,4.69
+Overall,Change Delivery Indicator,Record Goods Receipt,Change Delivery Indicator -> Record Goods Receipt,705,188,517,691,187,6.47,1.26,22.92
+Overall,Change Storage Location,Record Goods Receipt,Change Storage Location -> Record Goods Receipt,195,182,13,195,182,4.65,0.32,11.71
+Overall,Cancel Goods Receipt,Cancel Goods Receipt,Cancel Goods Receipt -> Cancel Goods Receipt,291,178,113,156,105,1.86,0.00,4.96
+Overall,Record Service Entry Sheet,Record Goods Receipt,Record Service Entry Sheet -> Record Goods Receipt,18822,174,18648,3611,76,0.96,0.06,1.43
+Overall,Record Goods Receipt,Vendor creates debit memo,Record Goods Receipt -> Vendor creates debit memo,632,173,459,628,173,13.68,6.59,31.10
+Overall,Remove Payment Block,Remove Payment Block,Remove Payment Block -> Remove Payment Block,194,165,29,189,162,13.14,5.70,37.49
+Overall,Receive Order Confirmation,Update Order Confirmation,Receive Order Confirmation -> Update Order Confirmation,182,155,27,182,155,5.58,2.90,10.03
+Overall,Change Quantity,Clear Invoice,Change Quantity -> Clear Invoice,157,152,5,156,151,51.50,51.02,93.33
+Overall,Change Delivery Indicator,Vendor creates debit memo,Change Delivery Indicator -> Vendor creates debit memo,151,149,2,151,149,11.70,5.32,24.28
+Overall,Block Purchase Order Item,Delete Purchase Order Item,Block Purchase Order Item -> Delete Purchase Order Item,132,132,0,132,132,2.07,0.09,2.18
+Overall,Clear Invoice,Change Approval for Purchase Order,Clear Invoice -> Change Approval for Purchase Order,129,129,0,129,129,39.53,34.72,76.90
+Overall,Vendor creates invoice,Vendor creates debit memo,Vendor creates invoice -> Vendor creates debit memo,2680,129,2551,2557,127,10.21,5.00,23.19
+Overall,Vendor creates invoice,SRM: Created,Vendor creates invoice -> SRM: Created,129,123,6,126,120,40.27,21.33,100.61
+Overall,Change Delivery Indicator,Change Delivery Indicator,Change Delivery Indicator -> Change Delivery Indicator,177,121,56,164,115,4.94,0.91,9.98
+Overall,Change Approval for Purchase Order,Clear Invoice,Change Approval for Purchase Order -> Clear Invoice,119,119,0,119,119,41.06,44.78,59.11
+Overall,Clear Invoice,Vendor creates debit memo,Clear Invoice -> Vendor creates debit memo,122,118,4,121,118,45.47,29.30,123.53
+Overall,Change Price,Receive Order Confirmation,Change Price -> Receive Order Confirmation,138,117,21,138,117,1.08,0.93,1.81
+Overall,Record Invoice Receipt,Change Approval for Purchase Order,Record Invoice Receipt -> Change Approval for Purchase Order,114,113,1,114,113,24.12,14.22,47.98
+Overall,Clear Invoice,Change Price,Clear Invoice -> Change Price,119,112,7,117,110,49.24,21.85,131.87
+Overall,Vendor creates debit memo,Clear Invoice,Vendor creates debit memo -> Clear Invoice,188,109,79,186,109,17.78,14.56,35.01
+Overall,Change Approval for Purchase Order,Block Purchase Order Item,Change Approval for Purchase Order -> Block Purchase Order Item,107,107,0,107,107,163.37,168.69,168.69
+Overall,Change Delivery Indicator,Vendor creates invoice,Change Delivery Indicator -> Vendor creates invoice,221,107,114,218,106,5.37,1.55,8.93
+Overall,Vendor creates invoice,Record Service Entry Sheet,Vendor creates invoice -> Record Service Entry Sheet,347,103,244,137,53,11.84,4.79,23.82
+Overall,Record Invoice Receipt,Set Payment Block,Record Invoice Receipt -> Set Payment Block,102,102,0,102,102,40.32,45.99,63.03
+Overall,Change Price,Delete Purchase Order Item,Change Price -> Delete Purchase Order Item,110,102,8,110,102,36.04,12.98,107.20
+Overall,Remove Payment Block,Vendor creates debit memo,Remove Payment Block -> Vendor creates debit memo,105,100,5,105,100,19.28,12.78,55.06
+Overall,Vendor creates debit memo,Remove Payment Block,Vendor creates debit memo -> Remove Payment Block,140,100,40,139,100,9.39,3.10,41.49
+Overall,Remove Payment Block,Change Price,Remove Payment Block -> Change Price,120,98,22,120,98,12.14,7.75,34.85
+Overall,Receive Order Confirmation,Record Invoice Receipt,Receive Order Confirmation -> Record Invoice Receipt,100,97,3,100,97,15.17,6.30,34.65
+Overall,Update Order Confirmation,Record Goods Receipt,Update Order Confirmation -> Record Goods Receipt,105,96,9,105,96,9.97,7.13,20.19
+Overall,Record Invoice Receipt,Cancel Subsequent Invoice,Record Invoice Receipt -> Cancel Subsequent Invoice,97,95,2,97,95,6.69,3.97,18.11
+Overall,Vendor creates invoice,Cancel Goods Receipt,Vendor creates invoice -> Cancel Goods Receipt,98,94,4,67,63,4.00,2.46,9.35
+Overall,Record Subsequent Invoice,Clear Invoice,Record Subsequent Invoice -> Clear Invoice,97,92,5,95,90,16.53,7.03,48.66
+Overall,Block Purchase Order Item,Reactivate Purchase Order Item,Block Purchase Order Item -> Reactivate Purchase Order Item,117,91,26,116,91,9.83,0.85,21.90
+Overall,Cancel Goods Receipt,Vendor creates invoice,Cancel Goods Receipt -> Vendor creates invoice,145,90,55,138,90,5.34,3.06,14.50
+Overall,Change Quantity,Remove Payment Block,Change Quantity -> Remove Payment Block,92,89,3,92,89,18.84,5.90,47.65
+Overall,Remove Payment Block,Change Delivery Indicator,Remove Payment Block -> Change Delivery Indicator,91,88,3,91,88,11.54,6.14,27.06
+Overall,Change Quantity,Change Delivery Indicator,Change Quantity -> Change Delivery Indicator,1129,88,1041,1079,88,20.32,3.06,67.03
+Overall,Clear Invoice,Change Quantity,Clear Invoice -> Change Quantity,110,87,23,110,87,33.55,14.94,89.69
+Overall,Change Quantity,Change Approval for Purchase Order,Change Quantity -> Change Approval for Purchase Order,137,85,52,135,85,1.43,0.87,2.04
+Overall,Cancel Goods Receipt,Change Delivery Indicator,Cancel Goods Receipt -> Change Delivery Indicator,88,84,4,88,84,6.67,2.08,22.72
+Overall,Vendor creates invoice,Cancel Invoice Receipt,Vendor creates invoice -> Cancel Invoice Receipt,91,83,8,77,69,7.09,3.70,16.57
+Overall,Clear Invoice,Cancel Subsequent Invoice,Clear Invoice -> Cancel Subsequent Invoice,89,82,7,88,81,24.61,12.02,50.45
+Overall,Reactivate Purchase Order Item,Vendor creates invoice,Reactivate Purchase Order Item -> Vendor creates invoice,83,81,2,83,81,11.96,5.29,37.55
+Overall,Cancel Goods Receipt,Change Quantity,Cancel Goods Receipt -> Change Quantity,92,81,11,92,81,10.18,1.06,37.62
+Overall,Change Price,Cancel Goods Receipt,Change Price -> Cancel Goods Receipt,79,79,0,79,79,3.33,0.06,15.08
+Overall,Clear Invoice,Record Goods Receipt,Clear Invoice -> Record Goods Receipt,747,78,669,301,77,21.60,7.98,59.20
+Overall,Vendor creates debit memo,Create Purchase Order Item,Vendor creates debit memo -> Create Purchase Order Item,113,78,35,113,78,59.48,7.70,146.40
+Overall,Vendor creates invoice,Change Approval for Purchase Order,Vendor creates invoice -> Change Approval for Purchase Order,184,77,107,181,75,22.86,6.75,59.90
+Overall,Vendor creates debit memo,Vendor creates invoice,Vendor creates debit memo -> Vendor creates invoice,1901,75,1826,1856,73,4.39,3.00,8.00
+Overall,Remove Payment Block,Change Quantity,Remove Payment Block -> Change Quantity,117,75,42,116,74,5.30,2.81,13.59
+Overall,Vendor creates invoice,Receive Order Confirmation,Vendor creates invoice -> Receive Order Confirmation,76,75,1,76,75,3.51,2.47,9.19
+Overall,Change Delivery Indicator,Remove Payment Block,Change Delivery Indicator -> Remove Payment Block,104,69,35,104,69,22.23,6.05,73.90
+Overall,Change Approval for Purchase Order,Create Purchase Order Item,Change Approval for Purchase Order -> Create Purchase Order Item,233,63,170,233,63,19.07,10.27,44.41
+Overall,Record Invoice Receipt,Cancel Goods Receipt,Record Invoice Receipt -> Cancel Goods Receipt,63,63,0,63,63,10.70,4.77,27.80
+Overall,Change Storage Location,Vendor creates invoice,Change Storage Location -> Vendor creates invoice,70,62,8,70,62,7.91,5.17,17.92
+Overall,Cancel Goods Receipt,Delete Purchase Order Item,Cancel Goods Receipt -> Delete Purchase Order Item,65,59,6,65,59,1.76,0.01,5.06
+Overall,Cancel Goods Receipt,Record Invoice Receipt,Cancel Goods Receipt -> Record Invoice Receipt,95,58,37,93,58,11.40,5.53,30.41
+Overall,Update Order Confirmation,Vendor creates invoice,Update Order Confirmation -> Vendor creates invoice,74,57,17,74,57,8.38,6.45,21.41
+Overall,Vendor creates invoice,Reactivate Purchase Order Item,Vendor creates invoice -> Reactivate Purchase Order Item,63,57,6,63,57,4.59,3.57,12.01
+Overall,Clear Invoice,Record Subsequent Invoice,Clear Invoice -> Record Subsequent Invoice,55,55,0,55,55,34.56,18.73,92.11
+Overall,Vendor creates invoice,Create Purchase Requisition Item,Vendor creates invoice -> Create Purchase Requisition Item,61,54,7,61,54,58.78,28.00,172.10
+Overall,Vendor creates debit memo,Record Goods Receipt,Vendor creates debit memo -> Record Goods Receipt,1134,50,1084,1114,50,3.90,3.42,7.99
+Overall,Cancel Invoice Receipt,Cancel Invoice Receipt,Cancel Invoice Receipt -> Cancel Invoice Receipt,57,49,8,40,32,3.99,0.00,3.27
+Overall,Clear Invoice,Record Service Entry Sheet,Clear Invoice -> Record Service Entry Sheet,112,47,65,53,29,15.41,10.81,22.23
+Overall,Remove Payment Block,Cancel Subsequent Invoice,Remove Payment Block -> Cancel Subsequent Invoice,47,47,0,47,47,6.94,0.73,10.96
+Overall,Change Price,Change Approval for Purchase Order,Change Price -> Change Approval for Purchase Order,73,46,27,62,40,2.07,0.96,8.23
+Overall,Delete Purchase Order Item,Vendor creates invoice,Delete Purchase Order Item -> Vendor creates invoice,46,45,1,46,45,10.54,7.41,32.53
+Overall,Create Purchase Order Item,Vendor creates debit memo,Create Purchase Order Item -> Vendor creates debit memo,1050,45,1005,1050,45,7.98,2.52,15.62
+Overall,Clear Invoice,Cancel Goods Receipt,Clear Invoice -> Cancel Goods Receipt,45,44,1,41,40,38.15,30.63,81.99
+Overall,Record Subsequent Invoice,Remove Payment Block,Record Subsequent Invoice -> Remove Payment Block,43,43,0,42,42,27.27,11.00,90.71
+Overall,Remove Payment Block,Cancel Goods Receipt,Remove Payment Block -> Cancel Goods Receipt,44,43,1,44,43,9.05,0.67,23.44
+Overall,Record Service Entry Sheet,Record Service Entry Sheet,Record Service Entry Sheet -> Record Service Entry Sheet,139103,43,139060,3768,23,3.52,0.02,0.14
+Overall,Set Payment Block,Clear Invoice,Set Payment Block -> Clear Invoice,42,42,0,40,40,8.47,7.23,13.82
+Overall,Change Price,Vendor creates debit memo,Change Price -> Vendor creates debit memo,81,42,39,81,42,3.86,1.46,5.69
+Overall,Cancel Goods Receipt,Change Price,Cancel Goods Receipt -> Change Price,45,40,5,45,40,0.10,0.05,0.18
+Overall,Reactivate Purchase Order Item,Change Quantity,Reactivate Purchase Order Item -> Change Quantity,95,39,56,95,39,27.07,27.08,60.24
+Overall,Vendor creates debit memo,Cancel Goods Receipt,Vendor creates debit memo -> Cancel Goods Receipt,41,39,2,40,39,7.43,5.38,14.03
+Overall,Record Invoice Receipt,Record Subsequent Invoice,Record Invoice Receipt -> Record Subsequent Invoice,39,39,0,39,39,10.08,1.11,28.98
+Overall,Change Storage Location,Change Storage Location,Change Storage Location -> Change Storage Location,40,39,1,27,26,1.57,0.08,4.07
+Overall,Record Invoice Receipt,Release Purchase Order,Record Invoice Receipt -> Release Purchase Order,40,38,2,39,37,7.07,3.87,8.41
+Overall,Change Price,Cancel Invoice Receipt,Change Price -> Cancel Invoice Receipt,50,37,13,50,37,23.46,6.06,41.88
+Overall,Record Goods Receipt,Receive Order Confirmation,Record Goods Receipt -> Receive Order Confirmation,38,35,3,38,35,2.40,1.24,5.55
+Overall,Change Quantity,Vendor creates debit memo,Change Quantity -> Vendor creates debit memo,84,34,50,84,34,15.06,2.97,42.52
+Overall,Change Delivery Indicator,Cancel Invoice Receipt,Change Delivery Indicator -> Cancel Invoice Receipt,41,33,8,41,33,55.08,35.04,141.26
+Overall,Clear Invoice,Change Delivery Indicator,Clear Invoice -> Change Delivery Indicator,33,33,0,33,33,27.74,11.03,59.92
+Overall,Change Delivery Indicator,Change Quantity,Change Delivery Indicator -> Change Quantity,141,33,108,140,33,7.06,0.98,22.95
+Overall,Record Goods Receipt,Change Approval for Purchase Order,Record Goods Receipt -> Change Approval for Purchase Order,33,32,1,32,31,3.40,4.04,6.17
+Overall,Vendor creates invoice,Change Storage Location,Vendor creates invoice -> Change Storage Location,31,31,0,31,31,3.85,3.45,8.68
+Overall,Reactivate Purchase Order Item,Delete Purchase Order Item,Reactivate Purchase Order Item -> Delete Purchase Order Item,33,31,2,33,31,5.47,1.05,10.92
+Overall,Remove Payment Block,Release Purchase Order,Remove Payment Block -> Release Purchase Order,31,29,2,31,29,12.10,16.29,18.62
+Overall,Vendor creates invoice,Record Subsequent Invoice,Vendor creates invoice -> Record Subsequent Invoice,29,28,1,29,28,15.64,15.11,30.54
+Overall,Record Invoice Receipt,SRM: Created,Record Invoice Receipt -> SRM: Created,28,28,0,27,27,8.09,6.75,15.62
+Overall,Record Goods Receipt,Release Purchase Order,Record Goods Receipt -> Release Purchase Order,29,28,1,29,28,4.70,4.09,6.94
+Overall,Cancel Invoice Receipt,Vendor creates debit memo,Cancel Invoice Receipt -> Vendor creates debit memo,29,27,2,29,27,3.12,0.37,14.80
+Overall,Change Approval for Purchase Order,Delete Purchase Order Item,Change Approval for Purchase Order -> Delete Purchase Order Item,53,25,28,53,25,98.55,19.83,242.15
+Overall,Record Invoice Receipt,Record Service Entry Sheet,Record Invoice Receipt -> Record Service Entry Sheet,56,25,31,37,19,9.58,8.14,15.88
+Overall,Clear Invoice,Delete Purchase Order Item,Clear Invoice -> Delete Purchase Order Item,27,24,3,27,24,47.27,1.99,178.73
+Overall,Clear Invoice,SRM: Created,Clear Invoice -> SRM: Created,24,23,1,23,22,33.37,18.66,88.03
+Overall,Clear Invoice,SRM: In Transfer to Execution Syst.,Clear Invoice -> SRM: In Transfer to Execution Syst.,78,22,56,78,22,154.62,181.95,278.57
+Overall,Change Quantity,Cancel Goods Receipt,Change Quantity -> Cancel Goods Receipt,26,22,4,26,22,4.08,0.26,12.30
+Overall,Block Purchase Order Item,Vendor creates invoice,Block Purchase Order Item -> Vendor creates invoice,23,21,2,23,21,15.67,10.40,20.54
+Overall,Record Invoice Receipt,Change Storage Location,Record Invoice Receipt -> Change Storage Location,21,21,0,21,21,2.91,2.41,6.92
+Overall,Change Price,Change Delivery Indicator,Change Price -> Change Delivery Indicator,26,20,6,25,20,6.91,4.37,14.96
+Overall,Vendor creates invoice,Release Purchase Order,Vendor creates invoice -> Release Purchase Order,22,20,2,22,20,3.05,2.92,5.41
+Overall,Cancel Invoice Receipt,Vendor creates invoice,Cancel Invoice Receipt -> Vendor creates invoice,24,20,4,22,19,5.38,2.34,15.84
+Overall,Change Storage Location,Change Quantity,Change Storage Location -> Change Quantity,27,20,7,27,20,6.73,1.23,20.19
+Overall,Create Purchase Order Item,Record Service Entry Sheet,Create Purchase Order Item -> Record Service Entry Sheet,2072,20,2052,2072,20,15.28,0.59,41.87
+Overall,Change Quantity,Block Purchase Order Item,Change Quantity -> Block Purchase Order Item,23,19,4,23,19,17.56,21.84,21.85
+Overall,Vendor creates invoice,SRM: In Transfer to Execution Syst.,Vendor creates invoice -> SRM: In Transfer to Execution Syst.,25,19,6,24,19,6.64,1.59,10.00
+Overall,Reactivate Purchase Order Item,Record Invoice Receipt,Reactivate Purchase Order Item -> Record Invoice Receipt,20,18,2,20,18,15.89,13.62,20.47
+Overall,Release Purchase Order,Change Price,Release Purchase Order -> Change Price,48,18,30,37,17,1.05,1.09,1.09
+Overall,SRM: Change was Transmitted,Vendor creates invoice,SRM: Change was Transmitted -> Vendor creates invoice,295,17,278,295,17,6.78,3.51,15.59
+Overall,Record Goods Receipt,Block Purchase Order Item,Record Goods Receipt -> Block Purchase Order Item,15,15,0,15,15,8.30,6.00,21.66
+Overall,Delete Purchase Order Item,Change Approval for Purchase Order,Delete Purchase Order Item -> Change Approval for Purchase Order,301,15,286,301,15,4.55,4.05,8.00
+Overall,Update Order Confirmation,Change Quantity,Update Order Confirmation -> Change Quantity,16,15,1,16,15,5.31,2.98,9.86
+Overall,Vendor creates invoice,Update Order Confirmation,Vendor creates invoice -> Update Order Confirmation,16,15,1,16,15,3.57,0.59,10.50
+Overall,Remove Payment Block,Set Payment Block,Remove Payment Block -> Set Payment Block,14,14,0,14,14,43.58,60.97,68.46
+Overall,Cancel Goods Receipt,Clear Invoice,Cancel Goods Receipt -> Clear Invoice,24,14,10,23,13,25.84,17.15,62.34
+Overall,Record Service Entry Sheet,Vendor creates invoice,Record Service Entry Sheet -> Vendor creates invoice,2765,14,2751,1788,13,4.43,1.48,10.61
+Overall,Cancel Invoice Receipt,Change Delivery Indicator,Cancel Invoice Receipt -> Change Delivery Indicator,13,13,0,13,13,14.87,8.97,35.73
+Overall,Record Goods Receipt,Record Service Entry Sheet,Record Goods Receipt -> Record Service Entry Sheet,22665,13,22652,5098,12,10.29,8.66,28.06
+Overall,Update Order Confirmation,Delete Purchase Order Item,Update Order Confirmation -> Delete Purchase Order Item,13,13,0,13,13,6.42,3.72,13.07
+Overall,Change Delivery Indicator,Delete Purchase Order Item,Change Delivery Indicator -> Delete Purchase Order Item,17,13,4,17,13,2.08,0.06,6.36
+Overall,Change Quantity,Cancel Invoice Receipt,Change Quantity -> Cancel Invoice Receipt,12,12,0,12,12,91.91,65.77,179.47
+Overall,Vendor creates invoice,Delete Purchase Order Item,Vendor creates invoice -> Delete Purchase Order Item,13,12,1,13,12,3.55,1.93,7.59
+Overall,Vendor creates invoice,Block Purchase Order Item,Vendor creates invoice -> Block Purchase Order Item,54,11,43,54,11,4.73,5.69,9.47
+Overall,Record Service Entry Sheet,Record Invoice Receipt,Record Service Entry Sheet -> Record Invoice Receipt,1970,11,1959,725,8,5.49,2.35,11.22
+Overall,Set Payment Block,Remove Payment Block,Set Payment Block -> Remove Payment Block,10,10,0,10,10,24.47,15.01,49.86
+Overall,Cancel Invoice Receipt,Cancel Goods Receipt,Cancel Invoice Receipt -> Cancel Goods Receipt,10,10,0,10,10,11.67,7.61,23.85
+Overall,Change Storage Location,Delete Purchase Order Item,Change Storage Location -> Delete Purchase Order Item,14,10,4,14,10,18.91,4.80,48.02
+Overall,Vendor creates debit memo,Change Delivery Indicator,Vendor creates debit memo -> Change Delivery Indicator,13,10,3,13,10,6.72,3.91,17.74
+Overall,Cancel Goods Receipt,Remove Payment Block,Cancel Goods Receipt -> Remove Payment Block,17,10,7,17,10,1.45,0.55,2.64
+Overall,Change Price,Record Service Entry Sheet,Change Price -> Record Service Entry Sheet,24,10,14,21,8,0.04,0.01,0.14
+Overall,Record Service Entry Sheet,Change Price,Record Service Entry Sheet -> Change Price,77,10,67,54,10,0.15,0.00,0.71
+Overall,Change Price,Block Purchase Order Item,Change Price -> Block Purchase Order Item,9,9,0,9,9,40.76,40.05,43.24
+Overall,Change Storage Location,Change Price,Change Storage Location -> Change Price,18,9,9,18,9,24.11,26.98,27.19
+Overall,Delete Purchase Order Item,Clear Invoice,Delete Purchase Order Item -> Clear Invoice,9,9,0,9,9,29.52,22.99,47.81
+Overall,Cancel Subsequent Invoice,Record Invoice Receipt,Cancel Subsequent Invoice -> Record Invoice Receipt,9,9,0,9,9,21.23,17.91,52.08
+Overall,Change Approval for Purchase Order,Change Storage Location,Change Approval for Purchase Order -> Change Storage Location,10,9,1,10,9,19.61,15.07,26.97
+Overall,Reactivate Purchase Order Item,Block Purchase Order Item,Reactivate Purchase Order Item -> Block Purchase Order Item,9,9,0,8,8,21.90,7.22,65.02
+Overall,Change Quantity,Change Storage Location,Change Quantity -> Change Storage Location,13,9,4,13,9,5.90,4.65,10.50
+Overall,Record Invoice Receipt,Receive Order Confirmation,Record Invoice Receipt -> Receive Order Confirmation,11,9,2,11,9,3.79,0.95,8.51
+Overall,Cancel Invoice Receipt,Record Subsequent Invoice,Cancel Invoice Receipt -> Record Subsequent Invoice,11,9,2,11,9,1.01,0.05,1.82
+Overall,Set Payment Block,Change Approval for Purchase Order,Set Payment Block -> Change Approval for Purchase Order,8,8,0,8,8,21.50,21.50,28.03
+Overall,Change Price,Change Storage Location,Change Price -> Change Storage Location,30,8,22,30,8,10.49,9.48,21.29
+Overall,Vendor creates debit memo,Vendor creates debit memo,Vendor creates debit memo -> Vendor creates debit memo,13,8,5,13,8,16.50,7.50,39.40
+Overall,Record Invoice Receipt,Block Purchase Order Item,Record Invoice Receipt -> Block Purchase Order Item,34,8,26,34,8,7.31,6.51,16.65
+Overall,Record Goods Receipt,Delete Purchase Order Item,Record Goods Receipt -> Delete Purchase Order Item,8,8,0,8,8,16.05,4.48,40.82
+Overall,Change Storage Location,Clear Invoice,Change Storage Location -> Clear Invoice,7,7,0,7,7,42.58,48.51,48.51
+Overall,Change Approval for Purchase Order,Reactivate Purchase Order Item,Change Approval for Purchase Order -> Reactivate Purchase Order Item,7,7,0,7,7,31.15,31.15,31.15
+Overall,Remove Payment Block,Record Subsequent Invoice,Remove Payment Block -> Record Subsequent Invoice,8,7,1,8,7,13.70,7.24,26.66
+Overall,Update Order Confirmation,Record Invoice Receipt,Update Order Confirmation -> Record Invoice Receipt,7,7,0,7,7,6.51,4.74,12.99
+Overall,Change Price,Record Subsequent Invoice,Change Price -> Record Subsequent Invoice,7,7,0,7,7,9.17,3.22,22.37
+Overall,Update Order Confirmation,Update Order Confirmation,Update Order Confirmation -> Update Order Confirmation,15,7,8,13,6,3.11,0.94,7.51
+Overall,Record Goods Receipt,Change Storage Location,Record Goods Receipt -> Change Storage Location,7,7,0,7,7,1.22,0.20,3.35
+Overall,Change Delivery Indicator,Cancel Goods Receipt,Change Delivery Indicator -> Cancel Goods Receipt,10,7,3,10,7,9.12,0.05,25.55
+Overall,Change Storage Location,Record Invoice Receipt,Change Storage Location -> Record Invoice Receipt,6,6,0,6,6,59.07,14.22,153.95
+Overall,Receive Order Confirmation,Change Delivery Indicator,Receive Order Confirmation -> Change Delivery Indicator,8,6,2,8,6,9.48,6.13,20.67
+Overall,Record Invoice Receipt,Update Order Confirmation,Record Invoice Receipt -> Update Order Confirmation,6,6,0,6,6,15.80,4.92,37.68
+Overall,Vendor creates debit memo,Change Quantity,Vendor creates debit memo -> Change Quantity,51,6,45,51,6,3.09,3.41,4.88
+Overall,Cancel Invoice Receipt,Delete Purchase Order Item,Cancel Invoice Receipt -> Delete Purchase Order Item,6,6,0,6,6,5.61,2.53,14.30
+Overall,Cancel Subsequent Invoice,Record Subsequent Invoice,Cancel Subsequent Invoice -> Record Subsequent Invoice,8,6,2,8,6,12.64,0.84,37.08
+Overall,Change Quantity,Release Purchase Order,Change Quantity -> Release Purchase Order,33,6,27,25,6,0.68,0.52,1.51
+Overall,Release Purchase Order,Vendor creates invoice,Release Purchase Order -> Vendor creates invoice,10,6,4,9,6,3.81,0.26,10.93
+Overall,Record Goods Receipt,Update Order Confirmation,Record Goods Receipt -> Update Order Confirmation,6,6,0,6,6,0.45,0.13,1.20
+Overall,Record Subsequent Invoice,Cancel Subsequent Invoice,Record Subsequent Invoice -> Cancel Subsequent Invoice,6,6,0,6,6,5.03,0.06,15.03
+Overall,Reactivate Purchase Order Item,Receive Order Confirmation,Reactivate Purchase Order Item -> Receive Order Confirmation,6,6,0,6,6,0.04,0.04,0.05
+Overall,Update Order Confirmation,Clear Invoice,Update Order Confirmation -> Clear Invoice,5,5,0,5,5,54.84,51.08,62.36
+Overall,Change Delivery Indicator,Change Price,Change Delivery Indicator -> Change Price,14,5,9,14,5,13.51,13.89,22.46
+Overall,Cancel Subsequent Invoice,Vendor creates debit memo,Cancel Subsequent Invoice -> Vendor creates debit memo,5,5,0,5,5,6.78,6.38,11.24
+Overall,SRM: In Transfer to Execution Syst.,SRM: Created,SRM: In Transfer to Execution Syst. -> SRM: Created,5,5,0,5,5,7.86,4.80,13.97
+Overall,Record Goods Receipt,Cancel Subsequent Invoice,Record Goods Receipt -> Cancel Subsequent Invoice,5,5,0,5,5,7.59,3.15,17.88
+Overall,Change Storage Location,Receive Order Confirmation,Change Storage Location -> Receive Order Confirmation,5,5,0,5,5,1.85,1.09,4.24
+Overall,Cancel Invoice Receipt,Change Price,Cancel Invoice Receipt -> Change Price,5,5,0,5,5,2.83,0.93,6.18
+Overall,Remove Payment Block,Record Service Entry Sheet,Remove Payment Block -> Record Service Entry Sheet,7,5,2,7,5,2.65,0.03,7.17
+Overall,Release Purchase Order,Change Quantity,Release Purchase Order -> Change Quantity,41,5,36,41,5,0.28,0.00,0.78
+Overall,SRM: Created,SRM: Created,SRM: Created -> SRM: Created,6,5,1,6,5,0.01,0.00,0.02
+Overall,Vendor creates invoice,Set Payment Block,Vendor creates invoice -> Set Payment Block,4,4,0,4,4,15.68,15.68,15.68
+Overall,Remove Payment Block,Change Approval for Purchase Order,Remove Payment Block -> Change Approval for Purchase Order,4,4,0,4,4,15.37,15.18,15.71
+Overall,Remove Payment Block,Delete Purchase Order Item,Remove Payment Block -> Delete Purchase Order Item,4,4,0,4,4,9.17,7.84,19.37
+Overall,Vendor creates invoice,Cancel Subsequent Invoice,Vendor creates invoice -> Cancel Subsequent Invoice,4,4,0,3,3,20.34,7.03,48.94
+Overall,Receive Order Confirmation,Change Storage Location,Receive Order Confirmation -> Change Storage Location,4,4,0,4,4,6.66,4.35,11.86
+Overall,Change Quantity,Update Order Confirmation,Change Quantity -> Update Order Confirmation,13,4,9,13,4,1.35,1.25,2.54
+Overall,Change Storage Location,Cancel Goods Receipt,Change Storage Location -> Cancel Goods Receipt,8,4,4,8,4,0.86,0.86,1.46
+Overall,Delete Purchase Order Item,Remove Payment Block,Delete Purchase Order Item -> Remove Payment Block,4,4,0,4,4,0.26,0.28,0.37
+Overall,Change Price,Cancel Subsequent Invoice,Change Price -> Cancel Subsequent Invoice,4,4,0,4,4,1.39,0.19,3.69
+Overall,Cancel Goods Receipt,SRM: Created,Cancel Goods Receipt -> SRM: Created,4,4,0,4,4,0.01,0.01,0.01
+Overall,Record Subsequent Invoice,Record Subsequent Invoice,Record Subsequent Invoice -> Record Subsequent Invoice,4,4,0,3,3,0.22,0.00,0.62
+Overall,Receive Order Confirmation,Clear Invoice,Receive Order Confirmation -> Clear Invoice,3,3,0,3,3,63.86,69.06,76.48
+Overall,SRM: In Transfer to Execution Syst.,Record Goods Receipt,SRM: In Transfer to Execution Syst. -> Record Goods Receipt,19,3,16,19,3,22.44,33.17,33.17
+Overall,Delete Purchase Order Item,Release Purchase Order,Delete Purchase Order Item -> Release Purchase Order,16,3,13,16,3,14.34,21.13,21.13
+Overall,Change Approval for Purchase Order,Cancel Goods Receipt,Change Approval for Purchase Order -> Cancel Goods Receipt,3,3,0,3,3,38.30,20.86,62.71
+Overall,Record Invoice Receipt,Delete Purchase Order Item,Record Invoice Receipt -> Delete Purchase Order Item,3,3,0,3,3,24.81,12.76,48.11
+Overall,Release Purchase Order,Clear Invoice,Release Purchase Order -> Clear Invoice,3,3,0,3,3,9.13,9.13,9.13
+Overall,Record Invoice Receipt,SRM: In Transfer to Execution Syst.,Record Invoice Receipt -> SRM: In Transfer to Execution Syst.,9,3,6,9,3,14.45,8.20,23.21
+Overall,Clear Invoice,Block Purchase Order Item,Clear Invoice -> Block Purchase Order Item,3,3,0,3,3,5.66,5.06,6.55
+Overall,Vendor creates debit memo,Change Price,Vendor creates debit memo -> Change Price,37,3,34,37,3,3.45,2.44,4.86
+Overall,Change Approval for Purchase Order,Remove Payment Block,Change Approval for Purchase Order -> Remove Payment Block,3,3,0,3,3,1.38,1.78,2.15
+Overall,Release Purchase Order,Create Purchase Order Item,Release Purchase Order -> Create Purchase Order Item,8,3,5,8,3,1.16,1.40,1.86
+Overall,Clear Invoice,Set Payment Block,Clear Invoice -> Set Payment Block,3,3,0,3,3,0.56,0.77,0.77
+Overall,Cancel Subsequent Invoice,Cancel Invoice Receipt,Cancel Subsequent Invoice -> Cancel Invoice Receipt,3,3,0,3,3,5.63,0.69,13.10
+Overall,Cancel Invoice Receipt,Cancel Subsequent Invoice,Cancel Invoice Receipt -> Cancel Subsequent Invoice,3,3,0,3,3,2.06,0.36,4.73
+Overall,Cancel Goods Receipt,Record Service Entry Sheet,Cancel Goods Receipt -> Record Service Entry Sheet,71,3,68,48,3,1.37,0.08,3.24
+Overall,Record Subsequent Invoice,Vendor creates invoice,Record Subsequent Invoice -> Vendor creates invoice,3,3,0,3,3,2.18,0.01,5.22
+Overall,Release Purchase Order,Delete Purchase Order Item,Release Purchase Order -> Delete Purchase Order Item,9,3,6,9,3,0.01,0.01,0.01
+Overall,Cancel Goods Receipt,Change Storage Location,Cancel Goods Receipt -> Change Storage Location,3,3,0,3,3,0.00,0.00,0.00
+Overall,Change Currency,Create Purchase Order Item,Change Currency -> Create Purchase Order Item,2,2,0,2,2,121.56,121.56,122.67
+Overall,Clear Invoice,Change Storage Location,Clear Invoice -> Change Storage Location,2,2,0,2,2,69.22,69.22,69.22
+Overall,Block Purchase Order Item,Clear Invoice,Block Purchase Order Item -> Clear Invoice,2,2,0,2,2,51.04,51.04,51.88
+Overall,Change Delivery Indicator,Record Subsequent Invoice,Change Delivery Indicator -> Record Subsequent Invoice,2,2,0,2,2,32.44,32.44,57.63
+Overall,Cancel Subsequent Invoice,Change Price,Cancel Subsequent Invoice -> Change Price,2,2,0,2,2,27.99,27.99,27.99
+Overall,Change Quantity,Cancel Subsequent Invoice,Change Quantity -> Cancel Subsequent Invoice,2,2,0,2,2,23.22,23.22,23.22
+Overall,Record Subsequent Invoice,Change Price,Record Subsequent Invoice -> Change Price,2,2,0,2,2,21.44,21.44,37.91
+Overall,Change Delivery Indicator,Cancel Subsequent Invoice,Change Delivery Indicator -> Cancel Subsequent Invoice,2,2,0,2,2,18.02,18.02,32.39
+Overall,Cancel Invoice Receipt,Record Goods Receipt,Cancel Invoice Receipt -> Record Goods Receipt,15,2,13,13,2,9.21,9.21,16.54
+Overall,Cancel Invoice Receipt,Change Quantity,Cancel Invoice Receipt -> Change Quantity,3,2,1,3,2,4.48,4.48,6.41
+Overall,Reactivate Purchase Order Item,Change Price,Reactivate Purchase Order Item -> Change Price,15,2,13,15,2,4.37,4.37,7.86
+Overall,Cancel Subsequent Invoice,Vendor creates invoice,Cancel Subsequent Invoice -> Vendor creates invoice,2,2,0,2,2,3.52,3.52,5.09
+Overall,Cancel Subsequent Invoice,Cancel Subsequent Invoice,Cancel Subsequent Invoice -> Cancel Subsequent Invoice,2,2,0,2,2,3.49,3.49,6.27
+Overall,Record Subsequent Invoice,Cancel Invoice Receipt,Record Subsequent Invoice -> Cancel Invoice Receipt,2,2,0,2,2,3.37,3.37,6.06
+Overall,SRM: Change was Transmitted,Record Goods Receipt,SRM: Change was Transmitted -> Record Goods Receipt,110,2,108,110,2,2.96,2.96,5.32
+Overall,Create Purchase Order Item,Change payment term,Create Purchase Order Item -> Change payment term,3,2,1,3,2,1.50,1.50,2.66
+Overall,Vendor creates debit memo,Record Subsequent Invoice,Vendor creates debit memo -> Record Subsequent Invoice,4,2,2,4,2,0.76,0.76,0.76
+Overall,Update Order Confirmation,Receive Order Confirmation,Update Order Confirmation -> Receive Order Confirmation,2,2,0,2,2,0.52,0.52,0.92
+Overall,SRM: Created,Cancel Goods Receipt,SRM: Created -> Cancel Goods Receipt,2,2,0,2,2,0.08,0.08,0.08
+Overall,SRM: Created,Record Goods Receipt,SRM: Created -> Record Goods Receipt,6,2,4,6,2,0.07,0.07,0.08
+Overall,Cancel Goods Receipt,Release Purchase Order,Cancel Goods Receipt -> Release Purchase Order,2,2,0,2,2,0.06,0.06,0.10
+Overall,Reactivate Purchase Order Item,Cancel Goods Receipt,Reactivate Purchase Order Item -> Cancel Goods Receipt,2,2,0,2,2,0.05,0.05,0.07
+Overall,SRM: Created,Clear Invoice,SRM: Created -> Clear Invoice,2,2,0,2,2,0.04,0.04,0.04
+Overall,Delete Purchase Order Item,Change Delivery Indicator,Delete Purchase Order Item -> Change Delivery Indicator,6,2,4,6,2,0.00,0.00,0.00
+Overall,Change Storage Location,Block Purchase Order Item,Change Storage Location -> Block Purchase Order Item,1,1,0,1,1,203.18,203.18,203.18
+Overall,Change Approval for Purchase Order,Cancel Invoice Receipt,Change Approval for Purchase Order -> Cancel Invoice Receipt,2,1,1,2,1,181.14,181.14,181.14
+Overall,Change payment term,Record Goods Receipt,Change payment term -> Record Goods Receipt,4,1,3,4,1,66.99,66.99,66.99
+Overall,SRM: In Transfer to Execution Syst.,Vendor creates invoice,SRM: In Transfer to Execution Syst. -> Vendor creates invoice,1,1,0,1,1,61.41,61.41,61.41
+Overall,Block Purchase Order Item,Vendor creates debit memo,Block Purchase Order Item -> Vendor creates debit memo,1,1,0,1,1,54.40,54.40,54.40
+Overall,Reactivate Purchase Order Item,Remove Payment Block,Reactivate Purchase Order Item -> Remove Payment Block,1,1,0,1,1,43.13,43.13,43.13
+Overall,Receive Order Confirmation,Cancel Goods Receipt,Receive Order Confirmation -> Cancel Goods Receipt,1,1,0,1,1,27.95,27.95,27.95
+Overall,Change Delivery Indicator,Block Purchase Order Item,Change Delivery Indicator -> Block Purchase Order Item,6,1,5,6,1,26.09,26.09,26.09
+Overall,Change Storage Location,Change Delivery Indicator,Change Storage Location -> Change Delivery Indicator,2,1,1,2,1,18.84,18.84,18.84
+Overall,Change payment term,Change Storage Location,Change payment term -> Change Storage Location,1,1,0,1,1,17.73,17.73,17.73
+Overall,Set Payment Block,Cancel Subsequent Invoice,Set Payment Block -> Cancel Subsequent Invoice,1,1,0,1,1,14.24,14.24,14.24
+Overall,Remove Payment Block,Change Storage Location,Remove Payment Block -> Change Storage Location,1,1,0,1,1,13.19,13.19,13.19
+Overall,Change Storage Location,Remove Payment Block,Change Storage Location -> Remove Payment Block,1,1,0,1,1,11.21,11.21,11.21
+Overall,Record Service Entry Sheet,Cancel Invoice Receipt,Record Service Entry Sheet -> Cancel Invoice Receipt,17,1,16,15,1,7.06,7.06,7.06
+Overall,Reactivate Purchase Order Item,Clear Invoice,Reactivate Purchase Order Item -> Clear Invoice,1,1,0,1,1,7.06,7.06,7.06
+Overall,Update Order Confirmation,Change Price,Update Order Confirmation -> Change Price,3,1,2,3,1,6.90,6.90,6.90
+Overall,Receive Order Confirmation,Change Approval for Purchase Order,Receive Order Confirmation -> Change Approval for Purchase Order,1,1,0,1,1,5.94,5.94,5.94
+Overall,Create Purchase Order Item,Update Order Confirmation,Create Purchase Order Item -> Update Order Confirmation,1,1,0,1,1,4.71,4.71,4.71
+Overall,Remove Payment Block,Update Order Confirmation,Remove Payment Block -> Update Order Confirmation,1,1,0,1,1,3.82,3.82,3.82
+Overall,Change Final Invoice Indicator,Record Goods Receipt,Change Final Invoice Indicator -> Record Goods Receipt,1,1,0,1,1,1.30,1.30,1.30
+Overall,Set Payment Block,Cancel Invoice Receipt,Set Payment Block -> Cancel Invoice Receipt,1,1,0,1,1,1.17,1.17,1.17
+Overall,Record Service Entry Sheet,Clear Invoice,Record Service Entry Sheet -> Clear Invoice,347,1,346,132,1,1.08,1.08,1.08
+Overall,Cancel Goods Receipt,Block Purchase Order Item,Cancel Goods Receipt -> Block Purchase Order Item,1,1,0,1,1,0.96,0.96,0.96
+Overall,Vendor creates debit memo,Reactivate Purchase Order Item,Vendor creates debit memo -> Reactivate Purchase Order Item,5,1,4,5,1,0.67,0.67,0.67
+Overall,Create Purchase Order Item,SRM: Created,Create Purchase Order Item -> SRM: Created,30,1,29,30,1,0.65,0.65,0.65
+Overall,Set Payment Block,Change Price,Set Payment Block -> Change Price,1,1,0,1,1,0.63,0.63,0.63
+Overall,SRM: In Transfer to Execution Syst.,Remove Payment Block,SRM: In Transfer to Execution Syst. -> Remove Payment Block,1,1,0,1,1,0.47,0.47,0.47
+Overall,Remove Payment Block,Receive Order Confirmation,Remove Payment Block -> Receive Order Confirmation,1,1,0,1,1,0.43,0.43,0.43
+Overall,Delete Purchase Order Item,Vendor creates debit memo,Delete Purchase Order Item -> Vendor creates debit memo,1,1,0,1,1,0.37,0.37,0.37
+Overall,Release Purchase Order,Remove Payment Block,Release Purchase Order -> Remove Payment Block,1,1,0,1,1,0.27,0.27,0.27
+Overall,Reactivate Purchase Order Item,Change Storage Location,Reactivate Purchase Order Item -> Change Storage Location,1,1,0,1,1,0.25,0.25,0.25
+Overall,Cancel Subsequent Invoice,Record Goods Receipt,Cancel Subsequent Invoice -> Record Goods Receipt,4,1,3,4,1,0.20,0.20,0.20
+Overall,SRM: Created,SRM: In Transfer to Execution Syst.,SRM: Created -> SRM: In Transfer to Execution Syst.,1,1,0,1,1,0.06,0.06,0.06
+Overall,SRM: Created,Record Invoice Receipt,SRM: Created -> Record Invoice Receipt,1,1,0,1,1,0.04,0.04,0.04
+Overall,SRM: In Transfer to Execution Syst.,Cancel Goods Receipt,SRM: In Transfer to Execution Syst. -> Cancel Goods Receipt,1,1,0,1,1,0.04,0.04,0.04
+Overall,SRM: In Transfer to Execution Syst.,SRM: Transfer Failed (E.Sys.),SRM: In Transfer to Execution Syst. -> SRM: Transfer Failed (E.Sys.),45,1,44,45,1,0.00,0.00,0.00
+Overall,Create Purchase Order Item,Change Final Invoice Indicator,Create Purchase Order Item -> Change Final Invoice Indicator,1,1,0,1,1,0.00,0.00,0.00
+Overall,SRM: In Transfer to Execution Syst.,Change Delivery Indicator,SRM: In Transfer to Execution Syst. -> Change Delivery Indicator,12,1,11,12,1,0.00,0.00,0.00
+Overall,SRM: In Transfer to Execution Syst.,Change Price,SRM: In Transfer to Execution Syst. -> Change Price,8,1,7,7,1,0.00,0.00,0.00
+Overall,SRM: In Transfer to Execution Syst.,Create Purchase Order Item,SRM: In Transfer to Execution Syst. -> Create Purchase Order Item,226,1,225,226,1,0.00,0.00,0.00
+Overall,Block Purchase Order Item,Change Quantity,Block Purchase Order Item -> Change Quantity,72,0,72,72,0,,,
+Overall,Record Invoice Receipt,SRM: Ordered,Record Invoice Receipt -> SRM: Ordered,2,0,2,2,0,,,
+Overall,Record Service Entry Sheet,Cancel Subsequent Invoice,Record Service Entry Sheet -> Cancel Subsequent Invoice,1,0,1,1,0,,,
+Overall,Record Invoice Receipt,SRM: Complete,Record Invoice Receipt -> SRM: Complete,1,0,1,1,0,,,
+Overall,Record Service Entry Sheet,Remove Payment Block,Record Service Entry Sheet -> Remove Payment Block,13,0,13,13,0,,,
+Overall,Record Service Entry Sheet,SRM: Complete,Record Service Entry Sheet -> SRM: Complete,4,0,4,4,0,,,
+Overall,Record Service Entry Sheet,SRM: Created,Record Service Entry Sheet -> SRM: Created,11,0,11,11,0,,,
+Overall,Record Service Entry Sheet,SRM: In Transfer to Execution Syst.,Record Service Entry Sheet -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+Overall,Record Service Entry Sheet,SRM: Ordered,Record Service Entry Sheet -> SRM: Ordered,1,0,1,1,0,,,
+Overall,Record Service Entry Sheet,Vendor creates debit memo,Record Service Entry Sheet -> Vendor creates debit memo,43,0,43,41,0,,,
+Overall,Record Subsequent Invoice,Record Goods Receipt,Record Subsequent Invoice -> Record Goods Receipt,1,0,1,1,0,,,
+Overall,SRM: Awaiting Approval,SRM: Document Completed,SRM: Awaiting Approval -> SRM: Document Completed,1622,0,1622,1434,0,,,
+Overall,SRM: Awaiting Approval,SRM: In Transfer to Execution Syst.,SRM: Awaiting Approval -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+Overall,SRM: Awaiting Approval,SRM: Ordered,SRM: Awaiting Approval -> SRM: Ordered,1,0,1,1,0,,,
+Overall,SRM: Change was Transmitted,Create Purchase Order Item,SRM: Change was Transmitted -> Create Purchase Order Item,819,0,819,819,0,,,
+Overall,Record Goods Receipt,SRM: Created,Record Goods Receipt -> SRM: Created,2,0,2,2,0,,,
+Overall,Record Goods Receipt,SRM: Complete,Record Goods Receipt -> SRM: Complete,5,0,5,5,0,,,
+Overall,SRM: Change was Transmitted,Record Invoice Receipt,SRM: Change was Transmitted -> Record Invoice Receipt,8,0,8,8,0,,,
+Overall,SRM: Change was Transmitted,Record Service Entry Sheet,SRM: Change was Transmitted -> Record Service Entry Sheet,7,0,7,7,0,,,
+Overall,SRM: Change was Transmitted,SRM: Complete,SRM: Change was Transmitted -> SRM: Complete,1,0,1,1,0,,,
+Overall,SRM: Change was Transmitted,SRM: Created,SRM: Change was Transmitted -> SRM: Created,13,0,13,13,0,,,
+Overall,SRM: Change was Transmitted,SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted -> SRM: In Transfer to Execution Syst.,94,0,94,94,0,,,
+Overall,SRM: Change was Transmitted,SRM: Ordered,SRM: Change was Transmitted -> SRM: Ordered,37,0,37,37,0,,,
+Overall,SRM: Change was Transmitted,Vendor creates debit memo,SRM: Change was Transmitted -> Vendor creates debit memo,5,0,5,5,0,,,
+Overall,SRM: Complete,SRM: Awaiting Approval,SRM: Complete -> SRM: Awaiting Approval,1624,0,1624,1436,0,,,
+Overall,SRM: Created,Create Purchase Order Item,SRM: Created -> Create Purchase Order Item,1,0,1,1,0,,,
+Overall,SRM: Created,Record Service Entry Sheet,SRM: Created -> Record Service Entry Sheet,3,0,3,3,0,,,
+Overall,Receive Order Confirmation,Vendor creates debit memo,Receive Order Confirmation -> Vendor creates debit memo,24,0,24,24,0,,,
+Overall,SRM: Created,SRM: Complete,SRM: Created -> SRM: Complete,1595,0,1595,1430,0,,,
+Overall,SRM: Created,SRM: Incomplete,SRM: Created -> SRM: Incomplete,6,0,6,6,0,,,
+Overall,SRM: Created,SRM: Ordered,SRM: Created -> SRM: Ordered,1,0,1,1,0,,,
+Overall,SRM: Deleted,Change Delivery Indicator,SRM: Deleted -> Change Delivery Indicator,5,0,5,4,0,,,
+Overall,SRM: Deleted,Change Final Invoice Indicator,SRM: Deleted -> Change Final Invoice Indicator,4,0,4,4,0,,,
+Overall,SRM: Deleted,Change Price,SRM: Deleted -> Change Price,110,0,110,85,0,,,
+Overall,SRM: Deleted,Change Quantity,SRM: Deleted -> Change Quantity,1,0,1,1,0,,,
+Overall,SRM: Deleted,Clear Invoice,SRM: Deleted -> Clear Invoice,3,0,3,3,0,,,
+Overall,SRM: Deleted,Delete Purchase Order Item,SRM: Deleted -> Delete Purchase Order Item,15,0,15,15,0,,,
+Overall,SRM: Deleted,Record Goods Receipt,SRM: Deleted -> Record Goods Receipt,20,0,20,19,0,,,
+Overall,SRM: Deleted,Record Invoice Receipt,SRM: Deleted -> Record Invoice Receipt,4,0,4,4,0,,,
+Overall,Reactivate Purchase Order Item,Change Delivery Indicator,Reactivate Purchase Order Item -> Change Delivery Indicator,3,0,3,3,0,,,
+Overall,Delete Purchase Order Item,SRM: Transaction Completed,Delete Purchase Order Item -> SRM: Transaction Completed,3,0,3,3,0,,,
+Overall,Delete Purchase Order Item,SRM: In Transfer to Execution Syst.,Delete Purchase Order Item -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+Overall,SRM: Deleted,Record Service Entry Sheet,SRM: Deleted -> Record Service Entry Sheet,2,0,2,2,0,,,
+Overall,SRM: Deleted,SRM: Complete,SRM: Deleted -> SRM: Complete,4,0,4,4,0,,,
+Overall,Delete Purchase Order Item,Delete Purchase Order Item,Delete Purchase Order Item -> Delete Purchase Order Item,1,0,1,1,0,,,
+Overall,Delete Purchase Order Item,Change Rejection Indicator,Delete Purchase Order Item -> Change Rejection Indicator,1,0,1,1,0,,,
+Overall,Delete Purchase Order Item,Change Quantity,Delete Purchase Order Item -> Change Quantity,56,0,56,56,0,,,
+Overall,Delete Purchase Order Item,Change Price,Delete Purchase Order Item -> Change Price,33,0,33,33,0,,,
+Overall,SRM: Deleted,SRM: Created,SRM: Deleted -> SRM: Created,1,0,1,1,0,,,
+Overall,Create Purchase Order Item,SRM: Transaction Completed,Create Purchase Order Item -> SRM: Transaction Completed,1,0,1,1,0,,,
+Overall,Create Purchase Order Item,SRM: Ordered,Create Purchase Order Item -> SRM: Ordered,12,0,12,12,0,,,
+Overall,Create Purchase Order Item,SRM: In Transfer to Execution Syst.,Create Purchase Order Item -> SRM: In Transfer to Execution Syst.,42,0,42,42,0,,,
+Overall,Create Purchase Order Item,SRM: Complete,Create Purchase Order Item -> SRM: Complete,1,0,1,1,0,,,
+Overall,Create Purchase Order Item,SRM: Change was Transmitted,Create Purchase Order Item -> SRM: Change was Transmitted,439,0,439,439,0,,,
+Overall,SRM: Deleted,SRM: In Transfer to Execution Syst.,SRM: Deleted -> SRM: In Transfer to Execution Syst.,7,0,7,7,0,,,
+Overall,SRM: Deleted,Vendor creates invoice,SRM: Deleted -> Vendor creates invoice,3,0,3,2,0,,,
+Overall,SRM: Document Completed,Cancel Goods Receipt,SRM: Document Completed -> Cancel Goods Receipt,1,0,1,1,0,,,
+Overall,SRM: Document Completed,Clear Invoice,SRM: Document Completed -> Clear Invoice,2,0,2,2,0,,,
+Overall,SRM: Document Completed,Create Purchase Order Item,SRM: Document Completed -> Create Purchase Order Item,25,0,25,25,0,,,
+Overall,Create Purchase Order Item,Change Currency,Create Purchase Order Item -> Change Currency,4,0,4,4,0,,,
+Overall,SRM: Document Completed,Record Invoice Receipt,SRM: Document Completed -> Record Invoice Receipt,4,0,4,4,0,,,
+Overall,Clear Invoice,SRM: Ordered,Clear Invoice -> SRM: Ordered,2,0,2,2,0,,,
+Overall,Clear Invoice,SRM: Complete,Clear Invoice -> SRM: Complete,2,0,2,2,0,,,
+Overall,SRM: Document Completed,SRM: Change was Transmitted,SRM: Document Completed -> SRM: Change was Transmitted,5,0,5,5,0,,,
+Overall,SRM: Document Completed,SRM: Created,SRM: Document Completed -> SRM: Created,1,0,1,1,0,,,
+Overall,SRM: Document Completed,SRM: In Transfer to Execution Syst.,SRM: Document Completed -> SRM: In Transfer to Execution Syst.,1128,0,1128,1012,0,,,
+Overall,SRM: Document Completed,SRM: Ordered,SRM: Document Completed -> SRM: Ordered,452,0,452,399,0,,,
+Overall,SRM: Document Completed,Vendor creates invoice,SRM: Document Completed -> Vendor creates invoice,6,0,6,6,0,,,
+Overall,SRM: Held,SRM: Complete,SRM: Held -> SRM: Complete,6,0,6,6,0,,,
+Overall,SRM: In Transfer to Execution Syst.,Delete Purchase Order Item,SRM: In Transfer to Execution Syst. -> Delete Purchase Order Item,1,0,1,1,0,,,
+Overall,SRM: In Transfer to Execution Syst.,Record Invoice Receipt,SRM: In Transfer to Execution Syst. -> Record Invoice Receipt,1,0,1,1,0,,,
+Overall,SRM: In Transfer to Execution Syst.,Record Service Entry Sheet,SRM: In Transfer to Execution Syst. -> Record Service Entry Sheet,1,0,1,1,0,,,
+Overall,Change Storage Location,Release Purchase Order,Change Storage Location -> Release Purchase Order,1,0,1,1,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted,SRM: In Transfer to Execution Syst. -> SRM: Change was Transmitted,220,0,220,220,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: Complete,SRM: In Transfer to Execution Syst. -> SRM: Complete,1,0,1,1,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: Deleted,SRM: In Transfer to Execution Syst. -> SRM: Deleted,56,0,56,39,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst. -> SRM: In Transfer to Execution Syst.,15,0,15,13,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: Ordered,SRM: In Transfer to Execution Syst. -> SRM: Ordered,1115,0,1115,991,0,,,
+Overall,SRM: In Transfer to Execution Syst.,SRM: Transaction Completed,SRM: In Transfer to Execution Syst. -> SRM: Transaction Completed,2,0,2,2,0,,,
+Overall,Change Rejection Indicator,Reactivate Purchase Order Item,Change Rejection Indicator -> Reactivate Purchase Order Item,1,0,1,1,0,,,
+Overall,Change Rejection Indicator,Change Rejection Indicator,Change Rejection Indicator -> Change Rejection Indicator,1,0,1,1,0,,,
+Overall,Change Quantity,Reactivate Purchase Order Item,Change Quantity -> Reactivate Purchase Order Item,77,0,77,77,0,,,
+Overall,SRM: Incomplete,SRM: Held,SRM: Incomplete -> SRM: Held,6,0,6,6,0,,,
+Overall,SRM: Ordered,Create Purchase Order Item,SRM: Ordered -> Create Purchase Order Item,364,0,364,364,0,,,
+Overall,SRM: Ordered,SRM: Change was Transmitted,SRM: Ordered -> SRM: Change was Transmitted,772,0,772,772,0,,,
+Overall,SRM: Ordered,SRM: Deleted,SRM: Ordered -> SRM: Deleted,132,0,132,104,0,,,
+Overall,Change Price,Update Order Confirmation,Change Price -> Update Order Confirmation,4,0,4,4,0,,,
+Overall,Change Price,SRM: Transaction Completed,Change Price -> SRM: Transaction Completed,2,0,2,2,0,,,
+Overall,Change Price,SRM: In Transfer to Execution Syst.,Change Price -> SRM: In Transfer to Execution Syst.,2,0,2,2,0,,,
+Overall,Change Price,SRM: Created,Change Price -> SRM: Created,4,0,4,4,0,,,
+Overall,Change Price,SRM: Complete,Change Price -> SRM: Complete,1,0,1,1,0,,,
+Overall,Change Price,Release Purchase Order,Change Price -> Release Purchase Order,30,0,30,28,0,,,
+Overall,SRM: Ordered,SRM: Document Completed,SRM: Ordered -> SRM: Document Completed,2,0,2,2,0,,,
+Overall,SRM: Ordered,SRM: In Transfer to Execution Syst.,SRM: Ordered -> SRM: In Transfer to Execution Syst.,353,0,353,307,0,,,
+Overall,SRM: Ordered,Vendor creates invoice,SRM: Ordered -> Vendor creates invoice,1,0,1,1,0,,,
+Overall,SRM: Transaction Completed,Change Delivery Indicator,SRM: Transaction Completed -> Change Delivery Indicator,1,0,1,1,0,,,
+Overall,SRM: Transaction Completed,SRM: In Transfer to Execution Syst.,SRM: Transaction Completed -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+Overall,Change Price,Change payment term,Change Price -> Change payment term,2,0,2,2,0,,,
+Overall,Change Price,Change Final Invoice Indicator,Change Price -> Change Final Invoice Indicator,1,0,1,1,0,,,
+Overall,SRM: Transfer Failed (E.Sys.),Vendor creates invoice,SRM: Transfer Failed (E.Sys.) -> Vendor creates invoice,1,0,1,1,0,,,
+Overall,Change Price,Change Currency,Change Price -> Change Currency,29,0,29,29,0,,,
+Overall,Change payment term,Change Price,Change payment term -> Change Price,1,0,1,1,0,,,
+Overall,Change Final Invoice Indicator,SRM: In Transfer to Execution Syst.,Change Final Invoice Indicator -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+Overall,Change Final Invoice Indicator,SRM: Complete,Change Final Invoice Indicator -> SRM: Complete,1,0,1,1,0,,,
+Overall,Change Final Invoice Indicator,Record Invoice Receipt,Change Final Invoice Indicator -> Record Invoice Receipt,1,0,1,1,0,,,
+Overall,Change Final Invoice Indicator,Clear Invoice,Change Final Invoice Indicator -> Clear Invoice,4,0,4,4,0,,,
+Overall,Change Delivery Indicator,SRM: Created,Change Delivery Indicator -> SRM: Created,1,0,1,1,0,,,
+Overall,Change Delivery Indicator,Release Purchase Order,Change Delivery Indicator -> Release Purchase Order,1,0,1,1,0,,,
+Overall,Update Order Confirmation,Vendor creates debit memo,Update Order Confirmation -> Vendor creates debit memo,1,0,1,1,0,,,
+Overall,Change Delivery Indicator,Reactivate Purchase Order Item,Change Delivery Indicator -> Reactivate Purchase Order Item,1,0,1,1,0,,,
+Overall,Change Delivery Indicator,Change Storage Location,Change Delivery Indicator -> Change Storage Location,1,0,1,1,0,,,
+Overall,Vendor creates debit memo,Create Purchase Requisition Item,Vendor creates debit memo -> Create Purchase Requisition Item,4,0,4,4,0,,,
+Overall,Vendor creates debit memo,Delete Purchase Order Item,Vendor creates debit memo -> Delete Purchase Order Item,1,0,1,1,0,,,
+Overall,Change Delivery Indicator,Change Final Invoice Indicator,Change Delivery Indicator -> Change Final Invoice Indicator,5,0,5,5,0,,,
+Overall,Vendor creates debit memo,Record Service Entry Sheet,Vendor creates debit memo -> Record Service Entry Sheet,7,0,7,7,0,,,
+Overall,Change Currency,Vendor creates invoice,Change Currency -> Vendor creates invoice,21,0,21,21,0,,,
+Overall,Change Currency,Vendor creates debit memo,Change Currency -> Vendor creates debit memo,2,0,2,2,0,,,
+Overall,Change Currency,Record Goods Receipt,Change Currency -> Record Goods Receipt,2,0,2,2,0,,,
+Overall,Change Currency,Delete Purchase Order Item,Change Currency -> Delete Purchase Order Item,2,0,2,2,0,,,
+Overall,Vendor creates debit memo,SRM: Created,Vendor creates debit memo -> SRM: Created,6,0,6,6,0,,,
+Overall,Change Currency,Change Quantity,Change Currency -> Change Quantity,1,0,1,1,0,,,
+Overall,Change Currency,Change Price,Change Currency -> Change Price,2,0,2,2,0,,,
+Overall,Change Currency,Change payment term,Change Currency -> Change payment term,2,0,2,2,0,,,
+Overall,Change Approval for Purchase Order,Vendor creates debit memo,Change Approval for Purchase Order -> Vendor creates debit memo,5,0,5,5,0,,,
+Overall,Cancel Invoice Receipt,Record Service Entry Sheet,Cancel Invoice Receipt -> Record Service Entry Sheet,1,0,1,1,0,,,
+Overall,Cancel Goods Receipt,SRM: Ordered,Cancel Goods Receipt -> SRM: Ordered,1,0,1,1,0,,,
+Overall,Cancel Goods Receipt,SRM: Complete,Cancel Goods Receipt -> SRM: Complete,2,0,2,2,0,,,
+Overall,Cancel Goods Receipt,Change Approval for Purchase Order,Cancel Goods Receipt -> Change Approval for Purchase Order,1,0,1,1,0,,,
+Overall,Record Service Entry Sheet,Cancel Goods Receipt,Record Service Entry Sheet -> Cancel Goods Receipt,382,0,382,295,0,,,
+2-way match,Change Approval for Purchase Order,Change Approval for Purchase Order,Change Approval for Purchase Order -> Change Approval for Purchase Order,1209,1140,69,282,258,15.44,0.15,46.88
+2-way match,Create Purchase Order Item,Change Approval for Purchase Order,Create Purchase Order Item -> Change Approval for Purchase Order,689,523,166,689,523,0.39,0.04,0.85
+2-way match,Change Approval for Purchase Order,Record Invoice Receipt,Change Approval for Purchase Order -> Record Invoice Receipt,511,507,4,511,507,3.63,1.18,4.91
+2-way match,Vendor creates invoice,Create Purchase Order Item,Vendor creates invoice -> Create Purchase Order Item,373,366,7,373,366,22.31,10.69,32.50
+2-way match,Record Invoice Receipt,Clear Invoice,Record Invoice Receipt -> Clear Invoice,221,221,0,221,221,8.70,5.13,20.87
+2-way match,Change Approval for Purchase Order,Vendor creates invoice,Change Approval for Purchase Order -> Vendor creates invoice,177,176,1,177,176,52.04,29.34,124.43
+2-way match,Clear Invoice,Change Approval for Purchase Order,Clear Invoice -> Change Approval for Purchase Order,126,126,0,126,126,40.18,35.39,76.92
+2-way match,Record Invoice Receipt,Change Approval for Purchase Order,Record Invoice Receipt -> Change Approval for Purchase Order,78,77,1,78,77,29.76,22.69,58.78
+2-way match,Vendor creates invoice,Record Invoice Receipt,Vendor creates invoice -> Record Invoice Receipt,48,48,0,48,48,5.20,2.52,9.86
+2-way match,Vendor creates invoice,Change Approval for Purchase Order,Vendor creates invoice -> Change Approval for Purchase Order,145,39,106,145,39,23.27,9.60,49.12
+2-way match,Create Purchase Order Item,Record Invoice Receipt,Create Purchase Order Item -> Record Invoice Receipt,29,28,1,29,28,3.05,1.12,7.17
+2-way match,Record Invoice Receipt,Vendor creates invoice,Record Invoice Receipt -> Vendor creates invoice,24,22,2,24,22,9.25,6.41,24.82
+2-way match,Change Approval for Purchase Order,Clear Invoice,Change Approval for Purchase Order -> Clear Invoice,21,21,0,21,21,12.88,9.98,34.85
+2-way match,Change Approval for Purchase Order,Create Purchase Order Item,Change Approval for Purchase Order -> Create Purchase Order Item,177,14,163,177,14,34.82,20.93,99.06
+2-way match,Cancel Invoice Receipt,Clear Invoice,Cancel Invoice Receipt -> Clear Invoice,10,10,0,10,10,0.00,0.00,0.00
+2-way match,Set Payment Block,Change Approval for Purchase Order,Set Payment Block -> Change Approval for Purchase Order,8,8,0,8,8,21.50,21.50,28.03
+2-way match,Record Invoice Receipt,Cancel Invoice Receipt,Record Invoice Receipt -> Cancel Invoice Receipt,8,8,0,8,8,11.21,4.92,27.11
+2-way match,Clear Invoice,Record Invoice Receipt,Clear Invoice -> Record Invoice Receipt,8,8,0,8,8,0.08,0.03,0.18
+2-way match,Create Purchase Order Item,Vendor creates invoice,Create Purchase Order Item -> Vendor creates invoice,7,7,0,7,7,0.42,0.41,0.55
+2-way match,Record Invoice Receipt,Set Payment Block,Record Invoice Receipt -> Set Payment Block,6,6,0,6,6,11.07,11.88,11.94
+2-way match,Change Approval for Purchase Order,Change Price,Change Approval for Purchase Order -> Change Price,8,5,3,8,5,12.47,8.11,23.83
+2-way match,Change Price,Record Invoice Receipt,Change Price -> Record Invoice Receipt,5,5,0,5,5,1.35,0.36,2.95
+2-way match,Vendor creates invoice,Set Payment Block,Vendor creates invoice -> Set Payment Block,4,4,0,4,4,15.68,15.68,15.68
+2-way match,Clear Invoice,Vendor creates invoice,Clear Invoice -> Vendor creates invoice,5,4,1,5,4,20.02,6.10,48.55
+2-way match,Vendor creates invoice,Clear Invoice,Vendor creates invoice -> Clear Invoice,5,4,1,5,4,7.83,6.08,13.39
+2-way match,Vendor creates invoice,Cancel Invoice Receipt,Vendor creates invoice -> Cancel Invoice Receipt,2,2,0,2,2,5.21,5.21,5.61
+2-way match,Change Price,Change Approval for Purchase Order,Change Price -> Change Approval for Purchase Order,5,2,3,4,2,3.91,3.91,7.03
+2-way match,Clear Invoice,Delete Purchase Order Item,Clear Invoice -> Delete Purchase Order Item,2,2,0,2,2,0.84,0.84,0.84
+2-way match,Create Purchase Order Item,Change Price,Create Purchase Order Item -> Change Price,2,2,0,2,2,0.00,0.00,0.00
+2-way match,Record Invoice Receipt,Change Price,Record Invoice Receipt -> Change Price,1,1,0,1,1,20.18,20.18,20.18
+2-way match,Remove Payment Block,Change Approval for Purchase Order,Remove Payment Block -> Change Approval for Purchase Order,1,1,0,1,1,15.94,15.94,15.94
+2-way match,Record Invoice Receipt,Remove Payment Block,Record Invoice Receipt -> Remove Payment Block,1,1,0,1,1,12.76,12.76,12.76
+2-way match,Delete Purchase Order Item,Change Approval for Purchase Order,Delete Purchase Order Item -> Change Approval for Purchase Order,4,1,3,4,1,0.10,0.10,0.10
+2-way match,Change Approval for Purchase Order,Delete Purchase Order Item,Change Approval for Purchase Order -> Delete Purchase Order Item,2,1,1,2,1,0.00,0.00,0.00
+2-way match,Vendor creates debit memo,Vendor creates invoice,Vendor creates debit memo -> Vendor creates invoice,4,0,4,4,0,,,
+2-way match,Create Purchase Order Item,Delete Purchase Order Item,Create Purchase Order Item -> Delete Purchase Order Item,2,0,2,2,0,,,
+2-way match,Vendor creates invoice,Vendor creates debit memo,Vendor creates invoice -> Vendor creates debit memo,6,0,6,6,0,,,
+2-way match,Vendor creates debit memo,Create Purchase Order Item,Vendor creates debit memo -> Create Purchase Order Item,4,0,4,4,0,,,
+2-way match,Change Approval for Purchase Order,Vendor creates debit memo,Change Approval for Purchase Order -> Vendor creates debit memo,1,0,1,1,0,,,
+2-way match,Change Price,Delete Purchase Order Item,Change Price -> Delete Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice after GR",Record Invoice Receipt,Clear Invoice,Record Invoice Receipt -> Clear Invoice,9353,9201,152,7832,7808,27.23,21.10,64.11
+"3-way, invoice after GR",Vendor creates invoice,Record Invoice Receipt,Vendor creates invoice -> Record Invoice Receipt,5626,5553,73,4958,4891,26.24,16.34,66.16
+"3-way, invoice after GR",Record Goods Receipt,Record Invoice Receipt,Record Goods Receipt -> Record Invoice Receipt,5639,5182,457,5378,5112,32.83,20.09,63.60
+"3-way, invoice after GR",Vendor creates invoice,Record Goods Receipt,Vendor creates invoice -> Record Goods Receipt,6697,4804,1893,5350,4714,2.68,1.39,5.59
+"3-way, invoice after GR",Create Purchase Order Item,Vendor creates invoice,Create Purchase Order Item -> Vendor creates invoice,4437,4114,323,4437,4114,14.04,9.59,30.37
+"3-way, invoice after GR",Create Purchase Order Item,Record Goods Receipt,Create Purchase Order Item -> Record Goods Receipt,6390,3274,3116,6390,3274,12.80,7.86,31.06
+"3-way, invoice after GR",Record Invoice Receipt,Record Invoice Receipt,Record Invoice Receipt -> Record Invoice Receipt,3212,3105,107,676,672,1.90,0.04,4.75
+"3-way, invoice after GR",Record Goods Receipt,Vendor creates invoice,Record Goods Receipt -> Vendor creates invoice,3564,3086,478,3398,2994,5.62,1.44,16.59
+"3-way, invoice after GR",Record Invoice Receipt,Remove Payment Block,Record Invoice Receipt -> Remove Payment Block,2177,2171,6,2033,2031,11.77,6.13,28.78
+"3-way, invoice after GR",Remove Payment Block,Clear Invoice,Remove Payment Block -> Clear Invoice,1974,1939,35,1911,1878,20.84,13.23,57.54
+"3-way, invoice after GR",Create Purchase Requisition Item,Create Purchase Order Item,Create Purchase Requisition Item -> Create Purchase Order Item,1220,1220,0,1220,1220,0.89,0.54,1.33
+"3-way, invoice after GR",Clear Invoice,Record Invoice Receipt,Clear Invoice -> Record Invoice Receipt,1112,1018,94,577,537,17.72,5.11,46.84
+"3-way, invoice after GR",Record Invoice Receipt,Vendor creates invoice,Record Invoice Receipt -> Vendor creates invoice,1026,985,41,310,291,5.19,2.37,13.57
+"3-way, invoice after GR",Clear Invoice,Vendor creates invoice,Clear Invoice -> Vendor creates invoice,1104,981,123,301,287,10.02,6.32,21.30
+"3-way, invoice after GR",Vendor creates invoice,Vendor creates invoice,Vendor creates invoice -> Vendor creates invoice,1008,956,52,415,394,9.98,5.96,29.00
+"3-way, invoice after GR",Create Purchase Order Item,Change Price,Create Purchase Order Item -> Change Price,712,693,19,712,693,3.09,0.20,6.70
+"3-way, invoice after GR",Vendor creates invoice,Clear Invoice,Vendor creates invoice -> Clear Invoice,715,648,67,234,228,5.45,2.67,12.59
+"3-way, invoice after GR",Create Purchase Order Item,Change Quantity,Create Purchase Order Item -> Change Quantity,570,564,6,570,564,15.11,6.89,37.09
+"3-way, invoice after GR",Clear Invoice,Clear Invoice,Clear Invoice -> Clear Invoice,673,378,295,358,294,14.34,7.03,28.78
+"3-way, invoice after GR",Change Price,Vendor creates invoice,Change Price -> Vendor creates invoice,407,364,43,403,364,5.43,1.56,17.58
+"3-way, invoice after GR",Change Quantity,Record Goods Receipt,Change Quantity -> Record Goods Receipt,373,351,22,366,344,7.76,2.04,24.04
+"3-way, invoice after GR",Change Price,Record Goods Receipt,Change Price -> Record Goods Receipt,496,322,174,438,322,7.99,3.61,18.98
+"3-way, invoice after GR",Change Quantity,Vendor creates invoice,Change Quantity -> Vendor creates invoice,315,294,21,315,294,11.05,6.39,27.31
+"3-way, invoice after GR",Clear Invoice,Cancel Invoice Receipt,Clear Invoice -> Cancel Invoice Receipt,313,281,32,268,246,60.87,49.94,139.98
+"3-way, invoice after GR",Create Purchase Order Item,Delete Purchase Order Item,Create Purchase Order Item -> Delete Purchase Order Item,294,280,14,294,280,15.39,4.75,32.18
+"3-way, invoice after GR",Cancel Invoice Receipt,Record Invoice Receipt,Cancel Invoice Receipt -> Record Invoice Receipt,316,272,44,227,211,0.95,0.00,0.90
+"3-way, invoice after GR",Record Invoice Receipt,Cancel Invoice Receipt,Record Invoice Receipt -> Cancel Invoice Receipt,291,252,39,245,212,28.70,9.99,91.57
+"3-way, invoice after GR",Cancel Invoice Receipt,Clear Invoice,Cancel Invoice Receipt -> Clear Invoice,285,242,43,245,209,2.77,0.00,9.08
+"3-way, invoice after GR",Record Goods Receipt,Record Goods Receipt,Record Goods Receipt -> Record Goods Receipt,40620,218,40402,2803,136,3.94,0.50,9.42
+"3-way, invoice after GR",Record Service Entry Sheet,Record Goods Receipt,Record Service Entry Sheet -> Record Goods Receipt,18822,174,18648,3611,76,0.96,0.06,1.43
+"3-way, invoice after GR",Cancel Goods Receipt,Cancel Goods Receipt,Cancel Goods Receipt -> Cancel Goods Receipt,252,164,88,129,91,1.99,0.00,5.78
+"3-way, invoice after GR",Vendor creates invoice,Create Purchase Order Item,Vendor creates invoice -> Create Purchase Order Item,292,135,157,292,135,25.74,7.73,70.54
+"3-way, invoice after GR",Clear Invoice,Remove Payment Block,Clear Invoice -> Remove Payment Block,137,133,4,132,129,10.45,2.75,19.94
+"3-way, invoice after GR",Vendor creates invoice,Change Quantity,Vendor creates invoice -> Change Quantity,135,117,18,134,116,4.83,1.73,13.96
+"3-way, invoice after GR",Cancel Goods Receipt,Record Goods Receipt,Cancel Goods Receipt -> Record Goods Receipt,306,117,189,145,50,0.08,0.00,0.00
+"3-way, invoice after GR",Vendor creates invoice,Record Service Entry Sheet,Vendor creates invoice -> Record Service Entry Sheet,347,103,244,137,53,11.84,4.79,23.82
+"3-way, invoice after GR",Remove Payment Block,Record Invoice Receipt,Remove Payment Block -> Record Invoice Receipt,101,99,2,66,65,6.24,2.78,13.37
+"3-way, invoice after GR",Vendor creates invoice,SRM: Created,Vendor creates invoice -> SRM: Created,90,88,2,87,85,31.27,18.51,69.59
+"3-way, invoice after GR",Record Goods Receipt,Change Quantity,Record Goods Receipt -> Change Quantity,113,79,34,112,79,4.13,2.63,9.51
+"3-way, invoice after GR",Change Quantity,Record Invoice Receipt,Change Quantity -> Record Invoice Receipt,81,76,5,81,76,22.58,12.23,50.38
+"3-way, invoice after GR",Vendor creates invoice,Change Price,Vendor creates invoice -> Change Price,67,64,3,60,57,11.30,5.61,27.00
+"3-way, invoice after GR",Change Quantity,Change Quantity,Change Quantity -> Change Quantity,72,64,8,65,59,12.57,4.03,31.84
+"3-way, invoice after GR",Record Goods Receipt,Clear Invoice,Record Goods Receipt -> Clear Invoice,80,63,17,63,51,12.71,7.64,23.91
+"3-way, invoice after GR",Record Invoice Receipt,Change Price,Record Invoice Receipt -> Change Price,85,62,23,82,59,9.30,3.91,17.74
+"3-way, invoice after GR",Record Invoice Receipt,Record Goods Receipt,Record Invoice Receipt -> Record Goods Receipt,677,61,616,229,59,7.98,7.21,14.09
+"3-way, invoice after GR",Clear Invoice,Change Price,Clear Invoice -> Change Price,62,60,2,61,59,60.10,14.02,169.28
+"3-way, invoice after GR",Record Invoice Receipt,Set Payment Block,Record Invoice Receipt -> Set Payment Block,59,59,0,59,59,42.42,62.49,62.49
+"3-way, invoice after GR",Vendor creates invoice,Cancel Goods Receipt,Vendor creates invoice -> Cancel Goods Receipt,55,55,0,24,24,3.54,2.57,7.65
+"3-way, invoice after GR",Change Price,Record Invoice Receipt,Change Price -> Record Invoice Receipt,70,53,17,69,53,14.38,13.94,25.05
+"3-way, invoice after GR",Vendor creates invoice,Cancel Invoice Receipt,Vendor creates invoice -> Cancel Invoice Receipt,52,51,1,38,37,4.55,3.70,9.31
+"3-way, invoice after GR",Create Purchase Order Item,Receive Order Confirmation,Create Purchase Order Item -> Receive Order Confirmation,51,51,0,51,51,0.59,0.97,1.07
+"3-way, invoice after GR",Receive Order Confirmation,Vendor creates invoice,Receive Order Confirmation -> Vendor creates invoice,50,50,0,50,50,12.83,12.57,18.53
+"3-way, invoice after GR",Clear Invoice,Record Service Entry Sheet,Clear Invoice -> Record Service Entry Sheet,112,47,65,53,29,15.41,10.81,22.23
+"3-way, invoice after GR",Record Goods Receipt,Change Price,Record Goods Receipt -> Change Price,55,44,11,51,43,11.04,9.98,18.73
+"3-way, invoice after GR",Remove Payment Block,Vendor creates invoice,Remove Payment Block -> Vendor creates invoice,53,44,9,41,34,3.70,2.86,6.40
+"3-way, invoice after GR",Record Service Entry Sheet,Record Service Entry Sheet,Record Service Entry Sheet -> Record Service Entry Sheet,139103,43,139060,3768,23,3.52,0.02,0.14
+"3-way, invoice after GR",Change Delivery Indicator,Record Invoice Receipt,Change Delivery Indicator -> Record Invoice Receipt,71,41,30,71,41,32.52,20.17,74.93
+"3-way, invoice after GR",Record Goods Receipt,Cancel Goods Receipt,Record Goods Receipt -> Cancel Goods Receipt,213,41,172,130,35,2.28,0.01,11.83
+"3-way, invoice after GR",Vendor creates invoice,Remove Payment Block,Vendor creates invoice -> Remove Payment Block,37,37,0,34,34,5.13,3.48,5.71
+"3-way, invoice after GR",Cancel Goods Receipt,Vendor creates invoice,Cancel Goods Receipt -> Vendor creates invoice,63,36,27,56,36,6.36,4.97,13.99
+"3-way, invoice after GR",Record Goods Receipt,Change Delivery Indicator,Record Goods Receipt -> Change Delivery Indicator,35,35,0,35,35,4.16,1.09,9.68
+"3-way, invoice after GR",Change Price,Clear Invoice,Change Price -> Clear Invoice,47,32,15,46,31,17.67,18.31,35.12
+"3-way, invoice after GR",Cancel Goods Receipt,Record Invoice Receipt,Cancel Goods Receipt -> Record Invoice Receipt,46,31,15,44,31,13.15,7.11,18.91
+"3-way, invoice after GR",Create Purchase Order Item,Change Approval for Purchase Order,Create Purchase Order Item -> Change Approval for Purchase Order,32,30,2,32,30,0.80,0.01,3.05
+"3-way, invoice after GR",Cancel Invoice Receipt,Cancel Invoice Receipt,Cancel Invoice Receipt -> Cancel Invoice Receipt,30,29,1,14,13,0.59,0.01,1.22
+"3-way, invoice after GR",Vendor creates debit memo,Cancel Invoice Receipt,Vendor creates debit memo -> Cancel Invoice Receipt,36,27,9,34,25,51.60,44.63,105.51
+"3-way, invoice after GR",Cancel Invoice Receipt,Remove Payment Block,Cancel Invoice Receipt -> Remove Payment Block,27,27,0,27,27,1.82,0.43,7.99
+"3-way, invoice after GR",Record Invoice Receipt,Change Quantity,Record Invoice Receipt -> Change Quantity,48,26,22,47,25,10.66,7.13,22.41
+"3-way, invoice after GR",Change Quantity,Change Price,Change Quantity -> Change Price,27,26,1,26,26,0.94,0.11,0.55
+"3-way, invoice after GR",Record Invoice Receipt,Record Service Entry Sheet,Record Invoice Receipt -> Record Service Entry Sheet,56,25,31,37,19,9.58,8.14,15.88
+"3-way, invoice after GR",Change Approval for Purchase Order,Vendor creates invoice,Change Approval for Purchase Order -> Vendor creates invoice,26,24,2,26,24,12.89,12.50,19.79
+"3-way, invoice after GR",Clear Invoice,SRM: Created,Clear Invoice -> SRM: Created,24,23,1,23,22,33.37,18.66,88.03
+"3-way, invoice after GR",Clear Invoice,SRM: In Transfer to Execution Syst.,Clear Invoice -> SRM: In Transfer to Execution Syst.,76,22,54,76,22,154.62,181.95,278.57
+"3-way, invoice after GR",Record Invoice Receipt,Vendor creates debit memo,Record Invoice Receipt -> Vendor creates debit memo,24,22,2,20,18,21.88,15.97,41.95
+"3-way, invoice after GR",Record Invoice Receipt,SRM: Created,Record Invoice Receipt -> SRM: Created,22,22,0,21,21,7.53,6.72,13.32
+"3-way, invoice after GR",Record Goods Receipt,Remove Payment Block,Record Goods Receipt -> Remove Payment Block,23,22,1,23,22,12.18,6.04,23.96
+"3-way, invoice after GR",Vendor creates debit memo,Record Invoice Receipt,Vendor creates debit memo -> Record Invoice Receipt,134,21,113,117,20,11.22,8.44,23.49
+"3-way, invoice after GR",Create Purchase Order Item,Change Delivery Indicator,Create Purchase Order Item -> Change Delivery Indicator,21,20,1,21,20,40.16,25.90,88.42
+"3-way, invoice after GR",Clear Invoice,Record Goods Receipt,Clear Invoice -> Record Goods Receipt,654,20,634,208,19,13.88,8.17,22.45
+"3-way, invoice after GR",Create Purchase Order Item,Record Service Entry Sheet,Create Purchase Order Item -> Record Service Entry Sheet,2072,20,2052,2072,20,15.28,0.59,41.87
+"3-way, invoice after GR",Create Purchase Order Item,Cancel Goods Receipt,Create Purchase Order Item -> Cancel Goods Receipt,18,18,0,18,18,2.93,2.41,4.89
+"3-way, invoice after GR",Vendor creates invoice,SRM: In Transfer to Execution Syst.,Vendor creates invoice -> SRM: In Transfer to Execution Syst.,22,18,4,21,18,6.88,1.59,10.21
+"3-way, invoice after GR",Clear Invoice,Vendor creates debit memo,Clear Invoice -> Vendor creates debit memo,19,16,3,18,16,40.74,12.84,104.99
+"3-way, invoice after GR",Remove Payment Block,Cancel Invoice Receipt,Remove Payment Block -> Cancel Invoice Receipt,27,15,12,26,15,9.67,0.15,11.05
+"3-way, invoice after GR",Change Delivery Indicator,Clear Invoice,Change Delivery Indicator -> Clear Invoice,23,14,9,23,14,32.37,37.11,41.07
+"3-way, invoice after GR",Vendor creates invoice,Vendor creates debit memo,Vendor creates invoice -> Vendor creates debit memo,400,14,386,314,12,6.21,4.00,17.80
+"3-way, invoice after GR",Record Service Entry Sheet,Vendor creates invoice,Record Service Entry Sheet -> Vendor creates invoice,2765,14,2751,1788,13,4.43,1.48,10.61
+"3-way, invoice after GR",Record Goods Receipt,Record Service Entry Sheet,Record Goods Receipt -> Record Service Entry Sheet,22665,13,22652,5098,12,10.29,8.66,28.06
+"3-way, invoice after GR",Change Storage Location,Record Goods Receipt,Change Storage Location -> Record Goods Receipt,13,13,0,13,13,1.77,0.00,0.01
+"3-way, invoice after GR",Cancel Goods Receipt,Vendor creates debit memo,Cancel Goods Receipt -> Vendor creates debit memo,12,12,0,12,12,69.00,75.21,75.30
+"3-way, invoice after GR",Cancel Invoice Receipt,Vendor creates invoice,Cancel Invoice Receipt -> Vendor creates invoice,14,12,2,12,11,5.74,2.43,13.93
+"3-way, invoice after GR",Vendor creates invoice,Change Delivery Indicator,Vendor creates invoice -> Change Delivery Indicator,14,12,2,14,12,4.24,1.02,10.93
+"3-way, invoice after GR",Vendor creates debit memo,Vendor creates invoice,Vendor creates debit memo -> Vendor creates invoice,226,11,215,198,9,5.36,4.00,6.00
+"3-way, invoice after GR",Record Service Entry Sheet,Record Invoice Receipt,Record Service Entry Sheet -> Record Invoice Receipt,1970,11,1959,725,8,5.49,2.35,11.22
+"3-way, invoice after GR",Change Price,Remove Payment Block,Change Price -> Remove Payment Block,35,11,24,35,11,9.01,0.21,26.96
+"3-way, invoice after GR",Create Purchase Order Item,Change Storage Location,Create Purchase Order Item -> Change Storage Location,11,11,0,11,11,0.01,0.01,0.01
+"3-way, invoice after GR",Cancel Goods Receipt,Delete Purchase Order Item,Cancel Goods Receipt -> Delete Purchase Order Item,11,11,0,11,11,3.02,0.00,5.18
+"3-way, invoice after GR",Clear Invoice,Cancel Goods Receipt,Clear Invoice -> Cancel Goods Receipt,11,10,1,7,6,3.92,3.84,7.26
+"3-way, invoice after GR",Remove Payment Block,Remove Payment Block,Remove Payment Block -> Remove Payment Block,11,10,1,8,8,5.95,2.53,8.88
+"3-way, invoice after GR",Change Price,Record Service Entry Sheet,Change Price -> Record Service Entry Sheet,24,10,14,21,8,0.04,0.01,0.14
+"3-way, invoice after GR",Record Service Entry Sheet,Change Price,Record Service Entry Sheet -> Change Price,77,10,67,54,10,0.15,0.00,0.71
+"3-way, invoice after GR",Cancel Subsequent Invoice,Clear Invoice,Cancel Subsequent Invoice -> Clear Invoice,10,9,1,10,9,18.49,8.99,46.02
+"3-way, invoice after GR",Record Goods Receipt,Vendor creates debit memo,Record Goods Receipt -> Vendor creates debit memo,56,9,47,55,9,20.84,3.69,38.39
+"3-way, invoice after GR",Change Quantity,Change Delivery Indicator,Change Quantity -> Change Delivery Indicator,85,9,76,82,9,10.37,0.43,28.75
+"3-way, invoice after GR",Change Delivery Indicator,Change Delivery Indicator,Change Delivery Indicator -> Change Delivery Indicator,14,9,5,13,8,11.83,0.04,49.99
+"3-way, invoice after GR",Change Delivery Indicator,Record Goods Receipt,Change Delivery Indicator -> Record Goods Receipt,33,9,24,32,9,0.12,0.01,0.29
+"3-way, invoice after GR",Change Price,Change Price,Change Price -> Change Price,12,9,3,11,8,2.80,0.01,7.90
+"3-way, invoice after GR",Vendor creates debit memo,Clear Invoice,Vendor creates debit memo -> Clear Invoice,34,8,26,32,8,19.73,26.76,32.00
+"3-way, invoice after GR",Record Invoice Receipt,Change Delivery Indicator,Record Invoice Receipt -> Change Delivery Indicator,8,8,0,8,8,11.11,9.63,21.02
+"3-way, invoice after GR",Record Invoice Receipt,Cancel Goods Receipt,Record Invoice Receipt -> Cancel Goods Receipt,8,8,0,8,8,2.33,2.01,4.58
+"3-way, invoice after GR",Change Delivery Indicator,Vendor creates invoice,Change Delivery Indicator -> Vendor creates invoice,17,8,9,17,8,2.25,1.50,4.23
+"3-way, invoice after GR",Change Price,Delete Purchase Order Item,Change Price -> Delete Purchase Order Item,7,7,0,7,7,33.14,16.12,86.41
+"3-way, invoice after GR",Clear Invoice,Cancel Subsequent Invoice,Clear Invoice -> Cancel Subsequent Invoice,8,7,1,8,7,16.67,11.95,40.69
+"3-way, invoice after GR",Cancel Goods Receipt,Cancel Invoice Receipt,Cancel Goods Receipt -> Cancel Invoice Receipt,6,6,0,6,6,210.09,209.04,238.93
+"3-way, invoice after GR",Clear Invoice,Change Quantity,Clear Invoice -> Change Quantity,8,6,2,8,6,32.62,28.48,54.91
+"3-way, invoice after GR",Vendor creates debit memo,Remove Payment Block,Vendor creates debit memo -> Remove Payment Block,13,6,7,12,6,4.76,4.32,9.49
+"3-way, invoice after GR",Cancel Goods Receipt,Clear Invoice,Cancel Goods Receipt -> Clear Invoice,9,6,3,8,5,2.91,1.64,6.97
+"3-way, invoice after GR",Vendor creates debit memo,Cancel Subsequent Invoice,Vendor creates debit memo -> Cancel Subsequent Invoice,5,5,0,5,5,27.97,32.62,53.36
+"3-way, invoice after GR",Remove Payment Block,Change Delivery Indicator,Remove Payment Block -> Change Delivery Indicator,5,5,0,5,5,16.61,20.06,27.70
+"3-way, invoice after GR",Change Quantity,Delete Purchase Order Item,Change Quantity -> Delete Purchase Order Item,5,5,0,5,5,12.28,9.73,22.17
+"3-way, invoice after GR",Change Quantity,Clear Invoice,Change Quantity -> Clear Invoice,5,5,0,5,5,15.56,7.04,33.67
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Created,SRM: In Transfer to Execution Syst. -> SRM: Created,5,5,0,5,5,7.86,4.80,13.97
+"3-way, invoice after GR",Remove Payment Block,Vendor creates debit memo,Remove Payment Block -> Vendor creates debit memo,5,5,0,5,5,4.40,2.25,8.74
+"3-way, invoice after GR",Delete Purchase Order Item,Reactivate Purchase Order Item,Delete Purchase Order Item -> Reactivate Purchase Order Item,7,5,2,7,5,3.98,0.80,11.22
+"3-way, invoice after GR",Remove Payment Block,Record Service Entry Sheet,Remove Payment Block -> Record Service Entry Sheet,7,5,2,7,5,2.65,0.03,7.17
+"3-way, invoice after GR",Remove Payment Block,Record Goods Receipt,Remove Payment Block -> Record Goods Receipt,37,4,33,25,4,18.30,17.05,32.90
+"3-way, invoice after GR",Change Approval for Purchase Order,Change Quantity,Change Approval for Purchase Order -> Change Quantity,4,4,0,4,4,15.27,15.27,24.00
+"3-way, invoice after GR",Change Quantity,Remove Payment Block,Change Quantity -> Remove Payment Block,4,4,0,4,4,15.09,10.82,30.05
+"3-way, invoice after GR",Change Delivery Indicator,Change Quantity,Change Delivery Indicator -> Change Quantity,6,4,2,6,4,4.29,5.33,5.99
+"3-way, invoice after GR",SRM: Change was Transmitted,Vendor creates invoice,SRM: Change was Transmitted -> Vendor creates invoice,135,4,131,135,4,6.29,1.88,14.78
+"3-way, invoice after GR",Record Invoice Receipt,Cancel Subsequent Invoice,Record Invoice Receipt -> Cancel Subsequent Invoice,4,4,0,4,4,0.48,0.36,1.04
+"3-way, invoice after GR",Cancel Subsequent Invoice,Remove Payment Block,Cancel Subsequent Invoice -> Remove Payment Block,4,4,0,4,4,0.28,0.23,0.56
+"3-way, invoice after GR",SRM: Created,SRM: Created,SRM: Created -> SRM: Created,5,4,1,5,4,0.01,0.00,0.03
+"3-way, invoice after GR",Clear Invoice,Change Delivery Indicator,Clear Invoice -> Change Delivery Indicator,3,3,0,3,3,114.63,132.96,188.96
+"3-way, invoice after GR",Reactivate Purchase Order Item,Record Goods Receipt,Reactivate Purchase Order Item -> Record Goods Receipt,4,3,1,4,3,26.99,39.13,41.20
+"3-way, invoice after GR",Change Approval for Purchase Order,Record Goods Receipt,Change Approval for Purchase Order -> Record Goods Receipt,4,3,1,4,3,14.22,13.82,15.29
+"3-way, invoice after GR",Remove Payment Block,Change Price,Remove Payment Block -> Change Price,3,3,0,3,3,8.68,12.98,12.98
+"3-way, invoice after GR",Cancel Invoice Receipt,Vendor creates debit memo,Cancel Invoice Receipt -> Vendor creates debit memo,3,3,0,3,3,5.50,0.51,12.50
+"3-way, invoice after GR",Cancel Goods Receipt,Record Service Entry Sheet,Cancel Goods Receipt -> Record Service Entry Sheet,71,3,68,48,3,1.37,0.08,3.24
+"3-way, invoice after GR",Cancel Invoice Receipt,Cancel Goods Receipt,Cancel Invoice Receipt -> Cancel Goods Receipt,2,2,0,2,2,7.61,7.61,8.88
+"3-way, invoice after GR",Record Subsequent Invoice,Remove Payment Block,Record Subsequent Invoice -> Remove Payment Block,2,2,0,2,2,7.39,7.39,9.31
+"3-way, invoice after GR",Vendor creates invoice,Cancel Subsequent Invoice,Vendor creates invoice -> Cancel Subsequent Invoice,2,2,0,1,1,7.03,7.03,7.45
+"3-way, invoice after GR",Change Price,Change Quantity,Change Price -> Change Quantity,26,2,24,26,2,6.18,6.18,8.32
+"3-way, invoice after GR",Remove Payment Block,Cancel Subsequent Invoice,Remove Payment Block -> Cancel Subsequent Invoice,2,2,0,2,2,5.65,5.65,9.90
+"3-way, invoice after GR",Remove Payment Block,Change Quantity,Remove Payment Block -> Change Quantity,4,2,2,4,2,4.64,4.64,6.53
+"3-way, invoice after GR",Cancel Subsequent Invoice,Vendor creates invoice,Cancel Subsequent Invoice -> Vendor creates invoice,2,2,0,2,2,3.52,3.52,5.09
+"3-way, invoice after GR",Vendor creates debit memo,Record Goods Receipt,Vendor creates debit memo -> Record Goods Receipt,167,2,165,150,2,2.98,2.98,4.96
+"3-way, invoice after GR",Vendor creates debit memo,Vendor creates debit memo,Vendor creates debit memo -> Vendor creates debit memo,4,2,2,4,2,2.50,2.50,3.70
+"3-way, invoice after GR",Set Payment Block,Clear Invoice,Set Payment Block -> Clear Invoice,2,2,0,2,2,1.02,1.02,1.79
+"3-way, invoice after GR",Record Invoice Receipt,Record Subsequent Invoice,Record Invoice Receipt -> Record Subsequent Invoice,2,2,0,2,2,0.58,0.58,1.01
+"3-way, invoice after GR",Cancel Invoice Receipt,Change Price,Cancel Invoice Receipt -> Change Price,2,2,0,2,2,0.43,0.43,0.73
+"3-way, invoice after GR",Cancel Subsequent Invoice,Cancel Invoice Receipt,Cancel Subsequent Invoice -> Cancel Invoice Receipt,2,2,0,2,2,0.35,0.35,0.62
+"3-way, invoice after GR",SRM: Created,Cancel Goods Receipt,SRM: Created -> Cancel Goods Receipt,2,2,0,2,2,0.08,0.08,0.08
+"3-way, invoice after GR",SRM: Created,Clear Invoice,SRM: Created -> Clear Invoice,2,2,0,2,2,0.04,0.04,0.04
+"3-way, invoice after GR",Record Goods Receipt,Cancel Invoice Receipt,Record Goods Receipt -> Cancel Invoice Receipt,1,1,0,1,1,84.55,84.55,84.55
+"3-way, invoice after GR",Clear Invoice,Delete Purchase Order Item,Clear Invoice -> Delete Purchase Order Item,1,1,0,1,1,76.07,76.07,76.07
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Vendor creates invoice,SRM: In Transfer to Execution Syst. -> Vendor creates invoice,1,1,0,1,1,61.41,61.41,61.41
+"3-way, invoice after GR",Clear Invoice,Record Subsequent Invoice,Clear Invoice -> Record Subsequent Invoice,1,1,0,1,1,35.87,35.87,35.87
+"3-way, invoice after GR",Set Payment Block,Remove Payment Block,Set Payment Block -> Remove Payment Block,1,1,0,1,1,28.07,28.07,28.07
+"3-way, invoice after GR",Reactivate Purchase Order Item,Delete Purchase Order Item,Reactivate Purchase Order Item -> Delete Purchase Order Item,1,1,0,1,1,26.22,26.22,26.22
+"3-way, invoice after GR",Vendor creates debit memo,Create Purchase Order Item,Vendor creates debit memo -> Create Purchase Order Item,10,1,9,10,1,25.37,25.37,25.37
+"3-way, invoice after GR",Record Subsequent Invoice,Clear Invoice,Record Subsequent Invoice -> Clear Invoice,1,1,0,1,1,23.94,23.94,23.94
+"3-way, invoice after GR",Change Price,Cancel Invoice Receipt,Change Price -> Cancel Invoice Receipt,1,1,0,1,1,19.28,19.28,19.28
+"3-way, invoice after GR",Change payment term,Change Storage Location,Change payment term -> Change Storage Location,1,1,0,1,1,17.73,17.73,17.73
+"3-way, invoice after GR",Change Price,Cancel Goods Receipt,Change Price -> Cancel Goods Receipt,1,1,0,1,1,15.28,15.28,15.28
+"3-way, invoice after GR",Vendor creates invoice,Create Purchase Requisition Item,Vendor creates invoice -> Create Purchase Requisition Item,1,1,0,1,1,13.00,13.00,13.00
+"3-way, invoice after GR",Change Delivery Indicator,Delete Purchase Order Item,Change Delivery Indicator -> Delete Purchase Order Item,1,1,0,1,1,10.01,10.01,10.01
+"3-way, invoice after GR",Record Service Entry Sheet,Cancel Invoice Receipt,Record Service Entry Sheet -> Cancel Invoice Receipt,17,1,16,15,1,7.06,7.06,7.06
+"3-way, invoice after GR",Vendor creates invoice,Delete Purchase Order Item,Vendor creates invoice -> Delete Purchase Order Item,1,1,0,1,1,6.73,6.73,6.73
+"3-way, invoice after GR",Cancel Invoice Receipt,Cancel Subsequent Invoice,Cancel Invoice Receipt -> Cancel Subsequent Invoice,1,1,0,1,1,5.82,5.82,5.82
+"3-way, invoice after GR",Delete Purchase Order Item,Change Approval for Purchase Order,Delete Purchase Order Item -> Change Approval for Purchase Order,6,1,5,6,1,4.05,4.05,4.05
+"3-way, invoice after GR",Create Purchase Order Item,Change payment term,Create Purchase Order Item -> Change payment term,1,1,0,1,1,2.95,2.95,2.95
+"3-way, invoice after GR",Vendor creates debit memo,Cancel Goods Receipt,Vendor creates debit memo -> Cancel Goods Receipt,3,1,2,2,1,2.38,2.38,2.38
+"3-way, invoice after GR",Vendor creates invoice,Change Storage Location,Vendor creates invoice -> Change Storage Location,1,1,0,1,1,1.33,1.33,1.33
+"3-way, invoice after GR",Record Service Entry Sheet,Clear Invoice,Record Service Entry Sheet -> Clear Invoice,347,1,346,132,1,1.08,1.08,1.08
+"3-way, invoice after GR",Cancel Goods Receipt,Change Delivery Indicator,Cancel Goods Receipt -> Change Delivery Indicator,1,1,0,1,1,0.99,0.99,0.99
+"3-way, invoice after GR",Cancel Goods Receipt,Change Price,Cancel Goods Receipt -> Change Price,1,1,0,1,1,0.78,0.78,0.78
+"3-way, invoice after GR",Change Price,Vendor creates debit memo,Change Price -> Vendor creates debit memo,10,1,9,10,1,0.67,0.67,0.67
+"3-way, invoice after GR",Create Purchase Order Item,SRM: Created,Create Purchase Order Item -> SRM: Created,18,1,17,18,1,0.65,0.65,0.65
+"3-way, invoice after GR",Clear Invoice,Set Payment Block,Clear Invoice -> Set Payment Block,1,1,0,1,1,0.13,0.13,0.13
+"3-way, invoice after GR",SRM: Created,Record Goods Receipt,SRM: Created -> Record Goods Receipt,5,1,4,5,1,0.06,0.06,0.06
+"3-way, invoice after GR",SRM: Created,SRM: In Transfer to Execution Syst.,SRM: Created -> SRM: In Transfer to Execution Syst.,1,1,0,1,1,0.06,0.06,0.06
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Cancel Goods Receipt,SRM: In Transfer to Execution Syst. -> Cancel Goods Receipt,1,1,0,1,1,0.04,0.04,0.04
+"3-way, invoice after GR",Cancel Subsequent Invoice,Record Invoice Receipt,Cancel Subsequent Invoice -> Record Invoice Receipt,1,1,0,1,1,0.02,0.02,0.02
+"3-way, invoice after GR",Remove Payment Block,Set Payment Block,Remove Payment Block -> Set Payment Block,1,1,0,1,1,0.01,0.01,0.01
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Change Price,SRM: In Transfer to Execution Syst. -> Change Price,7,1,6,6,1,0.00,0.00,0.00
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Create Purchase Order Item,SRM: In Transfer to Execution Syst. -> Create Purchase Order Item,102,1,101,102,1,0.00,0.00,0.00
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Transfer Failed (E.Sys.),SRM: In Transfer to Execution Syst. -> SRM: Transfer Failed (E.Sys.),45,1,44,45,1,0.00,0.00,0.00
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Change Delivery Indicator,SRM: In Transfer to Execution Syst. -> Change Delivery Indicator,12,1,11,12,1,0.00,0.00,0.00
+"3-way, invoice after GR",SRM: Deleted,Change Delivery Indicator,SRM: Deleted -> Change Delivery Indicator,4,0,4,3,0,,,
+"3-way, invoice after GR",Vendor creates invoice,Record Subsequent Invoice,Vendor creates invoice -> Record Subsequent Invoice,1,0,1,1,0,,,
+"3-way, invoice after GR",Cancel Goods Receipt,SRM: Complete,Cancel Goods Receipt -> SRM: Complete,2,0,2,2,0,,,
+"3-way, invoice after GR",Cancel Goods Receipt,SRM: Ordered,Cancel Goods Receipt -> SRM: Ordered,1,0,1,1,0,,,
+"3-way, invoice after GR",Vendor creates debit memo,SRM: Created,Vendor creates debit memo -> SRM: Created,5,0,5,5,0,,,
+"3-way, invoice after GR",Cancel Invoice Receipt,Record Goods Receipt,Cancel Invoice Receipt -> Record Goods Receipt,12,0,12,10,0,,,
+"3-way, invoice after GR",Vendor creates debit memo,Record Service Entry Sheet,Vendor creates debit memo -> Record Service Entry Sheet,7,0,7,7,0,,,
+"3-way, invoice after GR",Cancel Invoice Receipt,Record Service Entry Sheet,Cancel Invoice Receipt -> Record Service Entry Sheet,1,0,1,1,0,,,
+"3-way, invoice after GR",Cancel Subsequent Invoice,Record Goods Receipt,Cancel Subsequent Invoice -> Record Goods Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Delivery Indicator,Cancel Invoice Receipt,Change Delivery Indicator -> Cancel Invoice Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Delivery Indicator,Change Final Invoice Indicator,Change Delivery Indicator -> Change Final Invoice Indicator,2,0,2,2,0,,,
+"3-way, invoice after GR",Change Delivery Indicator,Change Price,Change Delivery Indicator -> Change Price,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Delivery Indicator,Remove Payment Block,Change Delivery Indicator -> Remove Payment Block,2,0,2,2,0,,,
+"3-way, invoice after GR",Change Delivery Indicator,SRM: Created,Change Delivery Indicator -> SRM: Created,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Final Invoice Indicator,Record Invoice Receipt,Change Final Invoice Indicator -> Record Invoice Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Final Invoice Indicator,SRM: In Transfer to Execution Syst.,Change Final Invoice Indicator -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Price,Change Delivery Indicator,Change Price -> Change Delivery Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Price,Change Final Invoice Indicator,Change Price -> Change Final Invoice Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Price,SRM: Created,Change Price -> SRM: Created,4,0,4,4,0,,,
+"3-way, invoice after GR",Change Price,SRM: In Transfer to Execution Syst.,Change Price -> SRM: In Transfer to Execution Syst.,2,0,2,2,0,,,
+"3-way, invoice after GR",Change Price,SRM: Transaction Completed,Change Price -> SRM: Transaction Completed,2,0,2,2,0,,,
+"3-way, invoice after GR",Change Quantity,Change Approval for Purchase Order,Change Quantity -> Change Approval for Purchase Order,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Quantity,Reactivate Purchase Order Item,Change Quantity -> Reactivate Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice after GR",Change Quantity,Vendor creates debit memo,Change Quantity -> Vendor creates debit memo,3,0,3,3,0,,,
+"3-way, invoice after GR",Change Rejection Indicator,Change Rejection Indicator,Change Rejection Indicator -> Change Rejection Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",Vendor creates debit memo,Change Quantity,Vendor creates debit memo -> Change Quantity,4,0,4,4,0,,,
+"3-way, invoice after GR",Change Rejection Indicator,Reactivate Purchase Order Item,Change Rejection Indicator -> Reactivate Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice after GR",Vendor creates debit memo,Change Price,Vendor creates debit memo -> Change Price,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: Transfer Failed (E.Sys.),Vendor creates invoice,SRM: Transfer Failed (E.Sys.) -> Vendor creates invoice,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Transaction Completed,SRM: In Transfer to Execution Syst.,SRM: Transaction Completed -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Transaction Completed,Change Delivery Indicator,SRM: Transaction Completed -> Change Delivery Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Ordered,Vendor creates invoice,SRM: Ordered -> Vendor creates invoice,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Ordered,SRM: In Transfer to Execution Syst.,SRM: Ordered -> SRM: In Transfer to Execution Syst.,186,0,186,145,0,,,
+"3-way, invoice after GR",SRM: Ordered,SRM: Document Completed,SRM: Ordered -> SRM: Document Completed,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: Ordered,SRM: Deleted,SRM: Ordered -> SRM: Deleted,107,0,107,80,0,,,
+"3-way, invoice after GR",SRM: Ordered,SRM: Change was Transmitted,SRM: Ordered -> SRM: Change was Transmitted,288,0,288,288,0,,,
+"3-way, invoice after GR",SRM: Ordered,Create Purchase Order Item,SRM: Ordered -> Create Purchase Order Item,179,0,179,179,0,,,
+"3-way, invoice after GR",SRM: Incomplete,SRM: Held,SRM: Incomplete -> SRM: Held,5,0,5,5,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Transaction Completed,SRM: In Transfer to Execution Syst. -> SRM: Transaction Completed,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Ordered,SRM: In Transfer to Execution Syst. -> SRM: Ordered,515,0,515,415,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst. -> SRM: In Transfer to Execution Syst.,9,0,9,9,0,,,
+"3-way, invoice after GR",Clear Invoice,SRM: Complete,Clear Invoice -> SRM: Complete,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Deleted,SRM: In Transfer to Execution Syst. -> SRM: Deleted,49,0,49,33,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Complete,SRM: In Transfer to Execution Syst. -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted,SRM: In Transfer to Execution Syst. -> SRM: Change was Transmitted,90,0,90,90,0,,,
+"3-way, invoice after GR",Clear Invoice,SRM: Ordered,Clear Invoice -> SRM: Ordered,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Record Service Entry Sheet,SRM: In Transfer to Execution Syst. -> Record Service Entry Sheet,1,0,1,1,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,Release Purchase Order,Create Purchase Order Item -> Release Purchase Order,1,0,1,1,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,SRM: Change was Transmitted,Create Purchase Order Item -> SRM: Change was Transmitted,227,0,227,227,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,SRM: Complete,Create Purchase Order Item -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,SRM: In Transfer to Execution Syst.,Create Purchase Order Item -> SRM: In Transfer to Execution Syst.,18,0,18,18,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,SRM: Ordered,Create Purchase Order Item -> SRM: Ordered,4,0,4,4,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,SRM: Transaction Completed,Create Purchase Order Item -> SRM: Transaction Completed,1,0,1,1,0,,,
+"3-way, invoice after GR",Create Purchase Order Item,Vendor creates debit memo,Create Purchase Order Item -> Vendor creates debit memo,63,0,63,63,0,,,
+"3-way, invoice after GR",Delete Purchase Order Item,Change Price,Delete Purchase Order Item -> Change Price,10,0,10,10,0,,,
+"3-way, invoice after GR",Delete Purchase Order Item,Change Quantity,Delete Purchase Order Item -> Change Quantity,1,0,1,1,0,,,
+"3-way, invoice after GR",Delete Purchase Order Item,Change Rejection Indicator,Delete Purchase Order Item -> Change Rejection Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",Delete Purchase Order Item,SRM: In Transfer to Execution Syst.,Delete Purchase Order Item -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice after GR",Delete Purchase Order Item,SRM: Transaction Completed,Delete Purchase Order Item -> SRM: Transaction Completed,2,0,2,2,0,,,
+"3-way, invoice after GR",Reactivate Purchase Order Item,Change Delivery Indicator,Reactivate Purchase Order Item -> Change Delivery Indicator,1,0,1,1,0,,,
+"3-way, invoice after GR",Reactivate Purchase Order Item,Change Quantity,Reactivate Purchase Order Item -> Change Quantity,1,0,1,1,0,,,
+"3-way, invoice after GR",Reactivate Purchase Order Item,Vendor creates invoice,Reactivate Purchase Order Item -> Vendor creates invoice,1,0,1,1,0,,,
+"3-way, invoice after GR",Receive Order Confirmation,Change Price,Receive Order Confirmation -> Change Price,1,0,1,1,0,,,
+"3-way, invoice after GR",Record Goods Receipt,SRM: Complete,Record Goods Receipt -> SRM: Complete,4,0,4,4,0,,,
+"3-way, invoice after GR",Record Goods Receipt,SRM: Created,Record Goods Receipt -> SRM: Created,2,0,2,2,0,,,
+"3-way, invoice after GR",Record Invoice Receipt,SRM: In Transfer to Execution Syst.,Record Invoice Receipt -> SRM: In Transfer to Execution Syst.,6,0,6,6,0,,,
+"3-way, invoice after GR",Record Invoice Receipt,SRM: Ordered,Record Invoice Receipt -> SRM: Ordered,2,0,2,2,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,Cancel Goods Receipt,Record Service Entry Sheet -> Cancel Goods Receipt,382,0,382,295,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,Cancel Subsequent Invoice,Record Service Entry Sheet -> Cancel Subsequent Invoice,1,0,1,1,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,Remove Payment Block,Record Service Entry Sheet -> Remove Payment Block,13,0,13,13,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,SRM: Complete,Record Service Entry Sheet -> SRM: Complete,4,0,4,4,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,SRM: Created,Record Service Entry Sheet -> SRM: Created,11,0,11,11,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,SRM: In Transfer to Execution Syst.,Record Service Entry Sheet -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,SRM: Ordered,Record Service Entry Sheet -> SRM: Ordered,1,0,1,1,0,,,
+"3-way, invoice after GR",Record Service Entry Sheet,Vendor creates debit memo,Record Service Entry Sheet -> Vendor creates debit memo,43,0,43,41,0,,,
+"3-way, invoice after GR",Record Subsequent Invoice,Record Goods Receipt,Record Subsequent Invoice -> Record Goods Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",Release Purchase Order,Change Approval for Purchase Order,Release Purchase Order -> Change Approval for Purchase Order,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Record Invoice Receipt,SRM: In Transfer to Execution Syst. -> Record Invoice Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: In Transfer to Execution Syst.,Record Goods Receipt,SRM: In Transfer to Execution Syst. -> Record Goods Receipt,15,0,15,15,0,,,
+"3-way, invoice after GR",SRM: Awaiting Approval,SRM: Document Completed,SRM: Awaiting Approval -> SRM: Document Completed,761,0,761,605,0,,,
+"3-way, invoice after GR",SRM: Awaiting Approval,SRM: In Transfer to Execution Syst.,SRM: Awaiting Approval -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Awaiting Approval,SRM: Ordered,SRM: Awaiting Approval -> SRM: Ordered,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Held,SRM: Complete,SRM: Held -> SRM: Complete,5,0,5,5,0,,,
+"3-way, invoice after GR",SRM: Document Completed,Vendor creates invoice,SRM: Document Completed -> Vendor creates invoice,6,0,6,6,0,,,
+"3-way, invoice after GR",SRM: Document Completed,SRM: Ordered,SRM: Document Completed -> SRM: Ordered,231,0,231,184,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,Create Purchase Order Item,SRM: Change was Transmitted -> Create Purchase Order Item,314,0,314,314,0,,,
+"3-way, invoice after GR",SRM: Document Completed,SRM: In Transfer to Execution Syst.,SRM: Document Completed -> SRM: In Transfer to Execution Syst.,507,0,507,414,0,,,
+"3-way, invoice after GR",SRM: Document Completed,SRM: Change was Transmitted,SRM: Document Completed -> SRM: Change was Transmitted,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: Document Completed,Record Invoice Receipt,SRM: Document Completed -> Record Invoice Receipt,4,0,4,4,0,,,
+"3-way, invoice after GR",SRM: Document Completed,Create Purchase Order Item,SRM: Document Completed -> Create Purchase Order Item,10,0,10,10,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,Record Goods Receipt,SRM: Change was Transmitted -> Record Goods Receipt,47,0,47,47,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,Record Service Entry Sheet,SRM: Change was Transmitted -> Record Service Entry Sheet,7,0,7,7,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,SRM: Complete,SRM: Change was Transmitted -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Document Completed,Clear Invoice,SRM: Document Completed -> Clear Invoice,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: Document Completed,Cancel Goods Receipt,SRM: Document Completed -> Cancel Goods Receipt,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Deleted,Vendor creates invoice,SRM: Deleted -> Vendor creates invoice,3,0,3,2,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,SRM: Created,SRM: Change was Transmitted -> SRM: Created,12,0,12,12,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted -> SRM: In Transfer to Execution Syst.,43,0,43,43,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,SRM: Ordered,SRM: Change was Transmitted -> SRM: Ordered,6,0,6,6,0,,,
+"3-way, invoice after GR",SRM: Change was Transmitted,Vendor creates debit memo,SRM: Change was Transmitted -> Vendor creates debit memo,4,0,4,4,0,,,
+"3-way, invoice after GR",SRM: Deleted,SRM: In Transfer to Execution Syst.,SRM: Deleted -> SRM: In Transfer to Execution Syst.,6,0,6,6,0,,,
+"3-way, invoice after GR",SRM: Deleted,SRM: Created,SRM: Deleted -> SRM: Created,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Deleted,SRM: Complete,SRM: Deleted -> SRM: Complete,4,0,4,4,0,,,
+"3-way, invoice after GR",SRM: Deleted,Record Service Entry Sheet,SRM: Deleted -> Record Service Entry Sheet,2,0,2,2,0,,,
+"3-way, invoice after GR",SRM: Complete,SRM: Awaiting Approval,SRM: Complete -> SRM: Awaiting Approval,763,0,763,607,0,,,
+"3-way, invoice after GR",SRM: Deleted,Record Invoice Receipt,SRM: Deleted -> Record Invoice Receipt,4,0,4,4,0,,,
+"3-way, invoice after GR",SRM: Created,Create Purchase Order Item,SRM: Created -> Create Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice after GR",SRM: Deleted,Record Goods Receipt,SRM: Deleted -> Record Goods Receipt,15,0,15,14,0,,,
+"3-way, invoice after GR",SRM: Created,Record Service Entry Sheet,SRM: Created -> Record Service Entry Sheet,3,0,3,3,0,,,
+"3-way, invoice after GR",SRM: Created,SRM: Complete,SRM: Created -> SRM: Complete,739,0,739,602,0,,,
+"3-way, invoice after GR",SRM: Deleted,Delete Purchase Order Item,SRM: Deleted -> Delete Purchase Order Item,9,0,9,9,0,,,
+"3-way, invoice after GR",SRM: Deleted,Clear Invoice,SRM: Deleted -> Clear Invoice,3,0,3,3,0,,,
+"3-way, invoice after GR",SRM: Created,SRM: Incomplete,SRM: Created -> SRM: Incomplete,5,0,5,5,0,,,
+"3-way, invoice after GR",SRM: Deleted,Change Price,SRM: Deleted -> Change Price,96,0,96,72,0,,,
+"3-way, invoice before GR",Record Invoice Receipt,Clear Invoice,Record Invoice Receipt -> Clear Invoice,125182,124926,256,124560,124374,45.13,37.21,92.05
+"3-way, invoice before GR",Record Goods Receipt,Record Invoice Receipt,Record Goods Receipt -> Record Invoice Receipt,106467,105968,499,106153,105659,20.83,12.21,46.35
+"3-way, invoice before GR",Vendor creates invoice,Record Goods Receipt,Vendor creates invoice -> Record Goods Receipt,103433,102263,1170,102426,101284,2.36,1.42,4.77
+"3-way, invoice before GR",Create Purchase Order Item,Vendor creates invoice,Create Purchase Order Item -> Vendor creates invoice,98694,97324,1370,98694,97324,11.91,6.41,28.28
+"3-way, invoice before GR",Vendor creates invoice,Record Invoice Receipt,Vendor creates invoice -> Record Invoice Receipt,89491,88868,623,89087,88467,11.67,4.55,33.56
+"3-way, invoice before GR",Record Goods Receipt,Vendor creates invoice,Record Goods Receipt -> Vendor creates invoice,77045,76193,852,76306,75495,3.16,0.61,8.48
+"3-way, invoice before GR",Create Purchase Order Item,Record Goods Receipt,Create Purchase Order Item -> Record Goods Receipt,58798,58403,395,58798,58403,14.71,12.02,29.13
+"3-way, invoice before GR",Remove Payment Block,Clear Invoice,Remove Payment Block -> Clear Invoice,47445,46531,914,47196,46303,37.10,27.67,93.04
+"3-way, invoice before GR",Create Purchase Requisition Item,Create Purchase Order Item,Create Purchase Requisition Item -> Create Purchase Order Item,42114,42052,62,42114,42052,0.93,0.44,1.44
+"3-way, invoice before GR",Record Invoice Receipt,Remove Payment Block,Record Invoice Receipt -> Remove Payment Block,35438,35359,79,35111,35050,21.96,8.47,61.94
+"3-way, invoice before GR",Create Purchase Order Item,Receive Order Confirmation,Create Purchase Order Item -> Receive Order Confirmation,30068,26691,3377,30068,26691,0.58,0.10,1.04
+"3-way, invoice before GR",Receive Order Confirmation,Record Goods Receipt,Receive Order Confirmation -> Record Goods Receipt,19761,16666,3095,19761,16666,8.16,5.07,19.15
+"3-way, invoice before GR",Record Goods Receipt,Remove Payment Block,Record Goods Receipt -> Remove Payment Block,15346,15293,53,15325,15272,3.14,0.39,4.07
+"3-way, invoice before GR",Record Invoice Receipt,Record Goods Receipt,Record Invoice Receipt -> Record Goods Receipt,14872,14816,56,14828,14772,2.85,1.14,5.99
+"3-way, invoice before GR",Create Purchase Order Item,Change Quantity,Create Purchase Order Item -> Change Quantity,10326,10064,262,10326,10064,16.67,6.70,49.26
+"3-way, invoice before GR",Receive Order Confirmation,Vendor creates invoice,Receive Order Confirmation -> Vendor creates invoice,9140,8939,201,9140,8939,8.94,6.50,19.27
+"3-way, invoice before GR",Record Goods Receipt,Record Goods Receipt,Record Goods Receipt -> Record Goods Receipt,11974,8843,3131,3752,3126,0.69,0.00,0.83
+"3-way, invoice before GR",Change Quantity,Record Goods Receipt,Change Quantity -> Record Goods Receipt,7947,7465,482,7754,7293,5.66,0.99,16.16
+"3-way, invoice before GR",Create Purchase Order Item,Delete Purchase Order Item,Create Purchase Order Item -> Delete Purchase Order Item,6244,5863,381,6244,5863,9.56,1.02,23.97
+"3-way, invoice before GR",Change Quantity,Vendor creates invoice,Change Quantity -> Vendor creates invoice,5678,5374,304,5602,5303,12.29,5.59,32.52
+"3-way, invoice before GR",Create Purchase Order Item,Change Price,Create Purchase Order Item -> Change Price,5670,5229,441,5670,5229,6.87,1.82,19.26
+"3-way, invoice before GR",Record Invoice Receipt,Record Invoice Receipt,Record Invoice Receipt -> Record Invoice Receipt,3203,3192,11,2835,2824,6.40,0.13,18.09
+"3-way, invoice before GR",Change Price,Vendor creates invoice,Change Price -> Vendor creates invoice,2987,2906,81,2987,2906,12.44,4.60,31.35
+"3-way, invoice before GR",Record Invoice Receipt,Vendor creates invoice,Record Invoice Receipt -> Vendor creates invoice,2936,2732,204,2904,2707,2.72,0.30,7.45
+"3-way, invoice before GR",Change Price,Record Goods Receipt,Change Price -> Record Goods Receipt,2572,2532,40,2571,2532,12.85,7.22,32.27
+"3-way, invoice before GR",Vendor creates invoice,Create Purchase Order Item,Vendor creates invoice -> Create Purchase Order Item,2536,2495,41,2536,2495,24.60,14.37,48.95
+"3-way, invoice before GR",Clear Invoice,Record Invoice Receipt,Clear Invoice -> Record Invoice Receipt,2814,2395,419,2669,2320,42.57,4.24,154.62
+"3-way, invoice before GR",Cancel Invoice Receipt,Clear Invoice,Cancel Invoice Receipt -> Clear Invoice,2697,2172,525,2575,2125,9.06,0.00,30.59
+"3-way, invoice before GR",Vendor creates invoice,Change Quantity,Vendor creates invoice -> Change Quantity,2409,2148,261,2348,2105,3.89,1.59,7.55
+"3-way, invoice before GR",Clear Invoice,Clear Invoice,Clear Invoice -> Clear Invoice,2506,2118,388,2403,2050,21.54,14.74,42.11
+"3-way, invoice before GR",Create Purchase Order Item,Change Approval for Purchase Order,Create Purchase Order Item -> Change Approval for Purchase Order,2046,2037,9,2046,2037,1.59,0.32,4.91
+"3-way, invoice before GR",Record Invoice Receipt,Cancel Invoice Receipt,Record Invoice Receipt -> Cancel Invoice Receipt,2381,1960,421,2268,1908,30.38,12.88,99.91
+"3-way, invoice before GR",Change Quantity,Change Quantity,Change Quantity -> Change Quantity,2064,1703,361,1442,1271,5.47,0.19,18.62
+"3-way, invoice before GR",Clear Invoice,Cancel Invoice Receipt,Clear Invoice -> Cancel Invoice Receipt,1761,1682,79,1692,1628,94.00,98.84,174.17
+"3-way, invoice before GR",Create Purchase Order Item,Record Invoice Receipt,Create Purchase Order Item -> Record Invoice Receipt,1634,1626,8,1634,1626,5.32,2.08,13.23
+"3-way, invoice before GR",Cancel Invoice Receipt,Record Invoice Receipt,Cancel Invoice Receipt -> Record Invoice Receipt,1576,1439,137,1516,1388,1.83,0.00,1.21
+"3-way, invoice before GR",Release Purchase Order,Change Approval for Purchase Order,Release Purchase Order -> Change Approval for Purchase Order,1488,1239,249,947,781,2.30,0.01,16.15
+"3-way, invoice before GR",Receive Order Confirmation,Delete Purchase Order Item,Receive Order Confirmation -> Delete Purchase Order Item,1190,1116,74,1190,1116,9.37,6.45,20.74
+"3-way, invoice before GR",Record Invoice Receipt,Change Price,Record Invoice Receipt -> Change Price,1787,1066,721,1786,1066,17.69,6.93,47.60
+"3-way, invoice before GR",Create Purchase Order Item,Cancel Goods Receipt,Create Purchase Order Item -> Cancel Goods Receipt,906,904,2,906,904,6.22,2.44,14.28
+"3-way, invoice before GR",Change Price,Remove Payment Block,Change Price -> Remove Payment Block,1686,902,784,1682,900,2.46,0.16,5.28
+"3-way, invoice before GR",Vendor creates debit memo,Cancel Invoice Receipt,Vendor creates debit memo -> Cancel Invoice Receipt,959,856,103,958,855,33.44,15.01,105.51
+"3-way, invoice before GR",Change Price,Record Invoice Receipt,Change Price -> Record Invoice Receipt,833,831,2,833,831,29.78,21.05,56.37
+"3-way, invoice before GR",Vendor creates invoice,Change Price,Vendor creates invoice -> Change Price,787,739,48,787,739,5.95,2.47,10.54
+"3-way, invoice before GR",Change Approval for Purchase Order,Receive Order Confirmation,Change Approval for Purchase Order -> Receive Order Confirmation,715,715,0,715,715,0.21,0.03,0.09
+"3-way, invoice before GR",Vendor creates invoice,Clear Invoice,Vendor creates invoice -> Clear Invoice,710,681,29,709,680,55.59,58.57,108.42
+"3-way, invoice before GR",Record Goods Receipt,Change Quantity,Record Goods Receipt -> Change Quantity,1107,662,445,1050,633,4.75,1.23,12.84
+"3-way, invoice before GR",Change Approval for Purchase Order,Vendor creates invoice,Change Approval for Purchase Order -> Vendor creates invoice,650,630,20,649,629,42.79,25.54,172.25
+"3-way, invoice before GR",Record Goods Receipt,Change Price,Record Goods Receipt -> Change Price,706,630,76,706,630,14.93,6.95,36.77
+"3-way, invoice before GR",Change Price,Change Price,Change Price -> Change Price,659,613,46,521,496,9.92,1.17,21.80
+"3-way, invoice before GR",Change Price,Change Quantity,Change Price -> Change Quantity,1075,605,470,1018,602,23.75,15.18,61.10
+"3-way, invoice before GR",Change Approval for Purchase Order,Release Purchase Order,Change Approval for Purchase Order -> Release Purchase Order,637,592,45,221,221,22.29,3.87,119.76
+"3-way, invoice before GR",Cancel Invoice Receipt,Remove Payment Block,Cancel Invoice Receipt -> Remove Payment Block,583,573,10,581,571,4.82,0.43,5.20
+"3-way, invoice before GR",Clear Invoice,Remove Payment Block,Clear Invoice -> Remove Payment Block,625,571,54,618,565,24.73,12.35,49.15
+"3-way, invoice before GR",Change Quantity,Record Invoice Receipt,Change Quantity -> Record Invoice Receipt,578,544,34,576,542,16.32,7.12,40.08
+"3-way, invoice before GR",Create Purchase Order Item,Release Purchase Order,Create Purchase Order Item -> Release Purchase Order,745,543,202,745,543,3.78,4.72,4.72
+"3-way, invoice before GR",Vendor creates invoice,Vendor creates invoice,Vendor creates invoice -> Vendor creates invoice,677,540,137,665,529,6.73,3.00,15.00
+"3-way, invoice before GR",Record Goods Receipt,Change Delivery Indicator,Record Goods Receipt -> Change Delivery Indicator,520,512,8,515,507,3.46,1.09,7.96
+"3-way, invoice before GR",Record Goods Receipt,Cancel Goods Receipt,Record Goods Receipt -> Cancel Goods Receipt,641,503,138,597,474,2.82,0.04,6.73
+"3-way, invoice before GR",Cancel Goods Receipt,Vendor creates debit memo,Cancel Goods Receipt -> Vendor creates debit memo,501,493,8,501,493,35.01,15.29,75.26
+"3-way, invoice before GR",Change Delivery Indicator,Record Invoice Receipt,Change Delivery Indicator -> Record Invoice Receipt,634,475,159,631,472,19.90,11.19,44.62
+"3-way, invoice before GR",Record Goods Receipt,Clear Invoice,Record Goods Receipt -> Clear Invoice,476,472,4,472,468,49.88,37.83,105.98
+"3-way, invoice before GR",Record Invoice Receipt,Change Quantity,Record Invoice Receipt -> Change Quantity,613,465,148,599,453,8.66,3.93,25.57
+"3-way, invoice before GR",Record Invoice Receipt,Vendor creates debit memo,Record Invoice Receipt -> Vendor creates debit memo,520,452,68,516,451,22.62,13.27,59.50
+"3-way, invoice before GR",Cancel Goods Receipt,Record Goods Receipt,Cancel Goods Receipt -> Record Goods Receipt,481,419,62,433,379,3.57,0.00,10.81
+"3-way, invoice before GR",Change Approval for Purchase Order,Change Price,Change Approval for Purchase Order -> Change Price,425,398,27,418,398,27.31,10.76,64.13
+"3-way, invoice before GR",Change Quantity,Change Price,Change Quantity -> Change Price,480,397,83,459,395,6.34,2.77,13.97
+"3-way, invoice before GR",Remove Payment Block,Record Goods Receipt,Remove Payment Block -> Record Goods Receipt,395,384,11,394,383,4.10,1.33,9.34
+"3-way, invoice before GR",Create Purchase Requisition Item,Release Purchase Requisition,Create Purchase Requisition Item -> Release Purchase Requisition,456,379,77,456,379,1.15,0.49,2.78
+"3-way, invoice before GR",Release Purchase Requisition,Create Purchase Order Item,Release Purchase Requisition -> Create Purchase Order Item,456,379,77,456,379,0.01,0.00,0.02
+"3-way, invoice before GR",Receive Order Confirmation,Change Quantity,Receive Order Confirmation -> Change Quantity,433,368,65,433,368,5.59,2.09,14.15
+"3-way, invoice before GR",Remove Payment Block,Record Invoice Receipt,Remove Payment Block -> Record Invoice Receipt,339,336,3,332,329,12.21,5.99,30.02
+"3-way, invoice before GR",Create Purchase Order Item,Change Delivery Indicator,Create Purchase Order Item -> Change Delivery Indicator,336,335,1,336,335,16.57,8.18,46.44
+"3-way, invoice before GR",Change Approval for Purchase Order,Change Quantity,Change Approval for Purchase Order -> Change Quantity,315,307,8,299,296,52.89,52.11,92.51
+"3-way, invoice before GR",Record Goods Receipt,Cancel Invoice Receipt,Record Goods Receipt -> Cancel Invoice Receipt,355,297,58,355,297,42.49,25.79,99.97
+"3-way, invoice before GR",Cancel Goods Receipt,Cancel Invoice Receipt,Cancel Goods Receipt -> Cancel Invoice Receipt,294,293,1,294,293,128.34,182.23,203.18
+"3-way, invoice before GR",Remove Payment Block,Cancel Invoice Receipt,Remove Payment Block -> Cancel Invoice Receipt,310,282,28,309,281,17.66,9.23,40.85
+"3-way, invoice before GR",Vendor creates debit memo,Record Invoice Receipt,Vendor creates debit memo -> Record Invoice Receipt,1181,278,903,1178,278,18.31,10.73,41.15
+"3-way, invoice before GR",Record Invoice Receipt,Change Delivery Indicator,Record Invoice Receipt -> Change Delivery Indicator,262,258,4,262,258,13.13,5.80,36.51
+"3-way, invoice before GR",Create Purchase Order Item,Block Purchase Order Item,Create Purchase Order Item -> Block Purchase Order Item,252,252,0,252,252,28.76,22.20,57.12
+"3-way, invoice before GR",Change Approval for Purchase Order,Record Goods Receipt,Change Approval for Purchase Order -> Record Goods Receipt,247,243,4,243,239,25.43,16.04,49.99
+"3-way, invoice before GR",Reactivate Purchase Order Item,Record Goods Receipt,Reactivate Purchase Order Item -> Record Goods Receipt,250,242,8,250,242,4.16,0.07,13.93
+"3-way, invoice before GR",Change Price,Clear Invoice,Change Price -> Clear Invoice,235,225,10,235,225,41.62,42.23,85.02
+"3-way, invoice before GR",Vendor creates debit memo,Cancel Subsequent Invoice,Vendor creates debit memo -> Cancel Subsequent Invoice,223,214,9,222,213,17.20,12.51,35.68
+"3-way, invoice before GR",Vendor creates invoice,Change Delivery Indicator,Vendor creates invoice -> Change Delivery Indicator,218,214,4,218,214,3.48,2.43,7.52
+"3-way, invoice before GR",Delete Purchase Order Item,Reactivate Purchase Order Item,Delete Purchase Order Item -> Reactivate Purchase Order Item,254,214,40,253,213,3.73,0.10,8.02
+"3-way, invoice before GR",Cancel Subsequent Invoice,Clear Invoice,Cancel Subsequent Invoice -> Clear Invoice,216,208,8,215,207,23.56,16.82,57.18
+"3-way, invoice before GR",Receive Order Confirmation,Change Price,Receive Order Confirmation -> Change Price,220,207,13,220,207,6.77,4.90,15.04
+"3-way, invoice before GR",Remove Payment Block,Vendor creates invoice,Remove Payment Block -> Vendor creates invoice,258,203,55,254,199,7.93,3.91,20.31
+"3-way, invoice before GR",Create Purchase Order Item,Change Storage Location,Create Purchase Order Item -> Change Storage Location,222,203,19,222,203,6.73,3.90,15.71
+"3-way, invoice before GR",Cancel Subsequent Invoice,Remove Payment Block,Cancel Subsequent Invoice -> Remove Payment Block,202,194,8,201,193,0.57,0.32,0.66
+"3-way, invoice before GR",Change Delivery Indicator,Clear Invoice,Change Delivery Indicator -> Clear Invoice,242,192,50,242,192,44.93,43.50,77.74
+"3-way, invoice before GR",Change Quantity,Receive Order Confirmation,Change Quantity -> Receive Order Confirmation,224,190,34,224,190,1.62,0.08,4.87
+"3-way, invoice before GR",Vendor creates invoice,Remove Payment Block,Vendor creates invoice -> Remove Payment Block,179,178,1,177,176,15.02,2.72,70.70
+"3-way, invoice before GR",Change Quantity,Delete Purchase Order Item,Change Quantity -> Delete Purchase Order Item,198,168,30,198,168,10.61,3.93,28.07
+"3-way, invoice before GR",Record Goods Receipt,Vendor creates debit memo,Record Goods Receipt -> Vendor creates debit memo,576,164,412,573,164,13.29,6.61,31.01
+"3-way, invoice before GR",Change Approval for Purchase Order,Change Approval for Purchase Order,Change Approval for Purchase Order -> Change Approval for Purchase Order,181,163,18,94,77,8.17,1.18,21.97
+"3-way, invoice before GR",Remove Payment Block,Remove Payment Block,Remove Payment Block -> Remove Payment Block,183,155,28,181,154,13.60,6.05,37.49
+"3-way, invoice before GR",Change Storage Location,Record Goods Receipt,Change Storage Location -> Record Goods Receipt,167,154,13,167,154,3.62,0.27,11.69
+"3-way, invoice before GR",Change Delivery Indicator,Vendor creates debit memo,Change Delivery Indicator -> Vendor creates debit memo,151,149,2,151,149,11.70,5.32,24.28
+"3-way, invoice before GR",Receive Order Confirmation,Update Order Confirmation,Receive Order Confirmation -> Update Order Confirmation,174,149,25,174,149,5.51,2.90,9.94
+"3-way, invoice before GR",Change Quantity,Clear Invoice,Change Quantity -> Clear Invoice,152,147,5,151,146,52.72,51.98,94.24
+"3-way, invoice before GR",Block Purchase Order Item,Delete Purchase Order Item,Block Purchase Order Item -> Delete Purchase Order Item,132,132,0,132,132,2.07,0.09,2.18
+"3-way, invoice before GR",Change Delivery Indicator,Record Goods Receipt,Change Delivery Indicator -> Record Goods Receipt,500,127,373,491,127,3.67,1.13,7.05
+"3-way, invoice before GR",Change Price,Receive Order Confirmation,Change Price -> Receive Order Confirmation,138,117,21,138,117,1.08,0.93,1.81
+"3-way, invoice before GR",Vendor creates invoice,Vendor creates debit memo,Vendor creates invoice -> Vendor creates debit memo,2274,115,2159,2237,115,10.70,5.00,26.38
+"3-way, invoice before GR",Clear Invoice,Vendor creates invoice,Clear Invoice -> Vendor creates invoice,157,114,43,155,113,27.18,11.34,59.95
+"3-way, invoice before GR",Change Approval for Purchase Order,Block Purchase Order Item,Change Approval for Purchase Order -> Block Purchase Order Item,107,107,0,107,107,163.37,168.69,168.69
+"3-way, invoice before GR",Clear Invoice,Vendor creates debit memo,Clear Invoice -> Vendor creates debit memo,103,102,1,103,102,46.21,32.93,123.22
+"3-way, invoice before GR",Vendor creates debit memo,Clear Invoice,Vendor creates debit memo -> Clear Invoice,154,101,53,154,101,17.63,13.59,36.72
+"3-way, invoice before GR",Change Delivery Indicator,Vendor creates invoice,Change Delivery Indicator -> Vendor creates invoice,204,99,105,201,98,5.62,1.59,9.99
+"3-way, invoice before GR",Change Approval for Purchase Order,Clear Invoice,Change Approval for Purchase Order -> Clear Invoice,98,98,0,98,98,47.10,52.00,59.11
+"3-way, invoice before GR",Receive Order Confirmation,Record Invoice Receipt,Receive Order Confirmation -> Record Invoice Receipt,100,97,3,100,97,15.17,6.30,34.65
+"3-way, invoice before GR",Remove Payment Block,Vendor creates debit memo,Remove Payment Block -> Vendor creates debit memo,100,95,5,100,95,20.07,13.90,55.82
+"3-way, invoice before GR",Change Price,Delete Purchase Order Item,Change Price -> Delete Purchase Order Item,102,95,7,102,95,36.25,12.98,107.20
+"3-way, invoice before GR",Remove Payment Block,Change Price,Remove Payment Block -> Change Price,117,95,22,117,95,12.25,7.75,34.85
+"3-way, invoice before GR",Vendor creates debit memo,Remove Payment Block,Vendor creates debit memo -> Remove Payment Block,127,94,33,127,94,9.69,2.72,41.49
+"3-way, invoice before GR",Update Order Confirmation,Record Goods Receipt,Update Order Confirmation -> Record Goods Receipt,98,91,7,98,91,10.33,7.84,20.26
+"3-way, invoice before GR",Record Subsequent Invoice,Clear Invoice,Record Subsequent Invoice -> Clear Invoice,96,91,5,94,89,16.44,7.03,49.06
+"3-way, invoice before GR",Record Invoice Receipt,Cancel Subsequent Invoice,Record Invoice Receipt -> Cancel Subsequent Invoice,93,91,2,93,91,6.96,5.12,18.11
+"3-way, invoice before GR",Block Purchase Order Item,Reactivate Purchase Order Item,Block Purchase Order Item -> Reactivate Purchase Order Item,117,91,26,116,91,9.83,0.85,21.90
+"3-way, invoice before GR",Change Delivery Indicator,Change Delivery Indicator,Change Delivery Indicator -> Change Delivery Indicator,123,86,37,113,81,3.38,0.09,9.43
+"3-way, invoice before GR",Change Quantity,Remove Payment Block,Change Quantity -> Remove Payment Block,88,85,3,88,85,19.02,5.87,52.39
+"3-way, invoice before GR",Change Quantity,Change Approval for Purchase Order,Change Quantity -> Change Approval for Purchase Order,136,85,51,134,85,1.43,0.87,2.04
+"3-way, invoice before GR",Remove Payment Block,Change Delivery Indicator,Remove Payment Block -> Change Delivery Indicator,86,83,3,86,83,11.23,5.81,26.79
+"3-way, invoice before GR",Clear Invoice,Change Quantity,Clear Invoice -> Change Quantity,102,81,21,102,81,33.62,14.03,92.10
+"3-way, invoice before GR",Reactivate Purchase Order Item,Vendor creates invoice,Reactivate Purchase Order Item -> Vendor creates invoice,82,81,1,82,81,11.96,5.29,37.55
+"3-way, invoice before GR",Change Approval for Purchase Order,Record Invoice Receipt,Change Approval for Purchase Order -> Record Invoice Receipt,81,79,2,78,76,7.40,4.78,17.05
+"3-way, invoice before GR",Change Price,Cancel Goods Receipt,Change Price -> Cancel Goods Receipt,78,78,0,78,78,3.18,0.06,15.08
+"3-way, invoice before GR",Vendor creates debit memo,Create Purchase Order Item,Vendor creates debit memo -> Create Purchase Order Item,99,77,22,99,77,59.92,7.70,146.40
+"3-way, invoice before GR",Clear Invoice,Cancel Subsequent Invoice,Clear Invoice -> Cancel Subsequent Invoice,81,75,6,80,74,25.35,12.10,53.92
+"3-way, invoice before GR",Vendor creates invoice,Receive Order Confirmation,Vendor creates invoice -> Receive Order Confirmation,76,75,1,76,75,3.51,2.47,9.19
+"3-way, invoice before GR",Cancel Goods Receipt,Change Quantity,Cancel Goods Receipt -> Change Quantity,83,74,9,83,74,10.51,1.35,54.59
+"3-way, invoice before GR",Remove Payment Block,Change Quantity,Remove Payment Block -> Change Quantity,113,73,40,112,72,5.32,2.81,13.63
+"3-way, invoice before GR",Change Quantity,Change Delivery Indicator,Change Quantity -> Change Delivery Indicator,875,70,805,833,70,19.88,2.05,66.80
+"3-way, invoice before GR",Change Delivery Indicator,Remove Payment Block,Change Delivery Indicator -> Remove Payment Block,102,69,33,102,69,22.23,6.05,73.90
+"3-way, invoice before GR",Vendor creates debit memo,Vendor creates invoice,Vendor creates debit memo -> Vendor creates invoice,1671,64,1607,1654,64,4.22,3.00,8.00
+"3-way, invoice before GR",Change Storage Location,Vendor creates invoice,Change Storage Location -> Vendor creates invoice,70,62,8,70,62,7.91,5.17,17.92
+"3-way, invoice before GR",Cancel Goods Receipt,Change Delivery Indicator,Cancel Goods Receipt -> Change Delivery Indicator,65,62,3,65,62,5.64,2.08,20.89
+"3-way, invoice before GR",Clear Invoice,Record Goods Receipt,Clear Invoice -> Record Goods Receipt,93,58,35,93,58,24.26,6.79,65.31
+"3-way, invoice before GR",Update Order Confirmation,Vendor creates invoice,Update Order Confirmation -> Vendor creates invoice,74,57,17,74,57,8.38,6.45,21.41
+"3-way, invoice before GR",Vendor creates invoice,Reactivate Purchase Order Item,Vendor creates invoice -> Reactivate Purchase Order Item,63,57,6,63,57,4.59,3.57,12.01
+"3-way, invoice before GR",Record Invoice Receipt,Cancel Goods Receipt,Record Invoice Receipt -> Cancel Goods Receipt,55,55,0,55,55,11.92,5.23,28.07
+"3-way, invoice before GR",Clear Invoice,Record Subsequent Invoice,Clear Invoice -> Record Subsequent Invoice,54,54,0,54,54,34.53,16.44,92.31
+"3-way, invoice before GR",Cancel Goods Receipt,Vendor creates invoice,Cancel Goods Receipt -> Vendor creates invoice,82,54,28,82,54,4.66,1.47,14.99
+"3-way, invoice before GR",Vendor creates invoice,Create Purchase Requisition Item,Vendor creates invoice -> Create Purchase Requisition Item,60,53,7,60,53,59.64,28.00,173.40
+"3-way, invoice before GR",Clear Invoice,Change Price,Clear Invoice -> Change Price,57,52,5,56,51,36.72,23.87,74.48
+"3-way, invoice before GR",Change Approval for Purchase Order,Create Purchase Order Item,Change Approval for Purchase Order -> Create Purchase Order Item,56,49,7,56,49,14.56,10.27,33.23
+"3-way, invoice before GR",Vendor creates debit memo,Record Goods Receipt,Vendor creates debit memo -> Record Goods Receipt,967,48,919,964,48,3.93,3.42,8.73
+"3-way, invoice before GR",Delete Purchase Order Item,Vendor creates invoice,Delete Purchase Order Item -> Vendor creates invoice,46,45,1,46,45,10.54,7.41,32.53
+"3-way, invoice before GR",Create Purchase Order Item,Vendor creates debit memo,Create Purchase Order Item -> Vendor creates debit memo,987,45,942,987,45,7.98,2.52,15.62
+"3-way, invoice before GR",Remove Payment Block,Cancel Subsequent Invoice,Remove Payment Block -> Cancel Subsequent Invoice,45,45,0,45,45,7.00,0.73,10.96
+"3-way, invoice before GR",Change Price,Change Approval for Purchase Order,Change Price -> Change Approval for Purchase Order,68,44,24,58,38,1.99,0.96,6.34
+"3-way, invoice before GR",Remove Payment Block,Cancel Goods Receipt,Remove Payment Block -> Cancel Goods Receipt,44,43,1,44,43,9.05,0.67,23.44
+"3-way, invoice before GR",Cancel Goods Receipt,Delete Purchase Order Item,Cancel Goods Receipt -> Delete Purchase Order Item,48,42,6,48,42,0.91,0.00,2.74
+"3-way, invoice before GR",Record Subsequent Invoice,Remove Payment Block,Record Subsequent Invoice -> Remove Payment Block,41,41,0,40,40,28.24,13.25,94.91
+"3-way, invoice before GR",Change Price,Vendor creates debit memo,Change Price -> Vendor creates debit memo,71,41,30,71,41,3.93,1.46,5.69
+"3-way, invoice before GR",Set Payment Block,Clear Invoice,Set Payment Block -> Clear Invoice,40,40,0,38,38,8.84,7.23,13.82
+"3-way, invoice before GR",Reactivate Purchase Order Item,Change Quantity,Reactivate Purchase Order Item -> Change Quantity,94,39,55,94,39,27.07,27.08,60.24
+"3-way, invoice before GR",Vendor creates invoice,Cancel Goods Receipt,Vendor creates invoice -> Cancel Goods Receipt,43,39,4,43,39,4.66,1.54,15.71
+"3-way, invoice before GR",Vendor creates debit memo,Cancel Goods Receipt,Vendor creates debit memo -> Cancel Goods Receipt,38,38,0,38,38,7.56,8.89,14.35
+"3-way, invoice before GR",Vendor creates invoice,Change Approval for Purchase Order,Vendor creates invoice -> Change Approval for Purchase Order,39,38,1,36,36,22.43,4.94,61.12
+"3-way, invoice before GR",Record Invoice Receipt,Release Purchase Order,Record Invoice Receipt -> Release Purchase Order,40,38,2,39,37,7.07,3.87,8.41
+"3-way, invoice before GR",Change Storage Location,Change Storage Location,Change Storage Location -> Change Storage Location,39,38,1,26,25,1.39,0.05,4.07
+"3-way, invoice before GR",Record Invoice Receipt,Set Payment Block,Record Invoice Receipt -> Set Payment Block,37,37,0,37,37,41.72,58.05,89.08
+"3-way, invoice before GR",Record Invoice Receipt,Record Subsequent Invoice,Record Invoice Receipt -> Record Subsequent Invoice,37,37,0,37,37,10.59,1.80,29.83
+"3-way, invoice before GR",Record Invoice Receipt,Change Approval for Purchase Order,Record Invoice Receipt -> Change Approval for Purchase Order,36,36,0,36,36,12.06,13.29,20.20
+"3-way, invoice before GR",Change Price,Cancel Invoice Receipt,Change Price -> Cancel Invoice Receipt,49,36,13,49,36,23.58,5.50,41.88
+"3-way, invoice before GR",Vendor creates invoice,SRM: Created,Vendor creates invoice -> SRM: Created,39,35,4,39,35,62.89,25.32,160.25
+"3-way, invoice before GR",Cancel Goods Receipt,Change Price,Cancel Goods Receipt -> Change Price,40,35,5,40,35,0.09,0.05,0.14
+"3-way, invoice before GR",Clear Invoice,Cancel Goods Receipt,Clear Invoice -> Cancel Goods Receipt,34,34,0,34,34,48.21,53.90,89.11
+"3-way, invoice before GR",Change Quantity,Vendor creates debit memo,Change Quantity -> Vendor creates debit memo,81,34,47,81,34,15.06,2.97,42.52
+"3-way, invoice before GR",Change Delivery Indicator,Cancel Invoice Receipt,Change Delivery Indicator -> Cancel Invoice Receipt,40,33,7,40,33,55.08,35.04,141.26
+"3-way, invoice before GR",Record Goods Receipt,Change Approval for Purchase Order,Record Goods Receipt -> Change Approval for Purchase Order,33,32,1,32,31,3.40,4.04,6.17
+"3-way, invoice before GR",Clear Invoice,Change Delivery Indicator,Clear Invoice -> Change Delivery Indicator,30,30,0,30,30,19.05,9.13,47.93
+"3-way, invoice before GR",Vendor creates invoice,Cancel Invoice Receipt,Vendor creates invoice -> Cancel Invoice Receipt,37,30,7,37,30,11.55,7.16,17.16
+"3-way, invoice before GR",Vendor creates invoice,Change Storage Location,Vendor creates invoice -> Change Storage Location,30,30,0,30,30,3.93,3.50,9.06
+"3-way, invoice before GR",Remove Payment Block,Release Purchase Order,Remove Payment Block -> Release Purchase Order,31,29,2,31,29,12.10,16.29,18.62
+"3-way, invoice before GR",Vendor creates invoice,Record Subsequent Invoice,Vendor creates invoice -> Record Subsequent Invoice,28,28,0,28,28,15.64,15.11,30.54
+"3-way, invoice before GR",Record Goods Receipt,Release Purchase Order,Record Goods Receipt -> Release Purchase Order,29,28,1,29,28,4.70,4.09,6.94
+"3-way, invoice before GR",Cancel Goods Receipt,Record Invoice Receipt,Cancel Goods Receipt -> Record Invoice Receipt,49,27,22,49,27,9.40,2.66,31.30
+"3-way, invoice before GR",Reactivate Purchase Order Item,Delete Purchase Order Item,Reactivate Purchase Order Item -> Delete Purchase Order Item,29,27,2,29,27,5.14,1.05,10.34
+"3-way, invoice before GR",Record Goods Receipt,Receive Order Confirmation,Record Goods Receipt -> Receive Order Confirmation,27,26,1,27,26,2.15,1.53,3.49
+"3-way, invoice before GR",Change Approval for Purchase Order,Delete Purchase Order Item,Change Approval for Purchase Order -> Delete Purchase Order Item,51,24,27,51,24,102.65,19.83,242.15
+"3-way, invoice before GR",Cancel Invoice Receipt,Vendor creates debit memo,Cancel Invoice Receipt -> Vendor creates debit memo,26,24,2,26,24,2.83,0.37,11.34
+"3-way, invoice before GR",Change Delivery Indicator,Change Quantity,Change Delivery Indicator -> Change Quantity,113,24,89,112,24,4.42,0.03,9.74
+"3-way, invoice before GR",Block Purchase Order Item,Vendor creates invoice,Block Purchase Order Item -> Vendor creates invoice,23,21,2,23,21,15.67,10.40,20.54
+"3-way, invoice before GR",Record Invoice Receipt,Change Storage Location,Record Invoice Receipt -> Change Storage Location,21,21,0,21,21,2.91,2.41,6.92
+"3-way, invoice before GR",Clear Invoice,Delete Purchase Order Item,Clear Invoice -> Delete Purchase Order Item,24,21,3,24,21,50.32,1.99,210.02
+"3-way, invoice before GR",Change Quantity,Cancel Goods Receipt,Change Quantity -> Cancel Goods Receipt,25,21,4,25,21,4.24,0.13,12.30
+"3-way, invoice before GR",Vendor creates invoice,Release Purchase Order,Vendor creates invoice -> Release Purchase Order,22,20,2,22,20,3.05,2.92,5.41
+"3-way, invoice before GR",Change Storage Location,Change Quantity,Change Storage Location -> Change Quantity,27,20,7,27,20,6.73,1.23,20.19
+"3-way, invoice before GR",Cancel Invoice Receipt,Cancel Invoice Receipt,Cancel Invoice Receipt -> Cancel Invoice Receipt,27,20,7,26,19,8.92,0.00,13.72
+"3-way, invoice before GR",Change Quantity,Block Purchase Order Item,Change Quantity -> Block Purchase Order Item,23,19,4,23,19,17.56,21.84,21.85
+"3-way, invoice before GR",Reactivate Purchase Order Item,Record Invoice Receipt,Reactivate Purchase Order Item -> Record Invoice Receipt,20,18,2,20,18,15.89,13.62,20.47
+"3-way, invoice before GR",Release Purchase Order,Change Price,Release Purchase Order -> Change Price,48,18,30,37,17,1.05,1.09,1.09
+"3-way, invoice before GR",Record Goods Receipt,Block Purchase Order Item,Record Goods Receipt -> Block Purchase Order Item,15,15,0,15,15,8.30,6.00,21.66
+"3-way, invoice before GR",Update Order Confirmation,Change Quantity,Update Order Confirmation -> Change Quantity,16,15,1,16,15,5.31,2.98,9.86
+"3-way, invoice before GR",Vendor creates invoice,Update Order Confirmation,Vendor creates invoice -> Update Order Confirmation,16,15,1,16,15,3.57,0.59,10.50
+"3-way, invoice before GR",Remove Payment Block,Set Payment Block,Remove Payment Block -> Set Payment Block,13,13,0,13,13,46.93,61.47,68.46
+"3-way, invoice before GR",Cancel Invoice Receipt,Change Delivery Indicator,Cancel Invoice Receipt -> Change Delivery Indicator,13,13,0,13,13,14.87,8.97,35.73
+"3-way, invoice before GR",Delete Purchase Order Item,Change Approval for Purchase Order,Delete Purchase Order Item -> Change Approval for Purchase Order,291,13,278,291,13,4.93,8.00,8.00
+"3-way, invoice before GR",SRM: Change was Transmitted,Vendor creates invoice,SRM: Change was Transmitted -> Vendor creates invoice,160,13,147,160,13,6.94,4.53,15.59
+"3-way, invoice before GR",Change Quantity,Cancel Invoice Receipt,Change Quantity -> Cancel Invoice Receipt,12,12,0,12,12,91.91,65.77,179.47
+"3-way, invoice before GR",Update Order Confirmation,Delete Purchase Order Item,Update Order Confirmation -> Delete Purchase Order Item,12,12,0,12,12,6.95,5.72,13.07
+"3-way, invoice before GR",Change Price,Change Delivery Indicator,Change Price -> Change Delivery Indicator,17,12,5,16,12,1.54,0.16,4.66
+"3-way, invoice before GR",Change Delivery Indicator,Delete Purchase Order Item,Change Delivery Indicator -> Delete Purchase Order Item,16,12,4,16,12,1.42,0.03,4.03
+"3-way, invoice before GR",Vendor creates invoice,Block Purchase Order Item,Vendor creates invoice -> Block Purchase Order Item,54,11,43,54,11,4.73,5.69,9.47
+"3-way, invoice before GR",Vendor creates invoice,Delete Purchase Order Item,Vendor creates invoice -> Delete Purchase Order Item,12,11,1,12,11,3.26,1.45,7.68
+"3-way, invoice before GR",Cancel Goods Receipt,Cancel Goods Receipt,Cancel Goods Receipt -> Cancel Goods Receipt,33,11,22,22,11,0.08,0.00,0.00
+"3-way, invoice before GR",Vendor creates debit memo,Change Delivery Indicator,Vendor creates debit memo -> Change Delivery Indicator,13,10,3,13,10,6.72,3.91,17.74
+"3-way, invoice before GR",Cancel Goods Receipt,Remove Payment Block,Cancel Goods Receipt -> Remove Payment Block,17,10,7,17,10,1.45,0.55,2.64
+"3-way, invoice before GR",Change Price,Block Purchase Order Item,Change Price -> Block Purchase Order Item,9,9,0,9,9,40.76,40.05,43.24
+"3-way, invoice before GR",Change Storage Location,Change Price,Change Storage Location -> Change Price,18,9,9,18,9,24.11,26.98,27.19
+"3-way, invoice before GR",Delete Purchase Order Item,Clear Invoice,Delete Purchase Order Item -> Clear Invoice,9,9,0,9,9,29.52,22.99,47.81
+"3-way, invoice before GR",Change Approval for Purchase Order,Change Storage Location,Change Approval for Purchase Order -> Change Storage Location,10,9,1,10,9,19.61,15.07,26.97
+"3-way, invoice before GR",Set Payment Block,Remove Payment Block,Set Payment Block -> Remove Payment Block,9,9,0,9,9,24.07,15.01,51.35
+"3-way, invoice before GR",Reactivate Purchase Order Item,Block Purchase Order Item,Reactivate Purchase Order Item -> Block Purchase Order Item,9,9,0,8,8,21.90,7.22,65.02
+"3-way, invoice before GR",Change Quantity,Change Storage Location,Change Quantity -> Change Storage Location,13,9,4,13,9,5.90,4.65,10.50
+"3-way, invoice before GR",Change Storage Location,Delete Purchase Order Item,Change Storage Location -> Delete Purchase Order Item,13,9,4,13,9,20.13,1.65,51.35
+"3-way, invoice before GR",Record Invoice Receipt,Receive Order Confirmation,Record Invoice Receipt -> Receive Order Confirmation,11,9,2,11,9,3.79,0.95,8.51
+"3-way, invoice before GR",Cancel Invoice Receipt,Record Subsequent Invoice,Cancel Invoice Receipt -> Record Subsequent Invoice,11,9,2,11,9,1.01,0.05,1.82
+"3-way, invoice before GR",Cancel Goods Receipt,Clear Invoice,Cancel Goods Receipt -> Clear Invoice,15,8,7,15,8,43.05,34.86,72.03
+"3-way, invoice before GR",Cancel Subsequent Invoice,Record Invoice Receipt,Cancel Subsequent Invoice -> Record Invoice Receipt,8,8,0,8,8,23.88,17.91,52.08
+"3-way, invoice before GR",Change Price,Change Storage Location,Change Price -> Change Storage Location,30,8,22,30,8,10.49,9.48,21.29
+"3-way, invoice before GR",Cancel Invoice Receipt,Cancel Goods Receipt,Cancel Invoice Receipt -> Cancel Goods Receipt,8,8,0,8,8,12.68,7.63,27.65
+"3-way, invoice before GR",Record Invoice Receipt,Block Purchase Order Item,Record Invoice Receipt -> Block Purchase Order Item,34,8,26,34,8,7.31,6.51,16.65
+"3-way, invoice before GR",Cancel Invoice Receipt,Vendor creates invoice,Cancel Invoice Receipt -> Vendor creates invoice,10,8,2,10,8,4.83,1.83,11.06
+"3-way, invoice before GR",Change Storage Location,Clear Invoice,Change Storage Location -> Clear Invoice,7,7,0,7,7,42.58,48.51,48.51
+"3-way, invoice before GR",Change Approval for Purchase Order,Reactivate Purchase Order Item,Change Approval for Purchase Order -> Reactivate Purchase Order Item,7,7,0,7,7,31.15,31.15,31.15
+"3-way, invoice before GR",Remove Payment Block,Record Subsequent Invoice,Remove Payment Block -> Record Subsequent Invoice,8,7,1,8,7,13.70,7.24,26.66
+"3-way, invoice before GR",Update Order Confirmation,Record Invoice Receipt,Update Order Confirmation -> Record Invoice Receipt,7,7,0,7,7,6.51,4.74,12.99
+"3-way, invoice before GR",Change Price,Record Subsequent Invoice,Change Price -> Record Subsequent Invoice,7,7,0,7,7,9.17,3.22,22.37
+"3-way, invoice before GR",Update Order Confirmation,Update Order Confirmation,Update Order Confirmation -> Update Order Confirmation,14,7,7,12,6,3.11,0.94,7.51
+"3-way, invoice before GR",Record Goods Receipt,Change Storage Location,Record Goods Receipt -> Change Storage Location,7,7,0,7,7,1.22,0.20,3.35
+"3-way, invoice before GR",Vendor creates debit memo,Vendor creates debit memo,Vendor creates debit memo -> Vendor creates debit memo,9,6,3,9,6,21.17,17.00,45.00
+"3-way, invoice before GR",Change Storage Location,Record Invoice Receipt,Change Storage Location -> Record Invoice Receipt,6,6,0,6,6,59.07,14.22,153.95
+"3-way, invoice before GR",Record Invoice Receipt,SRM: Created,Record Invoice Receipt -> SRM: Created,6,6,0,6,6,10.14,6.88,16.67
+"3-way, invoice before GR",Receive Order Confirmation,Change Delivery Indicator,Receive Order Confirmation -> Change Delivery Indicator,8,6,2,8,6,9.48,6.13,20.67
+"3-way, invoice before GR",Record Invoice Receipt,Update Order Confirmation,Record Invoice Receipt -> Update Order Confirmation,6,6,0,6,6,15.80,4.92,37.68
+"3-way, invoice before GR",Vendor creates debit memo,Change Quantity,Vendor creates debit memo -> Change Quantity,47,6,41,47,6,3.09,3.41,4.88
+"3-way, invoice before GR",Cancel Invoice Receipt,Delete Purchase Order Item,Cancel Invoice Receipt -> Delete Purchase Order Item,6,6,0,6,6,5.61,2.53,14.30
+"3-way, invoice before GR",Cancel Subsequent Invoice,Record Subsequent Invoice,Cancel Subsequent Invoice -> Record Subsequent Invoice,8,6,2,8,6,12.64,0.84,37.08
+"3-way, invoice before GR",Change Quantity,Release Purchase Order,Change Quantity -> Release Purchase Order,33,6,27,25,6,0.68,0.52,1.51
+"3-way, invoice before GR",Release Purchase Order,Vendor creates invoice,Release Purchase Order -> Vendor creates invoice,10,6,4,9,6,3.81,0.26,10.93
+"3-way, invoice before GR",Change Delivery Indicator,Cancel Goods Receipt,Change Delivery Indicator -> Cancel Goods Receipt,8,6,2,8,6,10.64,0.10,31.82
+"3-way, invoice before GR",Record Subsequent Invoice,Cancel Subsequent Invoice,Record Subsequent Invoice -> Cancel Subsequent Invoice,6,6,0,6,6,5.03,0.06,15.03
+"3-way, invoice before GR",Reactivate Purchase Order Item,Receive Order Confirmation,Reactivate Purchase Order Item -> Receive Order Confirmation,6,6,0,6,6,0.04,0.04,0.05
+"3-way, invoice before GR",Update Order Confirmation,Clear Invoice,Update Order Confirmation -> Clear Invoice,5,5,0,5,5,54.84,51.08,62.36
+"3-way, invoice before GR",Change Delivery Indicator,Change Price,Change Delivery Indicator -> Change Price,13,5,8,13,5,13.51,13.89,22.46
+"3-way, invoice before GR",Cancel Subsequent Invoice,Vendor creates debit memo,Cancel Subsequent Invoice -> Vendor creates debit memo,5,5,0,5,5,6.78,6.38,11.24
+"3-way, invoice before GR",Record Goods Receipt,Cancel Subsequent Invoice,Record Goods Receipt -> Cancel Subsequent Invoice,5,5,0,5,5,7.59,3.15,17.88
+"3-way, invoice before GR",Change Storage Location,Receive Order Confirmation,Change Storage Location -> Receive Order Confirmation,5,5,0,5,5,1.85,1.09,4.24
+"3-way, invoice before GR",Record Goods Receipt,Update Order Confirmation,Record Goods Receipt -> Update Order Confirmation,5,5,0,5,5,0.54,0.21,1.39
+"3-way, invoice before GR",Release Purchase Order,Change Quantity,Release Purchase Order -> Change Quantity,41,5,36,41,5,0.28,0.00,0.78
+"3-way, invoice before GR",Remove Payment Block,Delete Purchase Order Item,Remove Payment Block -> Delete Purchase Order Item,4,4,0,4,4,9.17,7.84,19.37
+"3-way, invoice before GR",Receive Order Confirmation,Change Storage Location,Receive Order Confirmation -> Change Storage Location,4,4,0,4,4,6.66,4.35,11.86
+"3-way, invoice before GR",Change Quantity,Update Order Confirmation,Change Quantity -> Update Order Confirmation,13,4,9,13,4,1.35,1.25,2.54
+"3-way, invoice before GR",Change Storage Location,Cancel Goods Receipt,Change Storage Location -> Cancel Goods Receipt,8,4,4,8,4,0.86,0.86,1.46
+"3-way, invoice before GR",Delete Purchase Order Item,Remove Payment Block,Delete Purchase Order Item -> Remove Payment Block,4,4,0,4,4,0.26,0.28,0.37
+"3-way, invoice before GR",Change Price,Cancel Subsequent Invoice,Change Price -> Cancel Subsequent Invoice,4,4,0,4,4,1.39,0.19,3.69
+"3-way, invoice before GR",Record Goods Receipt,Delete Purchase Order Item,Record Goods Receipt -> Delete Purchase Order Item,4,4,0,4,4,21.63,0.12,60.44
+"3-way, invoice before GR",Cancel Goods Receipt,SRM: Created,Cancel Goods Receipt -> SRM: Created,4,4,0,4,4,0.01,0.01,0.01
+"3-way, invoice before GR",Record Subsequent Invoice,Record Subsequent Invoice,Record Subsequent Invoice -> Record Subsequent Invoice,4,4,0,3,3,0.22,0.00,0.62
+"3-way, invoice before GR",Receive Order Confirmation,Clear Invoice,Receive Order Confirmation -> Clear Invoice,3,3,0,3,3,63.86,69.06,76.48
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,Record Goods Receipt,SRM: In Transfer to Execution Syst. -> Record Goods Receipt,4,3,1,4,3,22.44,33.17,33.17
+"3-way, invoice before GR",Delete Purchase Order Item,Release Purchase Order,Delete Purchase Order Item -> Release Purchase Order,16,3,13,16,3,14.34,21.13,21.13
+"3-way, invoice before GR",Change Approval for Purchase Order,Cancel Goods Receipt,Change Approval for Purchase Order -> Cancel Goods Receipt,3,3,0,3,3,38.30,20.86,62.71
+"3-way, invoice before GR",Remove Payment Block,Change Approval for Purchase Order,Remove Payment Block -> Change Approval for Purchase Order,3,3,0,3,3,15.18,15.18,15.18
+"3-way, invoice before GR",Record Invoice Receipt,Delete Purchase Order Item,Record Invoice Receipt -> Delete Purchase Order Item,3,3,0,3,3,24.81,12.76,48.11
+"3-way, invoice before GR",Clear Invoice,Change Approval for Purchase Order,Clear Invoice -> Change Approval for Purchase Order,3,3,0,3,3,11.84,11.84,11.84
+"3-way, invoice before GR",Release Purchase Order,Clear Invoice,Release Purchase Order -> Clear Invoice,3,3,0,3,3,9.13,9.13,9.13
+"3-way, invoice before GR",Record Invoice Receipt,SRM: In Transfer to Execution Syst.,Record Invoice Receipt -> SRM: In Transfer to Execution Syst.,3,3,0,3,3,14.45,8.20,23.21
+"3-way, invoice before GR",Cancel Invoice Receipt,Change Price,Cancel Invoice Receipt -> Change Price,3,3,0,3,3,4.43,6.18,6.18
+"3-way, invoice before GR",Clear Invoice,Block Purchase Order Item,Clear Invoice -> Block Purchase Order Item,3,3,0,3,3,5.66,5.06,6.55
+"3-way, invoice before GR",Vendor creates debit memo,Change Price,Vendor creates debit memo -> Change Price,35,3,32,35,3,3.45,2.44,4.86
+"3-way, invoice before GR",Change Approval for Purchase Order,Remove Payment Block,Change Approval for Purchase Order -> Remove Payment Block,3,3,0,3,3,1.38,1.78,2.15
+"3-way, invoice before GR",Release Purchase Order,Create Purchase Order Item,Release Purchase Order -> Create Purchase Order Item,8,3,5,8,3,1.16,1.40,1.86
+"3-way, invoice before GR",Record Subsequent Invoice,Vendor creates invoice,Record Subsequent Invoice -> Vendor creates invoice,3,3,0,3,3,2.18,0.01,5.22
+"3-way, invoice before GR",Release Purchase Order,Delete Purchase Order Item,Release Purchase Order -> Delete Purchase Order Item,9,3,6,9,3,0.01,0.01,0.01
+"3-way, invoice before GR",Cancel Goods Receipt,Change Storage Location,Cancel Goods Receipt -> Change Storage Location,3,3,0,3,3,0.00,0.00,0.00
+"3-way, invoice before GR",Change Currency,Create Purchase Order Item,Change Currency -> Create Purchase Order Item,2,2,0,2,2,121.56,121.56,122.67
+"3-way, invoice before GR",Clear Invoice,Change Storage Location,Clear Invoice -> Change Storage Location,2,2,0,2,2,69.22,69.22,69.22
+"3-way, invoice before GR",Block Purchase Order Item,Clear Invoice,Block Purchase Order Item -> Clear Invoice,2,2,0,2,2,51.04,51.04,51.88
+"3-way, invoice before GR",Vendor creates invoice,Cancel Subsequent Invoice,Vendor creates invoice -> Cancel Subsequent Invoice,2,2,0,2,2,33.65,33.65,60.07
+"3-way, invoice before GR",Change Delivery Indicator,Record Subsequent Invoice,Change Delivery Indicator -> Record Subsequent Invoice,2,2,0,2,2,32.44,32.44,57.63
+"3-way, invoice before GR",Cancel Subsequent Invoice,Change Price,Cancel Subsequent Invoice -> Change Price,2,2,0,2,2,27.99,27.99,27.99
+"3-way, invoice before GR",Change Quantity,Cancel Subsequent Invoice,Change Quantity -> Cancel Subsequent Invoice,2,2,0,2,2,23.22,23.22,23.22
+"3-way, invoice before GR",Record Subsequent Invoice,Change Price,Record Subsequent Invoice -> Change Price,2,2,0,2,2,21.44,21.44,37.91
+"3-way, invoice before GR",Change Delivery Indicator,Cancel Subsequent Invoice,Change Delivery Indicator -> Cancel Subsequent Invoice,2,2,0,2,2,18.02,18.02,32.39
+"3-way, invoice before GR",Cancel Invoice Receipt,Record Goods Receipt,Cancel Invoice Receipt -> Record Goods Receipt,3,2,1,3,2,9.21,9.21,16.54
+"3-way, invoice before GR",Cancel Invoice Receipt,Change Quantity,Cancel Invoice Receipt -> Change Quantity,3,2,1,3,2,4.48,4.48,6.41
+"3-way, invoice before GR",Reactivate Purchase Order Item,Change Price,Reactivate Purchase Order Item -> Change Price,15,2,13,15,2,4.37,4.37,7.86
+"3-way, invoice before GR",Cancel Subsequent Invoice,Cancel Subsequent Invoice,Cancel Subsequent Invoice -> Cancel Subsequent Invoice,2,2,0,2,2,3.49,3.49,6.27
+"3-way, invoice before GR",Record Subsequent Invoice,Cancel Invoice Receipt,Record Subsequent Invoice -> Cancel Invoice Receipt,2,2,0,2,2,3.37,3.37,6.06
+"3-way, invoice before GR",SRM: Change was Transmitted,Record Goods Receipt,SRM: Change was Transmitted -> Record Goods Receipt,63,2,61,63,2,2.96,2.96,5.32
+"3-way, invoice before GR",Clear Invoice,Set Payment Block,Clear Invoice -> Set Payment Block,2,2,0,2,2,0.77,0.77,0.77
+"3-way, invoice before GR",Vendor creates debit memo,Record Subsequent Invoice,Vendor creates debit memo -> Record Subsequent Invoice,4,2,2,4,2,0.76,0.76,0.76
+"3-way, invoice before GR",Update Order Confirmation,Receive Order Confirmation,Update Order Confirmation -> Receive Order Confirmation,2,2,0,2,2,0.52,0.52,0.92
+"3-way, invoice before GR",Cancel Invoice Receipt,Cancel Subsequent Invoice,Cancel Invoice Receipt -> Cancel Subsequent Invoice,2,2,0,2,2,0.18,0.18,0.32
+"3-way, invoice before GR",Cancel Goods Receipt,Release Purchase Order,Cancel Goods Receipt -> Release Purchase Order,2,2,0,2,2,0.06,0.06,0.10
+"3-way, invoice before GR",Reactivate Purchase Order Item,Cancel Goods Receipt,Reactivate Purchase Order Item -> Cancel Goods Receipt,2,2,0,2,2,0.05,0.05,0.07
+"3-way, invoice before GR",Delete Purchase Order Item,Change Delivery Indicator,Delete Purchase Order Item -> Change Delivery Indicator,6,2,4,6,2,0.00,0.00,0.00
+"3-way, invoice before GR",Change Storage Location,Block Purchase Order Item,Change Storage Location -> Block Purchase Order Item,1,1,0,1,1,203.18,203.18,203.18
+"3-way, invoice before GR",Change Approval for Purchase Order,Cancel Invoice Receipt,Change Approval for Purchase Order -> Cancel Invoice Receipt,2,1,1,2,1,181.14,181.14,181.14
+"3-way, invoice before GR",Change payment term,Record Goods Receipt,Change payment term -> Record Goods Receipt,3,1,2,3,1,66.99,66.99,66.99
+"3-way, invoice before GR",Block Purchase Order Item,Vendor creates debit memo,Block Purchase Order Item -> Vendor creates debit memo,1,1,0,1,1,54.40,54.40,54.40
+"3-way, invoice before GR",Reactivate Purchase Order Item,Remove Payment Block,Reactivate Purchase Order Item -> Remove Payment Block,1,1,0,1,1,43.13,43.13,43.13
+"3-way, invoice before GR",Change Delivery Indicator,Block Purchase Order Item,Change Delivery Indicator -> Block Purchase Order Item,6,1,5,6,1,26.09,26.09,26.09
+"3-way, invoice before GR",Change Storage Location,Change Delivery Indicator,Change Storage Location -> Change Delivery Indicator,2,1,1,2,1,18.84,18.84,18.84
+"3-way, invoice before GR",Cancel Subsequent Invoice,Cancel Invoice Receipt,Cancel Subsequent Invoice -> Cancel Invoice Receipt,1,1,0,1,1,16.20,16.20,16.20
+"3-way, invoice before GR",Set Payment Block,Cancel Subsequent Invoice,Set Payment Block -> Cancel Subsequent Invoice,1,1,0,1,1,14.24,14.24,14.24
+"3-way, invoice before GR",Remove Payment Block,Change Storage Location,Remove Payment Block -> Change Storage Location,1,1,0,1,1,13.19,13.19,13.19
+"3-way, invoice before GR",Change Storage Location,Remove Payment Block,Change Storage Location -> Remove Payment Block,1,1,0,1,1,11.21,11.21,11.21
+"3-way, invoice before GR",Reactivate Purchase Order Item,Clear Invoice,Reactivate Purchase Order Item -> Clear Invoice,1,1,0,1,1,7.06,7.06,7.06
+"3-way, invoice before GR",Update Order Confirmation,Change Price,Update Order Confirmation -> Change Price,3,1,2,3,1,6.90,6.90,6.90
+"3-way, invoice before GR",Receive Order Confirmation,Change Approval for Purchase Order,Receive Order Confirmation -> Change Approval for Purchase Order,1,1,0,1,1,5.94,5.94,5.94
+"3-way, invoice before GR",Create Purchase Order Item,Update Order Confirmation,Create Purchase Order Item -> Update Order Confirmation,1,1,0,1,1,4.71,4.71,4.71
+"3-way, invoice before GR",Remove Payment Block,Update Order Confirmation,Remove Payment Block -> Update Order Confirmation,1,1,0,1,1,3.82,3.82,3.82
+"3-way, invoice before GR",Vendor creates invoice,SRM: In Transfer to Execution Syst.,Vendor creates invoice -> SRM: In Transfer to Execution Syst.,3,1,2,3,1,2.45,2.45,2.45
+"3-way, invoice before GR",Change Final Invoice Indicator,Record Goods Receipt,Change Final Invoice Indicator -> Record Goods Receipt,1,1,0,1,1,1.30,1.30,1.30
+"3-way, invoice before GR",Set Payment Block,Cancel Invoice Receipt,Set Payment Block -> Cancel Invoice Receipt,1,1,0,1,1,1.17,1.17,1.17
+"3-way, invoice before GR",Cancel Goods Receipt,Block Purchase Order Item,Cancel Goods Receipt -> Block Purchase Order Item,1,1,0,1,1,0.96,0.96,0.96
+"3-way, invoice before GR",Vendor creates debit memo,Reactivate Purchase Order Item,Vendor creates debit memo -> Reactivate Purchase Order Item,5,1,4,5,1,0.67,0.67,0.67
+"3-way, invoice before GR",Set Payment Block,Change Price,Set Payment Block -> Change Price,1,1,0,1,1,0.63,0.63,0.63
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,Remove Payment Block,SRM: In Transfer to Execution Syst. -> Remove Payment Block,1,1,0,1,1,0.47,0.47,0.47
+"3-way, invoice before GR",Remove Payment Block,Receive Order Confirmation,Remove Payment Block -> Receive Order Confirmation,1,1,0,1,1,0.43,0.43,0.43
+"3-way, invoice before GR",Delete Purchase Order Item,Vendor creates debit memo,Delete Purchase Order Item -> Vendor creates debit memo,1,1,0,1,1,0.37,0.37,0.37
+"3-way, invoice before GR",Release Purchase Order,Remove Payment Block,Release Purchase Order -> Remove Payment Block,1,1,0,1,1,0.27,0.27,0.27
+"3-way, invoice before GR",Reactivate Purchase Order Item,Change Storage Location,Reactivate Purchase Order Item -> Change Storage Location,1,1,0,1,1,0.25,0.25,0.25
+"3-way, invoice before GR",Cancel Subsequent Invoice,Record Goods Receipt,Cancel Subsequent Invoice -> Record Goods Receipt,3,1,2,3,1,0.20,0.20,0.20
+"3-way, invoice before GR",SRM: Created,Record Goods Receipt,SRM: Created -> Record Goods Receipt,1,1,0,1,1,0.08,0.08,0.08
+"3-way, invoice before GR",Create Purchase Order Item,Change payment term,Create Purchase Order Item -> Change payment term,2,1,1,2,1,0.05,0.05,0.05
+"3-way, invoice before GR",SRM: Created,Record Invoice Receipt,SRM: Created -> Record Invoice Receipt,1,1,0,1,1,0.04,0.04,0.04
+"3-way, invoice before GR",Create Purchase Order Item,Change Final Invoice Indicator,Create Purchase Order Item -> Change Final Invoice Indicator,1,1,0,1,1,0.00,0.00,0.00
+"3-way, invoice before GR",SRM: Created,SRM: Created,SRM: Created -> SRM: Created,1,1,0,1,1,0.00,0.00,0.00
+"3-way, invoice before GR",Change Delivery Indicator,Change Storage Location,Change Delivery Indicator -> Change Storage Location,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Delivery Indicator,Change Final Invoice Indicator,Change Delivery Indicator -> Change Final Invoice Indicator,3,0,3,3,0,,,
+"3-way, invoice before GR",Change Currency,Vendor creates invoice,Change Currency -> Vendor creates invoice,21,0,21,21,0,,,
+"3-way, invoice before GR",Change Quantity,Reactivate Purchase Order Item,Change Quantity -> Reactivate Purchase Order Item,76,0,76,76,0,,,
+"3-way, invoice before GR",Create Purchase Order Item,SRM: Change was Transmitted,Create Purchase Order Item -> SRM: Change was Transmitted,212,0,212,212,0,,,
+"3-way, invoice before GR",Create Purchase Order Item,SRM: Created,Create Purchase Order Item -> SRM: Created,12,0,12,12,0,,,
+"3-way, invoice before GR",Create Purchase Order Item,SRM: In Transfer to Execution Syst.,Create Purchase Order Item -> SRM: In Transfer to Execution Syst.,24,0,24,24,0,,,
+"3-way, invoice before GR",Create Purchase Order Item,SRM: Ordered,Create Purchase Order Item -> SRM: Ordered,8,0,8,8,0,,,
+"3-way, invoice before GR",Delete Purchase Order Item,Change Price,Delete Purchase Order Item -> Change Price,23,0,23,23,0,,,
+"3-way, invoice before GR",Delete Purchase Order Item,Change Quantity,Delete Purchase Order Item -> Change Quantity,45,0,45,45,0,,,
+"3-way, invoice before GR",Delete Purchase Order Item,Delete Purchase Order Item,Delete Purchase Order Item -> Delete Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice before GR",Create Purchase Order Item,Change Currency,Create Purchase Order Item -> Change Currency,3,0,3,3,0,,,
+"3-way, invoice before GR",Clear Invoice,SRM: In Transfer to Execution Syst.,Clear Invoice -> SRM: In Transfer to Execution Syst.,2,0,2,2,0,,,
+"3-way, invoice before GR",Delete Purchase Order Item,SRM: Transaction Completed,Delete Purchase Order Item -> SRM: Transaction Completed,1,0,1,1,0,,,
+"3-way, invoice before GR",Reactivate Purchase Order Item,Change Delivery Indicator,Reactivate Purchase Order Item -> Change Delivery Indicator,2,0,2,2,0,,,
+"3-way, invoice before GR",Change Storage Location,Release Purchase Order,Change Storage Location -> Release Purchase Order,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Price,Update Order Confirmation,Change Price -> Update Order Confirmation,4,0,4,4,0,,,
+"3-way, invoice before GR",Change Price,SRM: Complete,Change Price -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Price,Release Purchase Order,Change Price -> Release Purchase Order,30,0,30,28,0,,,
+"3-way, invoice before GR",Receive Order Confirmation,Vendor creates debit memo,Receive Order Confirmation -> Vendor creates debit memo,24,0,24,24,0,,,
+"3-way, invoice before GR",Change Price,Change payment term,Change Price -> Change payment term,2,0,2,2,0,,,
+"3-way, invoice before GR",Change Price,Change Currency,Change Price -> Change Currency,29,0,29,29,0,,,
+"3-way, invoice before GR",Record Goods Receipt,SRM: Complete,Record Goods Receipt -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice before GR",Change payment term,Change Price,Change payment term -> Change Price,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Final Invoice Indicator,SRM: Complete,Change Final Invoice Indicator -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice before GR",Record Invoice Receipt,SRM: Complete,Record Invoice Receipt -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Final Invoice Indicator,Clear Invoice,Change Final Invoice Indicator -> Clear Invoice,4,0,4,4,0,,,
+"3-way, invoice before GR",Change Delivery Indicator,Release Purchase Order,Change Delivery Indicator -> Release Purchase Order,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Delivery Indicator,Reactivate Purchase Order Item,Change Delivery Indicator -> Reactivate Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Currency,Vendor creates debit memo,Change Currency -> Vendor creates debit memo,2,0,2,2,0,,,
+"3-way, invoice before GR",Vendor creates debit memo,SRM: Created,Vendor creates debit memo -> SRM: Created,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Currency,Record Goods Receipt,Change Currency -> Record Goods Receipt,2,0,2,2,0,,,
+"3-way, invoice before GR",Vendor creates debit memo,Delete Purchase Order Item,Vendor creates debit memo -> Delete Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice before GR",Vendor creates debit memo,Create Purchase Requisition Item,Vendor creates debit memo -> Create Purchase Requisition Item,4,0,4,4,0,,,
+"3-way, invoice before GR",Change Currency,Delete Purchase Order Item,Change Currency -> Delete Purchase Order Item,2,0,2,2,0,,,
+"3-way, invoice before GR",Update Order Confirmation,Vendor creates debit memo,Update Order Confirmation -> Vendor creates debit memo,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Currency,Change Quantity,Change Currency -> Change Quantity,1,0,1,1,0,,,
+"3-way, invoice before GR",Change Currency,Change Price,Change Currency -> Change Price,2,0,2,2,0,,,
+"3-way, invoice before GR",SRM: Ordered,SRM: In Transfer to Execution Syst.,SRM: Ordered -> SRM: In Transfer to Execution Syst.,167,0,167,162,0,,,
+"3-way, invoice before GR",SRM: Ordered,SRM: Deleted,SRM: Ordered -> SRM: Deleted,25,0,25,24,0,,,
+"3-way, invoice before GR",SRM: Ordered,SRM: Change was Transmitted,SRM: Ordered -> SRM: Change was Transmitted,484,0,484,484,0,,,
+"3-way, invoice before GR",SRM: Ordered,Create Purchase Order Item,SRM: Ordered -> Create Purchase Order Item,185,0,185,185,0,,,
+"3-way, invoice before GR",SRM: Incomplete,SRM: Held,SRM: Incomplete -> SRM: Held,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,SRM: Ordered,SRM: In Transfer to Execution Syst. -> SRM: Ordered,600,0,600,576,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst.,SRM: In Transfer to Execution Syst. -> SRM: In Transfer to Execution Syst.,6,0,6,4,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,SRM: Deleted,SRM: In Transfer to Execution Syst. -> SRM: Deleted,7,0,7,6,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted,SRM: In Transfer to Execution Syst. -> SRM: Change was Transmitted,130,0,130,130,0,,,
+"3-way, invoice before GR",Change Currency,Change payment term,Change Currency -> Change payment term,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,Delete Purchase Order Item,SRM: In Transfer to Execution Syst. -> Delete Purchase Order Item,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,Create Purchase Order Item,SRM: In Transfer to Execution Syst. -> Create Purchase Order Item,124,0,124,124,0,,,
+"3-way, invoice before GR",SRM: In Transfer to Execution Syst.,Change Price,SRM: In Transfer to Execution Syst. -> Change Price,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Held,SRM: Complete,SRM: Held -> SRM: Complete,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Document Completed,SRM: Ordered,SRM: Document Completed -> SRM: Ordered,221,0,221,215,0,,,
+"3-way, invoice before GR",SRM: Document Completed,SRM: In Transfer to Execution Syst.,SRM: Document Completed -> SRM: In Transfer to Execution Syst.,621,0,621,598,0,,,
+"3-way, invoice before GR",SRM: Document Completed,SRM: Created,SRM: Document Completed -> SRM: Created,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Document Completed,SRM: Change was Transmitted,SRM: Document Completed -> SRM: Change was Transmitted,3,0,3,3,0,,,
+"3-way, invoice before GR",SRM: Document Completed,Create Purchase Order Item,SRM: Document Completed -> Create Purchase Order Item,15,0,15,15,0,,,
+"3-way, invoice before GR",SRM: Deleted,SRM: In Transfer to Execution Syst.,SRM: Deleted -> SRM: In Transfer to Execution Syst.,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Deleted,Record Goods Receipt,SRM: Deleted -> Record Goods Receipt,5,0,5,5,0,,,
+"3-way, invoice before GR",SRM: Deleted,Delete Purchase Order Item,SRM: Deleted -> Delete Purchase Order Item,6,0,6,6,0,,,
+"3-way, invoice before GR",SRM: Deleted,Change Quantity,SRM: Deleted -> Change Quantity,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Deleted,Change Price,SRM: Deleted -> Change Price,14,0,14,13,0,,,
+"3-way, invoice before GR",SRM: Deleted,Change Final Invoice Indicator,SRM: Deleted -> Change Final Invoice Indicator,4,0,4,4,0,,,
+"3-way, invoice before GR",SRM: Deleted,Change Delivery Indicator,SRM: Deleted -> Change Delivery Indicator,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Created,SRM: Ordered,SRM: Created -> SRM: Ordered,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Created,SRM: Incomplete,SRM: Created -> SRM: Incomplete,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Created,SRM: Complete,SRM: Created -> SRM: Complete,856,0,856,828,0,,,
+"3-way, invoice before GR",SRM: Complete,SRM: Awaiting Approval,SRM: Complete -> SRM: Awaiting Approval,861,0,861,829,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,Vendor creates debit memo,SRM: Change was Transmitted -> Vendor creates debit memo,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,SRM: Ordered,SRM: Change was Transmitted -> SRM: Ordered,31,0,31,31,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,SRM: In Transfer to Execution Syst.,SRM: Change was Transmitted -> SRM: In Transfer to Execution Syst.,51,0,51,51,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,SRM: Created,SRM: Change was Transmitted -> SRM: Created,1,0,1,1,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,Record Invoice Receipt,SRM: Change was Transmitted -> Record Invoice Receipt,8,0,8,8,0,,,
+"3-way, invoice before GR",Change Approval for Purchase Order,Vendor creates debit memo,Change Approval for Purchase Order -> Vendor creates debit memo,4,0,4,4,0,,,
+"3-way, invoice before GR",SRM: Change was Transmitted,Create Purchase Order Item,SRM: Change was Transmitted -> Create Purchase Order Item,505,0,505,505,0,,,
+"3-way, invoice before GR",SRM: Awaiting Approval,SRM: Document Completed,SRM: Awaiting Approval -> SRM: Document Completed,861,0,861,829,0,,,
+"3-way, invoice before GR",Block Purchase Order Item,Change Quantity,Block Purchase Order Item -> Change Quantity,72,0,72,72,0,,,
+"3-way, invoice before GR",Cancel Goods Receipt,Change Approval for Purchase Order,Cancel Goods Receipt -> Change Approval for Purchase Order,1,0,1,1,0,,,
+Consignment,Create Purchase Order Item,Record Goods Receipt,Create Purchase Order Item -> Record Goods Receipt,11937,11915,22,11937,11915,23.13,19.93,44.01
+Consignment,Create Purchase Requisition Item,Create Purchase Order Item,Create Purchase Requisition Item -> Create Purchase Order Item,2790,2786,4,2790,2786,1.08,0.62,2.41
+Consignment,Record Goods Receipt,Record Goods Receipt,Record Goods Receipt -> Record Goods Receipt,1674,1642,32,1101,1078,4.79,2.12,11.86
+Consignment,Change Quantity,Record Goods Receipt,Change Quantity -> Record Goods Receipt,880,847,33,871,838,12.05,5.92,35.59
+Consignment,Create Purchase Order Item,Change Quantity,Create Purchase Order Item -> Change Quantity,854,825,29,854,825,12.23,8.00,30.90
+Consignment,Create Purchase Order Item,Receive Order Confirmation,Create Purchase Order Item -> Receive Order Confirmation,718,713,5,718,713,6.89,1.03,23.89
+Consignment,Receive Order Confirmation,Record Goods Receipt,Receive Order Confirmation -> Record Goods Receipt,637,628,9,637,628,21.46,16.46,43.77
+Consignment,Create Purchase Order Item,Delete Purchase Order Item,Create Purchase Order Item -> Delete Purchase Order Item,344,311,33,344,311,11.45,3.79,38.16
+Consignment,Record Goods Receipt,Change Delivery Indicator,Record Goods Receipt -> Change Delivery Indicator,178,178,0,177,177,11.82,3.75,32.32
+Consignment,Record Goods Receipt,Cancel Goods Receipt,Record Goods Receipt -> Cancel Goods Receipt,209,177,32,202,173,15.52,2.76,53.49
+Consignment,Change Quantity,Change Quantity,Change Quantity -> Change Quantity,152,127,25,119,102,7.02,2.76,18.98
+Consignment,Record Goods Receipt,Change Quantity,Record Goods Receipt -> Change Quantity,252,93,159,242,92,8.49,3.97,20.42
+Consignment,Create Purchase Order Item,Change Delivery Indicator,Create Purchase Order Item -> Change Delivery Indicator,89,89,0,89,89,25.91,7.19,78.99
+Consignment,Cancel Goods Receipt,Record Goods Receipt,Cancel Goods Receipt -> Record Goods Receipt,109,85,24,106,84,2.66,0.00,9.32
+Consignment,Change Delivery Indicator,Record Goods Receipt,Change Delivery Indicator -> Record Goods Receipt,172,52,120,168,51,14.41,3.86,54.37
+Consignment,Receive Order Confirmation,Delete Purchase Order Item,Receive Order Confirmation -> Delete Purchase Order Item,39,38,1,39,38,57.44,54.18,85.04
+Consignment,Create Purchase Order Item,Change Price,Create Purchase Order Item -> Change Price,36,36,0,36,36,76.40,0.52,227.27
+Consignment,Receive Order Confirmation,Change Quantity,Receive Order Confirmation -> Change Quantity,39,33,6,39,33,10.50,9.17,15.71
+Consignment,Change Delivery Indicator,Change Delivery Indicator,Change Delivery Indicator -> Change Delivery Indicator,40,26,14,38,26,7.69,6.92,6.92
+Consignment,Change Quantity,Delete Purchase Order Item,Change Quantity -> Delete Purchase Order Item,26,24,2,26,24,8.43,1.52,25.29
+Consignment,Cancel Goods Receipt,Change Delivery Indicator,Cancel Goods Receipt -> Change Delivery Indicator,22,21,1,22,21,9.98,3.04,43.01
+Consignment,Change Price,Record Goods Receipt,Change Price -> Record Goods Receipt,19,19,0,18,18,13.96,8.81,33.83
+Consignment,Create Purchase Order Item,Change Storage Location,Create Purchase Order Item -> Change Storage Location,17,17,0,17,17,13.56,7.94,32.67
+Consignment,Change Storage Location,Record Goods Receipt,Change Storage Location -> Record Goods Receipt,15,15,0,15,15,17.66,5.02,35.34
+Consignment,Delete Purchase Order Item,Reactivate Purchase Order Item,Delete Purchase Order Item -> Reactivate Purchase Order Item,11,11,0,10,10,4.19,2.87,11.96
+Consignment,Change Quantity,Change Delivery Indicator,Change Quantity -> Change Delivery Indicator,169,9,160,164,9,33.75,22.88,68.36
+Consignment,Record Goods Receipt,Receive Order Confirmation,Record Goods Receipt -> Receive Order Confirmation,11,9,2,11,9,3.11,1.24,8.84
+Consignment,Change Price,Change Delivery Indicator,Change Price -> Change Delivery Indicator,8,8,0,8,8,14.96,14.96,14.96
+Consignment,Create Purchase Requisition Item,Release Purchase Requisition,Create Purchase Requisition Item -> Release Purchase Requisition,10,8,2,10,8,0.97,0.52,1.98
+Consignment,Release Purchase Requisition,Create Purchase Order Item,Release Purchase Requisition -> Create Purchase Order Item,10,8,2,10,8,0.01,0.00,0.01
+Consignment,Cancel Goods Receipt,Change Quantity,Cancel Goods Receipt -> Change Quantity,9,7,2,9,7,6.67,1.06,18.77
+Consignment,Cancel Goods Receipt,Delete Purchase Order Item,Cancel Goods Receipt -> Delete Purchase Order Item,6,6,0,6,6,5.41,5.55,10.35
+Consignment,Receive Order Confirmation,Update Order Confirmation,Receive Order Confirmation -> Update Order Confirmation,8,6,2,8,6,7.18,4.04,17.02
+Consignment,Reactivate Purchase Order Item,Record Goods Receipt,Reactivate Purchase Order Item -> Record Goods Receipt,6,6,0,6,6,2.77,0.06,8.19
+Consignment,Change Delivery Indicator,Change Quantity,Change Delivery Indicator -> Change Quantity,22,5,17,22,5,21.97,22.95,26.53
+Consignment,Update Order Confirmation,Record Goods Receipt,Update Order Confirmation -> Record Goods Receipt,7,5,2,7,5,3.31,1.69,6.89
+Consignment,Record Goods Receipt,Delete Purchase Order Item,Record Goods Receipt -> Delete Purchase Order Item,4,4,0,4,4,10.48,8.66,18.42
+Consignment,Change Quantity,Receive Order Confirmation,Change Quantity -> Receive Order Confirmation,12,4,8,12,4,1.92,1.70,3.65
+Consignment,Cancel Goods Receipt,Change Price,Cancel Goods Receipt -> Change Price,4,4,0,4,4,0.01,0.00,0.02
+Consignment,Reactivate Purchase Order Item,Delete Purchase Order Item,Reactivate Purchase Order Item -> Delete Purchase Order Item,3,3,0,3,3,1.59,1.89,2.64
+Consignment,Cancel Goods Receipt,Cancel Goods Receipt,Cancel Goods Receipt -> Cancel Goods Receipt,6,3,3,5,3,0.94,0.00,2.26
+Consignment,Change Price,Change Quantity,Change Price -> Change Quantity,3,2,1,3,2,6.02,6.02,10.12
+Consignment,Receive Order Confirmation,Cancel Goods Receipt,Receive Order Confirmation -> Cancel Goods Receipt,1,1,0,1,1,27.95,27.95,27.95
+Consignment,Change Storage Location,Change Storage Location,Change Storage Location -> Change Storage Location,1,1,0,1,1,8.29,8.29,8.29
+Consignment,Change Quantity,Change Price,Change Quantity -> Change Price,2,1,1,2,1,8.07,8.07,8.07
+Consignment,Change Storage Location,Delete Purchase Order Item,Change Storage Location -> Delete Purchase Order Item,1,1,0,1,1,7.94,7.94,7.94
+Consignment,Change Quantity,Cancel Goods Receipt,Change Quantity -> Cancel Goods Receipt,1,1,0,1,1,0.64,0.64,0.64
+Consignment,Update Order Confirmation,Delete Purchase Order Item,Update Order Confirmation -> Delete Purchase Order Item,1,1,0,1,1,0.10,0.10,0.10
+Consignment,Record Goods Receipt,Update Order Confirmation,Record Goods Receipt -> Update Order Confirmation,1,1,0,1,1,0.04,0.04,0.04
+Consignment,Change Delivery Indicator,Cancel Goods Receipt,Change Delivery Indicator -> Cancel Goods Receipt,2,1,1,2,1,0.00,0.00,0.00
+Consignment,Update Order Confirmation,Update Order Confirmation,Update Order Confirmation -> Update Order Confirmation,1,0,1,1,0,,,
+Consignment,Change Currency,Change payment term,Change Currency -> Change payment term,1,0,1,1,0,,,
+Consignment,Create Purchase Order Item,Change Currency,Create Purchase Order Item -> Change Currency,1,0,1,1,0,,,
+Consignment,Change payment term,Record Goods Receipt,Change payment term -> Record Goods Receipt,1,0,1,1,0,,,
+Consignment,Delete Purchase Order Item,Change Quantity,Delete Purchase Order Item -> Change Quantity,10,0,10,10,0,,,

@@ -1,0 +1,43 @@
+activity,raw_event_n,raw_case_n,eligible_event_n,eligible_case_n,first_activity_n,last_activity_n
+Record Goods Receipt,314097,234479,313486,234365,0,22748
+Create Purchase Order Item,251734,251734,251270,251270,199688,4412
+Record Invoice Receipt,228760,211379,228020,211199,0,23044
+Vendor creates invoice,219919,209946,219448,209766,3328,64
+Clear Invoice,194393,183677,194120,183545,0,181203
+Record Service Entry Sheet,164975,5604,164478,5597,0,921
+Remove Payment Block,57136,55839,57124,55834,0,5396
+Create Purchase Requisition Item,46592,46592,46590,46590,46525,0
+Receive Order Confirmation,32065,32061,32065,32061,0,232
+Change Quantity,21449,17590,21433,17576,0,521
+Change Price,12423,11224,12402,11207,0,529
+Delete Purchase Order Item,8875,8839,8869,8833,0,8119
+Change Approval for Purchase Order,7541,4377,6867,4061,236,1135
+Cancel Invoice Receipt,7096,6471,7018,6446,0,1347
+Vendor creates debit memo,6255,5988,6201,5963,110,5
+Change Delivery Indicator,3289,2975,3288,2974,0,718
+Cancel Goods Receipt,3096,2470,3094,2468,0,438
+SRM: In Transfer to Execution Syst.,1765,1440,1759,1436,0,29
+SRM: Awaiting Approval,1628,1440,1624,1436,0,0
+SRM: Complete,1628,1440,1624,1436,0,0
+SRM: Created,1628,1440,1624,1436,1359,0
+SRM: Document Completed,1628,1440,1624,1436,0,0
+SRM: Ordered,1628,1440,1624,1436,0,0
+Release Purchase Order,1610,961,1610,961,22,1
+SRM: Change was Transmitted,1440,1440,1436,1436,0,47
+Reactivate Purchase Order Item,543,529,543,529,0,14
+Block Purchase Order Item,514,499,514,499,0,167
+Cancel Subsequent Invoice,491,476,491,476,0,24
+Release Purchase Requisition,467,467,466,466,0,0
+Change Storage Location,415,364,415,364,0,20
+Update Order Confirmation,244,227,244,227,0,3
+SRM: Deleted,188,143,188,143,0,9
+Record Subsequent Invoice,167,159,167,159,0,9
+Set Payment Block,124,122,123,121,0,60
+SRM: Transfer Failed (E.Sys.),45,45,45,45,0,44
+Change Currency,35,35,35,35,2,1
+Change Final Invoice Indicator,11,11,11,11,0,3
+SRM: Transaction Completed,8,8,8,8,0,6
+Change payment term,7,7,7,7,0,1
+SRM: Held,6,6,6,6,0,0
+SRM: Incomplete,6,6,6,6,0,0
+Change Rejection Indicator,2,1,2,1,0,0
