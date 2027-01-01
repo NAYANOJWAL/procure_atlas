@@ -1,0 +1,61 @@
+activity,resource_type,event_n,activity_total_n,share
+Record Goods Receipt,Human,228461,313486,0.7288
+Record Goods Receipt,Batch,85025,313486,0.2712
+Create Purchase Order Item,Human,232047,251270,0.9235
+Create Purchase Order Item,Batch,19223,251270,0.0765
+Record Invoice Receipt,Human,218564,228020,0.9585
+Record Invoice Receipt,Batch,9456,228020,0.0415
+Vendor creates invoice,Unknown,219448,219448,1.0000
+Clear Invoice,Human,186181,194120,0.9591
+Clear Invoice,Unknown,7939,194120,0.0409
+Record Service Entry Sheet,Unknown,164478,164478,1.0000
+Remove Payment Block,Human,41685,57124,0.7297
+Remove Payment Block,Batch,15439,57124,0.2703
+Create Purchase Requisition Item,Human,36354,46590,0.7803
+Create Purchase Requisition Item,Batch,10236,46590,0.2197
+Receive Order Confirmation,Human,27369,32065,0.8535
+Receive Order Confirmation,Batch,4696,32065,0.1465
+Change Quantity,Human,21431,21433,0.9999
+Change Quantity,Batch,2,21433,0.0001
+Change Price,Human,12402,12402,1.0000
+Delete Purchase Order Item,Human,8869,8869,1.0000
+Cancel Invoice Receipt,Human,6295,7018,0.8970
+Cancel Invoice Receipt,Batch,723,7018,0.1030
+Change Approval for Purchase Order,Human,6867,6867,1.0000
+Vendor creates debit memo,Unknown,6201,6201,1.0000
+Change Delivery Indicator,Human,3288,3288,1.0000
+Cancel Goods Receipt,Human,2603,3094,0.8413
+Cancel Goods Receipt,Batch,491,3094,0.1587
+SRM: In Transfer to Execution Syst.,Batch,1642,1759,0.9335
+SRM: In Transfer to Execution Syst.,Human,117,1759,0.0665
+SRM: Awaiting Approval,Batch,1430,1624,0.8805
+SRM: Awaiting Approval,Human,194,1624,0.1195
+SRM: Complete,Batch,1430,1624,0.8805
+SRM: Complete,Human,194,1624,0.1195
+SRM: Created,Batch,1436,1624,0.8842
+SRM: Created,Human,188,1624,0.1158
+SRM: Document Completed,Batch,1430,1624,0.8805
+SRM: Document Completed,Human,194,1624,0.1195
+SRM: Ordered,Batch,1624,1624,1.0000
+Release Purchase Order,Human,1610,1610,1.0000
+SRM: Change was Transmitted,Batch,1436,1436,1.0000
+Reactivate Purchase Order Item,Human,543,543,1.0000
+Block Purchase Order Item,Human,514,514,1.0000
+Cancel Subsequent Invoice,Human,491,491,1.0000
+Release Purchase Requisition,Human,271,466,0.5815
+Release Purchase Requisition,Batch,195,466,0.4185
+Change Storage Location,Human,415,415,1.0000
+Update Order Confirmation,Human,236,244,0.9672
+Update Order Confirmation,Batch,8,244,0.0328
+SRM: Deleted,Batch,188,188,1.0000
+Record Subsequent Invoice,Human,162,167,0.9701
+Record Subsequent Invoice,Batch,5,167,0.0299
+Set Payment Block,Human,123,123,1.0000
+SRM: Transfer Failed (E.Sys.),Human,45,45,1.0000
+Change Currency,Human,35,35,1.0000
+Change Final Invoice Indicator,Human,11,11,1.0000
+SRM: Transaction Completed,Human,8,8,1.0000
+Change payment term,Human,7,7,1.0000
+SRM: Held,Batch,6,6,1.0000
+SRM: Incomplete,Batch,6,6,1.0000
+Change Rejection Indicator,Human,2,2,1.0000

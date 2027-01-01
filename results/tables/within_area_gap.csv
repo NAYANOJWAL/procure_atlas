@@ -1,0 +1,19 @@
+spend_area,total_dom_clearance_n,with_block_n,without_block_n,with_median_days,without_median_days,median_gap_days,with_p90_days,without_p90_days,meets_500_filter
+Packaging,73187,24106,49081,104.30,98.44,5.86,136.35,128.02,t
+Sales,53277,12400,40877,57.10,55.98,1.11,133.04,85.50,t
+Trading & End Products,16531,3272,13259,69.28,62.26,7.02,167.19,148.89,t
+Additives,12121,2897,9224,91.04,86.03,5.01,127.11,114.03,t
+CAPEX & SOCS,5138,1562,3576,27.31,27.30,0.01,72.15,76.98,t
+Latex & Monomers,2743,1194,1549,86.02,84.25,1.77,108.26,102.23,t
+Pigments & Colorants,1823,605,1218,91.13,83.20,7.93,141.28,121.27,t
+Solvents,1767,554,1213,83.88,85.33,-1.45,122.51,110.38,t
+Specialty Resins,1518,541,977,92.05,84.00,8.05,115.36,105.98,t
+Others,1732,389,1343,58.39,56.09,2.30,112.32,99.18,f
+Marketing,1042,99,943,100.85,72.87,27.98,226.14,91.52,f
+Titanium Dioxides,570,212,358,139.04,140.26,-1.22,198.65,199.07,f
+Enterprise Services,319,68,251,57.94,55.95,1.99,106.22,91.15,f
+Commodity Resins,311,66,245,86.03,83.92,2.11,133.15,114.02,f
+Logistics,117,28,89,112.10,67.93,44.17,211.21,176.87,f
+Workforce Services,20,4,16,126.13,45.25,80.88,163.44,97.38,f
+Spend Area Unidentified,2,0,2,,131.11,,,132.69,f
+Chemicals & Intermediates,1,0,1,,71.10,,,71.10,f

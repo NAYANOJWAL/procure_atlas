@@ -1,0 +1,12 @@
+item_category,rule_name,rule_status,case_n,category_share
+2-way match,Not applicable (2-way),Not applicable,729,0.6983
+2-way match,Not applicable (2-way),Not evaluated,315,0.3017
+"3-way, invoice after GR",Invoice after GR,No observed violation,11108,0.7317
+"3-way, invoice after GR",Invoice after GR,Insufficient evidence,4052,0.2669
+"3-way, invoice after GR",Invoice after GR,Not evaluated,22,0.0014
+"3-way, invoice before GR",Clearance after GR,No observed violation,172982,0.7827
+"3-way, invoice before GR",Clearance after GR,Insufficient evidence,47815,0.2163
+"3-way, invoice before GR",Clearance after GR,Not evaluated,124,0.0006
+"3-way, invoice before GR",Clearance after GR,Review required,89,0.0004
+Consignment,No invoice on consignment,No observed violation,14495,0.9998
+Consignment,No invoice on consignment,Not evaluated,3,0.0002

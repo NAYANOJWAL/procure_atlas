@@ -1,0 +1,9 @@
+marker,scope_rule,eligible_n,affected_n,event_n,rate,clearance_eligible_affected_n,after_clearance_affected_n,after_clearance_events_n
+PO Modification (Price or Qty),analysis_eligible,251270,26462,33835,0.1053,19998,,
+Change Quantity,analysis_eligible,251270,17576,21433,0.0699,12746,81,86
+Change Price,analysis_eligible,251270,11207,12402,0.0446,9056,90,98
+Delete Purchase Order Item,analysis_eligible,251270,8833,8869,0.0352,277,31,32
+Cancel Goods Receipt,analysis_eligible AND requires_gr,250541,2468,3094,0.0099,1221,34,36
+Cancel Invoice Receipt,analysis_eligible AND is_invoice_based,236775,6446,7018,0.0272,5930,867,870
+Remove Payment Block,analysis_eligible AND is_invoice_based,236775,55834,57124,0.2358,50546,155,155
+Combined Applicable Reversal,analysis_eligible AND (requires_gr OR is_invoice_based),251270,7912,10112,0.0315,6604,,

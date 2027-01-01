@@ -1,0 +1,21 @@
+marker,item_category,with_n,without_n,with_median_days,without_median_days,median_gap_days,with_p90_days,without_p90_days
+Cancel Invoice Receipt,2-way match,10,243,24.52,7.26,17.25,36.46,47.31
+Change Price,2-way match,5,248,13.22,7.26,5.96,23.77,47.58
+Change Quantity,2-way match,0,253,,7.30,,,47.31
+Delete Purchase Order Item,2-way match,2,251,28.97,7.26,21.71,28.97,47.38
+PO Modification (Price or Qty),2-way match,5,248,13.22,7.26,5.96,23.77,47.58
+Remove Payment Block,2-way match,0,253,,7.30,,,47.31
+Cancel Goods Receipt,"3-way, invoice after GR",206,9450,58.90,79.72,-20.82,366.20,127.80
+Cancel Invoice Receipt,"3-way, invoice after GR",531,9125,149.05,78.60,70.45,349.01,122.20
+Change Price,"3-way, invoice after GR",976,8680,87.29,79.30,7.99,338.70,123.98
+Change Quantity,"3-way, invoice after GR",708,8948,96.76,78.23,18.53,131.22,128.52
+Delete Purchase Order Item,"3-way, invoice after GR",5,9651,111.77,79.53,32.24,149.14,128.68
+PO Modification (Price or Qty),"3-way, invoice after GR",1622,8034,93.80,78.07,15.73,271.10,122.48
+Remove Payment Block,"3-way, invoice after GR",2035,7621,94.08,76.64,17.43,173.93,121.31
+Cancel Goods Receipt,"3-way, invoice before GR",1015,172621,83.13,77.27,5.86,143.05,127.94
+Cancel Invoice Receipt,"3-way, invoice before GR",5389,168247,97.22,77.12,20.10,194.12,126.88
+Change Price,"3-way, invoice before GR",8075,165561,92.84,77.05,15.78,161.08,126.97
+Change Quantity,"3-way, invoice before GR",12038,161598,100.05,76.10,23.94,154.05,126.15
+Delete Purchase Order Item,"3-way, invoice before GR",270,173366,83.82,77.28,6.54,143.10,127.95
+PO Modification (Price or Qty),"3-way, invoice before GR",18371,155265,95.62,74.91,20.71,153.15,125.97
+Remove Payment Block,"3-way, invoice before GR",48511,125125,86.71,72.72,13.99,136.44,122.19
