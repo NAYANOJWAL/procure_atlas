@@ -11,6 +11,9 @@ integrity,duplicate_item_case_id,0,0,PASS
 integrity,duplicate_event_case_position,0,0,PASS
 integrity,orphan_events,0,0,PASS
 integrity,items_with_zero_events,0,0,PASS
+integrity,invalid_event_source_position,0,0,PASS
+integrity,invalid_goods_receipt_flag,0,0,PASS
+integrity,invalid_gr_based_inv_verif_flag,0,0,PASS
 missing_items,case_id,0,0,PASS
 missing_items,document_id,0,0,PASS
 missing_items,item_id,0,0,PASS
@@ -41,3 +44,11 @@ timestamps,earliest_timestamp,1948-01-26 22:59:00+00:00,N/A,INFO
 timestamps,latest_timestamp,2020-04-09 21:59:00+00:00,N/A,INFO
 timestamps,all_non_empty_utc_z,True,True,PASS
 resources,resource_ne_event_user,0,0,PASS
+resources,human_resource_events,1040646,N/A,INFO
+resources,batch_resource_events,156187,N/A,INFO
+resources,unknown_resource_events,399090,N/A,INFO
+resources,none_resource_events,399090,0,WARN
+monetary,recorded_value_parse_failures,0,0,PASS
+monetary,recorded_value_missing,0,0,PASS
+monetary,recorded_value_zero,40270,N/A,INFO
+monetary,recorded_value_negative,0,0,PASS

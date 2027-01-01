@@ -1,10 +1,7 @@
 import csv
 import os
+import sys
 import pandas as pd
-
-pd.set_option("display.max_rows", None)
-pd.set_option("display.max_columns", None)
-pd.set_option("display.width", 200)
 
 src_dir = os.path.dirname(os.path.abspath(__file__))
 root_dir = os.path.abspath(os.path.join(src_dir, "..", ".."))
@@ -29,15 +26,19 @@ total_events = len(events)
 distinct_event_cases = events["case_id"].nunique()
 distinct_activities = events["activity"].nunique()
 
-add_row("core_counts", "total_items", total_items, 251734, "PASS" if total_items == 251734 else "WARN")
-add_row("core_counts", "distinct_item_case_id", distinct_item_cases, 251734, "PASS" if distinct_item_cases == 251734 else "WARN")
+add_row("core_counts", "total_items", total_items, 251734, "PASS" if total_items == 251734 else "FAIL")
+add_row("core_counts", "distinct_item_case_id", distinct_item_cases, 251734, "PASS" if distinct_item_cases == 251734 else "FAIL")
 add_row("core_counts", "distinct_document_id", distinct_docs, "<= total_items", "INFO")
-add_row("core_counts", "total_events", total_events, 1595923, "PASS" if total_events == 1595923 else "WARN")
-add_row("core_counts", "distinct_event_case_id", distinct_event_cases, 251734, "PASS" if distinct_event_cases == 251734 else "WARN")
+add_row("core_counts", "total_events", total_events, 1595923, "PASS" if total_events == 1595923 else "FAIL")
+add_row("core_counts", "distinct_event_case_id", distinct_event_cases, 251734, "PASS" if distinct_event_cases == 251734 else "FAIL")
 add_row("core_counts", "distinct_activity", distinct_activities, "> 0", "INFO")
 
 item_case_set = set(items["case_id"])
 event_case_set = set(events["case_id"])
+invalid_pos_n = int((~events["source_position"].str.strip().str.fullmatch(r"0*[1-9][0-9]*")).sum())
+invalid_gr_flag_n = int((~items["goods_receipt_flag"].str.strip().str.lower().isin(["true", "false"])).sum())
+invalid_gr_iv_flag_n = int((~items["gr_based_inv_verif_flag"].str.strip().str.lower().isin(["true", "false"])).sum())
+
 integrity_checks = [
     ("missing_item_case_id", int((items["case_id"] == "").sum())),
     ("missing_event_case_id", int((events["case_id"] == "").sum())),
@@ -45,20 +46,36 @@ integrity_checks = [
     ("duplicate_event_case_position", int(events.duplicated(subset=["case_id", "source_position"]).sum())),
     ("orphan_events", int((~events["case_id"].isin(item_case_set)).sum())),
     ("items_with_zero_events", int((~items["case_id"].isin(event_case_set)).sum())),
+    ("invalid_event_source_position", invalid_pos_n),
+    ("invalid_goods_receipt_flag", invalid_gr_flag_n),
+    ("invalid_gr_based_inv_verif_flag", invalid_gr_iv_flag_n),
 ]
 for metric, val in integrity_checks:
     add_row("integrity", metric, val, 0, "PASS" if val == 0 else "FAIL")
 
+# Spend columns map to 'Unknown' in SQL; all other item columns (except extra_attrs) are NOT NULL
+optional_warn_item_cols = {"spend_area", "sub_spend_area", "spend_classification"}
 for col in items.columns:
     miss = int((items[col] == "").sum())
     target = "all_empty_expected" if col == "extra_attrs" else 0
-    status = "INFO" if col == "extra_attrs" else ("PASS" if miss == 0 else "WARN")
+    if col == "extra_attrs":
+        status = "INFO"
+    elif col in optional_warn_item_cols:
+        status = "PASS" if miss == 0 else "WARN"
+    else:
+        status = "PASS" if miss == 0 else "FAIL"
     add_row("missing_items", col, miss, target, status)
 
+required_event_cols = {"case_id", "source_position", "activity", "raw_timestamp", "resource"}
 for col in events.columns:
     miss = int((events[col] == "").sum())
     target = "all_empty_expected" if col == "extra_attrs" else 0
-    status = "INFO" if col == "extra_attrs" else ("PASS" if miss == 0 else "WARN")
+    if col == "extra_attrs":
+        status = "INFO"
+    elif col in required_event_cols:
+        status = "PASS" if miss == 0 else "FAIL"
+    else:
+        status = "PASS" if miss == 0 else "WARN"
     add_row("missing_events", col, miss, target, status)
 
 ts = pd.to_datetime(events["raw_timestamp"], utc=True, errors="coerce")
@@ -71,49 +88,44 @@ add_row("timestamps", "latest_timestamp", ts.max(), "N/A", "INFO")
 add_row("timestamps", "all_non_empty_utc_z", all_utc_z, True, "PASS" if all_utc_z else "WARN")
 
 res_diff = int((events["resource"] != events["event_user"]).sum())
-add_row("resources", "resource_ne_event_user", res_diff, 0, "PASS" if res_diff == 0 else "INFO")
-
 is_human = events["resource"].str.startswith("user_")
 is_batch = events["resource"].str.startswith("batch_")
-res_class = pd.Series("Unknown", index=events.index)
-res_class[is_human] = "Human"
-res_class[is_batch] = "Batch"
-top_unknown_res = events.loc[~(is_human | is_batch), "resource"].value_counts().head(10)
+human_n = int(is_human.sum())
+batch_n = int(is_batch.sum())
+unknown_n = int((~(is_human | is_batch)).sum())
+none_res_n = int((events["resource"] == "NONE").sum())
+add_row("resources", "resource_ne_event_user", res_diff, 0, "PASS" if res_diff == 0 else "INFO")
+add_row("resources", "human_resource_events", human_n, "N/A", "INFO")
+add_row("resources", "batch_resource_events", batch_n, "N/A", "INFO")
+add_row("resources", "unknown_resource_events", unknown_n, "N/A", "INFO")
+add_row("resources", "none_resource_events", none_res_n, 0, "PASS" if none_res_n == 0 else "WARN")
 
-vals = pd.to_numeric(events["recorded_value"], errors="coerce")
-val_fail = int(((events["recorded_value"] != "") & vals.isna()).sum())
-val_null = int(vals.isna().sum())
+raw_val_trimmed = events["recorded_value"].str.strip()
+val_missing = int((raw_val_trimmed == "").sum())
+vals = pd.to_numeric(raw_val_trimmed, errors="coerce")
+val_fail = int(((raw_val_trimmed != "") & (vals.isna() | vals.isin([float("inf"), float("-inf")]))).sum())
 val_zero = int((vals == 0).sum())
-po_mask = events["activity"] == "Create Purchase Order Item"
-po_events = events.loc[po_mask]
-po_vals = vals.loc[po_mask]
-po_bad_mask = po_vals.isna() | (po_vals <= 0)
+val_neg = int((vals < 0).sum())
+add_row("monetary", "recorded_value_parse_failures", val_fail, 0, "PASS" if val_fail == 0 else "FAIL")
+add_row("monetary", "recorded_value_missing", val_missing, 0, "PASS" if val_missing == 0 else "WARN")
+add_row("monetary", "recorded_value_zero", val_zero, "N/A", "INFO")
+add_row("monetary", "recorded_value_negative", val_neg, 0, "PASS" if val_neg == 0 else "WARN")
 
-combos = (
-    items.groupby(["item_category", "item_type", "goods_receipt_flag", "gr_based_inv_verif_flag"])
-    .size().reset_index(name="item_count").sort_values("item_count", ascending=False)
-)
-activities = (
-    events.groupby("activity").agg(event_count=("activity", "size"), case_count=("case_id", "nunique"))
-    .reset_index().sort_values("event_count", ascending=False)
-)
-
+# Always write summary CSV before failing on critical checks
 with open(out_path, "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["section", "metric", "observed_value", "reference_target", "status"])
     w.writerows(rows)
 
-print("=== DATA QUALITY SUMMARY ===")
-print(pd.DataFrame(rows, columns=["section", "metric", "observed_value", "reference_target", "status"]).to_string(index=False))
-print("\n=== RESOURCE CLASSIFICATION ===")
-print(res_class.value_counts().to_string())
-print("\n=== TOP 10 NON-USER / NON-BATCH RESOURCES ===")
-for val, cnt in top_unknown_res.items():
-    print(f"{repr(val)}: {cnt}")
-print("\n=== MONETARY CHECK (recorded_value) ===")
-print(f"parse_failures: {val_fail}, nulls: {val_null}, zeros: {val_zero}, negatives: {int((vals < 0).sum())}")
-print(f"Create Purchase Order Item -> event_rows: {len(po_events)}, distinct_items: {po_events['case_id'].nunique()}, rows_le_0_or_missing: {int(po_bad_mask.sum())}, distinct_items_le_0_or_missing: {po_events.loc[po_bad_mask, 'case_id'].nunique()}")
-print("\n=== CATEGORY COMBINATIONS ===")
-print(combos.to_string(index=False))
-print("\n=== ACTIVITY LIST ===")
-print(activities.to_string(index=False))
+fail_rows = [r for r in rows if r[4] == "FAIL"]
+warn_rows = [r for r in rows if r[4] == "WARN"]
+print(f"Validation status: {'FAIL' if fail_rows else 'PASS'}")
+print(f"Critical failures: {len(fail_rows)}")
+print(f"Warnings: {len(warn_rows)}")
+print(f"Output CSV: {out_path}")
+
+if fail_rows:
+    print("Specific critical failures:")
+    for section, metric, observed, target, _ in fail_rows:
+        print(f"- {section}.{metric}: observed={observed}, target={target}")
+    sys.exit(1)
