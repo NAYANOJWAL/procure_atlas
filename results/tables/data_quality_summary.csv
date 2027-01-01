@@ -1,0 +1,43 @@
+section,metric,observed_value,reference_target,status
+core_counts,total_items,251734,251734,PASS
+core_counts,distinct_item_case_id,251734,251734,PASS
+core_counts,distinct_document_id,76349,<= total_items,INFO
+core_counts,total_events,1595923,1595923,PASS
+core_counts,distinct_event_case_id,251734,251734,PASS
+core_counts,distinct_activity,42,> 0,INFO
+integrity,missing_item_case_id,0,0,PASS
+integrity,missing_event_case_id,0,0,PASS
+integrity,duplicate_item_case_id,0,0,PASS
+integrity,duplicate_event_case_position,0,0,PASS
+integrity,orphan_events,0,0,PASS
+integrity,items_with_zero_events,0,0,PASS
+missing_items,case_id,0,0,PASS
+missing_items,document_id,0,0,PASS
+missing_items,item_id,0,0,PASS
+missing_items,item_category,0,0,PASS
+missing_items,item_type,0,0,PASS
+missing_items,goods_receipt_flag,0,0,PASS
+missing_items,gr_based_inv_verif_flag,0,0,PASS
+missing_items,vendor_id,0,0,PASS
+missing_items,vendor_name,0,0,PASS
+missing_items,company_id,0,0,PASS
+missing_items,spend_area,3289,0,WARN
+missing_items,sub_spend_area,3289,0,WARN
+missing_items,spend_classification,3289,0,WARN
+missing_items,document_type,0,0,PASS
+missing_items,purch_doc_category,0,0,PASS
+missing_items,source_system,0,0,PASS
+missing_items,extra_attrs,251734,all_empty_expected,INFO
+missing_events,case_id,0,0,PASS
+missing_events,source_position,0,0,PASS
+missing_events,activity,0,0,PASS
+missing_events,raw_timestamp,0,0,PASS
+missing_events,resource,0,0,PASS
+missing_events,event_user,0,0,PASS
+missing_events,recorded_value,0,0,PASS
+missing_events,extra_attrs,1595923,all_empty_expected,INFO
+timestamps,timestamp_parse_failures,0,0,PASS
+timestamps,earliest_timestamp,1948-01-26 22:59:00+00:00,N/A,INFO
+timestamps,latest_timestamp,2020-04-09 21:59:00+00:00,N/A,INFO
+timestamps,all_non_empty_utc_z,True,True,PASS
+resources,resource_ne_event_user,0,0,PASS
