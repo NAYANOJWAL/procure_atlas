@@ -108,8 +108,34 @@ case_flags AS (
 case_eligibility AS (
     SELECT
         *,
-        (exclusion_reason = 'Eligible') AS analysis_eligible
+        (exclusion_reason = 'Eligible') AS analysis_eligible,
+        (exclusion_reason = 'Eligible' AND is_invoice_based AND clearing_count > 0 AND last_clear_at >= created_at) AS clearance_eligible
     FROM case_flags
+),
+window_exceptions AS (
+    -- Flag exception events inside [created_at, last_clear_at) only for clearance-eligible items.
+    SELECT
+        ce.case_id,
+        BOOL_OR(e.activity = 'Change Quantity') AS has_window_quantity_change,
+        BOOL_OR(e.activity = 'Change Price') AS has_window_price_change,
+        BOOL_OR(e.activity = 'Delete Purchase Order Item') AS has_window_po_deletion,
+        BOOL_OR(e.activity = 'Cancel Goods Receipt') AS has_window_gr_reversal,
+        BOOL_OR(e.activity = 'Cancel Invoice Receipt') AS has_window_invoice_reversal,
+        BOOL_OR(e.activity = 'Remove Payment Block') AS has_window_payment_block_removal
+    FROM case_eligibility ce
+    JOIN events e USING (case_id)
+    WHERE ce.clearance_eligible = TRUE
+      AND e.event_time >= ce.created_at
+      AND e.event_time < ce.last_clear_at
+      AND e.activity IN (
+          'Change Quantity',
+          'Change Price',
+          'Delete Purchase Order Item',
+          'Cancel Goods Receipt',
+          'Cancel Invoice Receipt',
+          'Remove Payment Block'
+      )
+    GROUP BY ce.case_id
 )
 SELECT
     case_id,
@@ -155,13 +181,13 @@ SELECT
     exclusion_reason,
     analysis_eligible,
     analysis_eligible AS workflow_eligible,
-    (analysis_eligible AND is_invoice_based AND clearing_count > 0 AND last_clear_at >= created_at) AS clearance_eligible,
+    clearance_eligible,
     (analysis_eligible AND item_category = 'Consignment' AND gr_count > 0 AND last_gr_at >= created_at) AS receipt_eligible,
     CASE WHEN created_at IS NOT NULL THEN DATE_TRUNC('month', created_at AT TIME ZONE 'UTC')::DATE ELSE NULL END AS created_month,
     CASE WHEN analysis_eligible THEN raw_variant ELSE NULL END AS variant,
     CASE WHEN analysis_eligible THEN EXTRACT(EPOCH FROM (max_event_at - min_event_at)) / 86400.0 ELSE NULL END AS case_span_days,
     CASE
-        WHEN analysis_eligible AND is_invoice_based AND clearing_count > 0 AND last_clear_at >= created_at
+        WHEN clearance_eligible
             THEN EXTRACT(EPOCH FROM (last_clear_at - created_at)) / 86400.0
         ELSE NULL
     END AS clearance_days,
@@ -178,6 +204,13 @@ SELECT
     (payment_block_removal_n > 0) AS has_payment_block_removal,
     (quantity_change_n > 0 OR price_change_n > 0) AS has_po_modification,
     ((requires_gr AND gr_reversal_n > 0) OR (is_invoice_based AND invoice_reversal_n > 0)) AS has_reversal,
+    COALESCE(we.has_window_quantity_change, FALSE) AS has_window_quantity_change,
+    COALESCE(we.has_window_price_change, FALSE) AS has_window_price_change,
+    COALESCE(we.has_window_po_deletion, FALSE) AS has_window_po_deletion,
+    COALESCE(we.has_window_gr_reversal, FALSE) AS has_window_gr_reversal,
+    COALESCE(we.has_window_invoice_reversal, FALSE) AS has_window_invoice_reversal,
+    COALESCE(we.has_window_payment_block_removal, FALSE) AS has_window_payment_block_removal,
+    (COALESCE(we.has_window_quantity_change, FALSE) OR COALESCE(we.has_window_price_change, FALSE)) AS has_window_po_modification,
     CASE item_category
         WHEN '3-way, invoice after GR' THEN 'Invoice after GR'
         WHEN '3-way, invoice before GR' THEN 'Clearance after GR'
@@ -206,7 +239,8 @@ SELECT
                 ELSE 'No observed violation'
             END
     END AS rule_status
-FROM case_eligibility;
+FROM case_eligibility ce
+LEFT JOIN window_exceptions we USING (case_id);
 
 ALTER TABLE case_metrics ADD PRIMARY KEY (case_id);
 CREATE INDEX idx_case_metrics_cat_elig ON case_metrics (item_category, analysis_eligible);

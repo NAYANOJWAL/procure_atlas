@@ -171,16 +171,6 @@ LIMIT 15;
 SELECT * FROM v_happy_path_steps;
 
 SELECT
-    scope,
-    MAX(untied_variant_cases) AS untied_variant_cases,
-    SUM(median_days) AS sum_of_step_medians,
-    MAX(untied_total_case_span_median) AS untied_total_case_span_median,
-    SUM(median_days) - MAX(untied_total_case_span_median) AS diff_days
-FROM v_happy_path_steps
-GROUP BY scope
-ORDER BY CASE scope WHEN 'Overall' THEN 0 WHEN '3-way, invoice before GR' THEN 1 ELSE 2 END;
-
-SELECT
     COUNT(*) AS clearance_eligible_n,
     COUNT(*) FILTER (WHERE clearance_days > 90) AS gt_90_days_n,
     COUNT(*) FILTER (WHERE clearance_days > 180) AS gt_180_days_n,

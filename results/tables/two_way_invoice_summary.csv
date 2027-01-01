@@ -1,0 +1,2 @@
+eligible_two_way_items,with_vendor_invoice_items,with_invoice_receipt_items,vendor_invoice_before_po_items,vendor_invoice_at_po_items,vendor_invoice_after_po_items,before_po_share
+729,593,593,514,0,79,0.8668

@@ -152,12 +152,70 @@ FROM v_variant_summary
 GROUP BY scope
 ORDER BY CASE WHEN scope = 'Overall' THEN 0 ELSE 1 END, eligible_cases DESC;
 
+CREATE TEMP VIEW v_service_entry_summary AS
+WITH ses_by_case AS (
+    SELECT
+        cm.case_id,
+        cm.variant,
+        cm.clearance_eligible,
+        cm.clearance_days,
+        BOOL_OR(e.activity = 'Record Service Entry Sheet') AS has_service_entry_sheet,
+        COUNT(*) FILTER (WHERE e.activity = 'Record Service Entry Sheet') AS ses_event_n
+    FROM case_metrics cm
+    JOIN events e USING (case_id)
+    WHERE cm.analysis_eligible = TRUE
+      AND cm.item_category = '3-way, invoice after GR'
+    GROUP BY cm.case_id, cm.variant, cm.clearance_eligible, cm.clearance_days
+)
+SELECT
+    has_service_entry_sheet,
+    COUNT(*) AS eligible_items,
+    SUM(ses_event_n) AS service_entry_events,
+    COUNT(DISTINCT variant) AS distinct_variants,
+    COUNT(*) FILTER (WHERE clearance_eligible) AS clearance_eligible_items,
+    ROUND(COUNT(*) FILTER (WHERE clearance_eligible)::NUMERIC / NULLIF(COUNT(*), 0), 4) AS clearance_coverage,
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE clearance_eligible))::NUMERIC, 2) AS median_clearance_days,
+    ROUND((PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE clearance_eligible))::NUMERIC, 2) AS p90_clearance_days
+FROM ses_by_case
+GROUP BY has_service_entry_sheet
+ORDER BY has_service_entry_sheet DESC;
+
+CREATE TEMP VIEW v_two_way_invoice_summary AS
+WITH two_way_cases AS (
+    SELECT
+        cm.case_id,
+        cm.created_at,
+        BOOL_OR(e.activity = 'Vendor creates invoice') AS has_vendor_invoice,
+        BOOL_OR(e.activity = 'Record Invoice Receipt') AS has_invoice_receipt,
+        MIN(e.event_time) FILTER (WHERE e.activity = 'Vendor creates invoice') AS first_vendor_invoice_at
+    FROM case_metrics cm
+    JOIN events e USING (case_id)
+    WHERE cm.analysis_eligible = TRUE
+      AND cm.item_category = '2-way match'
+    GROUP BY cm.case_id, cm.created_at
+)
+SELECT
+    COUNT(*) AS eligible_two_way_items,
+    COUNT(*) FILTER (WHERE has_vendor_invoice) AS with_vendor_invoice_items,
+    COUNT(*) FILTER (WHERE has_invoice_receipt) AS with_invoice_receipt_items,
+    COUNT(*) FILTER (WHERE first_vendor_invoice_at < created_at) AS vendor_invoice_before_po_items,
+    COUNT(*) FILTER (WHERE first_vendor_invoice_at = created_at) AS vendor_invoice_at_po_items,
+    COUNT(*) FILTER (WHERE first_vendor_invoice_at > created_at) AS vendor_invoice_after_po_items,
+    ROUND(
+        COUNT(*) FILTER (WHERE first_vendor_invoice_at < created_at)::NUMERIC
+        / NULLIF(COUNT(*) FILTER (WHERE has_vendor_invoice), 0),
+        4
+    ) AS before_po_share
+FROM two_way_cases;
+
 \copy (SELECT * FROM v_activity_summary) TO 'results/tables/activity_summary.csv' WITH (FORMAT csv, HEADER true)
 \copy (SELECT * FROM v_category_summary) TO 'results/tables/category_summary.csv' WITH (FORMAT csv, HEADER true)
 \copy (SELECT * FROM v_variant_summary) TO '../private_data/prepared/variant_summary_full.csv' WITH (FORMAT csv, HEADER true)
 \copy (SELECT * FROM v_variant_summary WHERE variant_rank <= 25) TO 'results/tables/variant_summary.csv' WITH (FORMAT csv, HEADER true)
 \copy (SELECT * FROM v_variant_coverage_summary) TO 'results/tables/variant_coverage_summary.csv' WITH (FORMAT csv, HEADER true)
 \copy (SELECT * FROM v_transition_summary) TO 'results/tables/transition_summary.csv' WITH (FORMAT csv, HEADER true)
+\copy (SELECT * FROM v_service_entry_summary) TO 'results/tables/service_entry_summary.csv' WITH (FORMAT csv, HEADER true)
+\copy (SELECT * FROM v_two_way_invoice_summary) TO 'results/tables/two_way_invoice_summary.csv' WITH (FORMAT csv, HEADER true)
 
 -- Verification queries
 SELECT
@@ -193,3 +251,7 @@ SELECT
 FROM v_transition_summary
 WHERE meets_map_threshold = TRUE
 ORDER BY occurrence_n DESC, from_activity ASC, to_activity ASC;
+
+SELECT * FROM v_service_entry_summary;
+
+SELECT * FROM v_two_way_invoice_summary;

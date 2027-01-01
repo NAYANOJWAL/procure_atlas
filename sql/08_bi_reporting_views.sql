@@ -43,6 +43,13 @@ SELECT
     has_payment_block_removal,
     has_po_modification,
     has_reversal,
+    has_window_quantity_change,
+    has_window_price_change,
+    has_window_po_deletion,
+    has_window_gr_reversal,
+    has_window_invoice_reversal,
+    has_window_payment_block_removal,
+    has_window_po_modification,
     quantity_change_n,
     price_change_n,
     po_deletion_n,
@@ -119,20 +126,20 @@ CREATE VIEW bi_ref_within_area_gap AS
 SELECT
     spend_area,
     COUNT(*) AS total_dom_clearance_n,
-    COUNT(*) FILTER (WHERE has_payment_block_removal) AS with_block_n,
-    COUNT(*) FILTER (WHERE NOT has_payment_block_removal) AS without_block_n,
-    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_payment_block_removal))::NUMERIC, 2) AS with_median_days,
-    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_payment_block_removal))::NUMERIC, 2) AS without_median_days,
+    COUNT(*) FILTER (WHERE has_window_payment_block_removal) AS with_block_n,
+    COUNT(*) FILTER (WHERE NOT has_window_payment_block_removal) AS without_block_n,
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_window_payment_block_removal))::NUMERIC, 2) AS with_median_days,
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_window_payment_block_removal))::NUMERIC, 2) AS without_median_days,
     CASE
-        WHEN COUNT(*) FILTER (WHERE has_payment_block_removal) > 0 AND COUNT(*) FILTER (WHERE NOT has_payment_block_removal) > 0 THEN
-            ROUND(((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_payment_block_removal))
-                 - (PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_payment_block_removal)))::NUMERIC, 2)
+        WHEN COUNT(*) FILTER (WHERE has_window_payment_block_removal) > 0 AND COUNT(*) FILTER (WHERE NOT has_window_payment_block_removal) > 0 THEN
+            ROUND(((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_window_payment_block_removal))
+                 - (PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_window_payment_block_removal)))::NUMERIC, 2)
         ELSE NULL
     END AS median_gap_days,
-    ROUND((PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_payment_block_removal))::NUMERIC, 2) AS with_p90_days,
-    ROUND((PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_payment_block_removal))::NUMERIC, 2) AS without_p90_days,
-    (COUNT(*) FILTER (WHERE has_payment_block_removal) >= 500
-     AND COUNT(*) FILTER (WHERE NOT has_payment_block_removal) >= 500) AS meets_500_filter
+    ROUND((PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE has_window_payment_block_removal))::NUMERIC, 2) AS with_p90_days,
+    ROUND((PERCENTILE_CONT(0.9) WITHIN GROUP (ORDER BY clearance_days) FILTER (WHERE NOT has_window_payment_block_removal))::NUMERIC, 2) AS without_p90_days,
+    (COUNT(*) FILTER (WHERE has_window_payment_block_removal) >= 500
+     AND COUNT(*) FILTER (WHERE NOT has_window_payment_block_removal) >= 500) AS meets_500_filter
 FROM case_metrics
 WHERE item_category = '3-way, invoice before GR'
   AND clearance_eligible = TRUE

@@ -1,4 +1,5 @@
 -- Exceptions, clearance-time comparisons, conformance rules, and resource mix summaries.
+-- Full-history lifetime exception incidence across eligible cases, plus post-clearance counts.
 CREATE TEMP VIEW v_exception_summary AS
 WITH after_clearance_counts AS (
     -- Count exception events occurring strictly after last Clear Invoice on clearance-eligible cases.
@@ -78,28 +79,29 @@ FROM marker_stats m
 LEFT JOIN after_clearance_counts ac ON ac.activity = m.activity_key
 ORDER BY m.sort_order ASC;
 
+-- Clearance-window exception comparisons using events inside [created_at, last_clear_at).
 CREATE TEMP VIEW v_exception_comparison AS
 WITH flagged_cases AS (
-    SELECT 'Change Quantity'::TEXT AS marker, item_category, clearance_days, has_quantity_change AS flag_val
+    SELECT 'Change Quantity'::TEXT AS marker, item_category, clearance_days, has_window_quantity_change AS flag_val
     FROM case_metrics WHERE clearance_eligible = TRUE
     UNION ALL
-    SELECT 'Change Price', item_category, clearance_days, has_price_change
+    SELECT 'Change Price', item_category, clearance_days, has_window_price_change
     FROM case_metrics WHERE clearance_eligible = TRUE
     UNION ALL
-    SELECT 'PO Modification (Price or Qty)', item_category, clearance_days, has_po_modification
+    SELECT 'PO Modification (Price or Qty)', item_category, clearance_days, has_window_po_modification
     FROM case_metrics WHERE clearance_eligible = TRUE
     UNION ALL
-    SELECT 'Delete Purchase Order Item', item_category, clearance_days, has_po_deletion
+    SELECT 'Delete Purchase Order Item', item_category, clearance_days, has_window_po_deletion
     FROM case_metrics WHERE clearance_eligible = TRUE
     UNION ALL
     -- Cancel Goods Receipt applies only to GR-requiring invoice categories.
-    SELECT 'Cancel Goods Receipt', item_category, clearance_days, has_gr_reversal
+    SELECT 'Cancel Goods Receipt', item_category, clearance_days, has_window_gr_reversal
     FROM case_metrics WHERE clearance_eligible = TRUE AND requires_gr = TRUE
     UNION ALL
-    SELECT 'Cancel Invoice Receipt', item_category, clearance_days, has_invoice_reversal
+    SELECT 'Cancel Invoice Receipt', item_category, clearance_days, has_window_invoice_reversal
     FROM case_metrics WHERE clearance_eligible = TRUE
     UNION ALL
-    SELECT 'Remove Payment Block', item_category, clearance_days, has_payment_block_removal
+    SELECT 'Remove Payment Block', item_category, clearance_days, has_window_payment_block_removal
     FROM case_metrics WHERE clearance_eligible = TRUE
 )
 SELECT
